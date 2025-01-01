@@ -2,7 +2,14 @@
 
 En este tutorial se explica el procedimiento para poner en marcha un [servidor MTUOC](https://github.com/mtuoc/MTUOC-server) a partir de un entrenamiento realizado con [Marian](https://marian-nmt.github.io/) y considerando que el preprocesamiento del corpus se ha realizado con [MTUOC-corpus-preprocessing](https://github.com/mtuoc/MTUOC-corpus-preprocessing) utilizando [SentencePiece]. Para otras configuraciones el procedimiento será similar y se tendrán que ajustar algunos detalles.
 
-En el tutorial proporcionamos los enlaces a todos los archivos necesarios de un entrenamiento español-inglés, a partir del corpus NTEU 
+# Archivos necesarios
 
-https://elrc-share.eu/repository/browse/compilation-of-english-spanish-parallel-corpora-resources-used-for-training-of-nteu-machine-translation-engines/8301cd7cef1d11eb9c1a00155d026706af0199628020459f8c8a8fdbc12d25d7/
+En el tutorial proporcionamos los enlaces a todos los archivos necesarios de un entrenamiento español-inglés, a partir del corpus NTEU. También proporcionamos algunos archivos intermedios por si alguien desea replicar todos los pasos de entrenamiento. Concretamente hemos utilizado los siguientes dos corpus:
+
+* [Compilation of English-Spanish; Castilian parallel corpora resources used for training of NTEU Machine Translation engines. Tier 3.](https://elrc-share.eu/repository/browse/compilation-of-english-spanish-castilian-parallel-corpora-resources-used-for-training-of-nteu-machine-translation-engines-tier-3/5b8439a61ad811ec9c1a00155d02670620c7c38191204af6a9e39cf58f04919f/)
+* [Compilation of English-Spanish parallel corpora resources used for training of NTEU Machine Translation engines.](https://elrc-share.eu/repository/browse/compilation-of-english-spanish-parallel-corpora-resources-used-for-training-of-nteu-machine-translation-engines/8301cd7cef1d11eb9c1a00155d026706af0199628020459f8c8a8fdbc12d25d7/)
+
+Estos corpus se han convertido de TMX a texto tabulado, se han concatenado y se han eliminado las repeticiones, obteniendo el corpus [NTEU-uniq-eng-spa.txt](), de 18.759.269 segmentos. Este corpus se ha pasado por un proceso de rescoring utilizando [MTUOC-PCorpus-rescorer-txt.py y MTUOC-PCorpus-selector-txt.py](https://github.com/mtuoc/MTUOC-PCorpus-rescorer) y utilizando un índice de 0.75 para todos los parámetros, hemos obtenido el corpus [NTEU-rescored-075075075-eng-spa.txt]() de 14.484.106 segmentos.
+
+
 
