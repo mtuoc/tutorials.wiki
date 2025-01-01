@@ -11,5 +11,7 @@ En el tutorial proporcionamos los enlaces a todos los archivos necesarios de un 
 
 Estos corpus se han convertido de TMX a texto tabulado, se han concatenado y se han eliminado las repeticiones, obteniendo el corpus [NTEU-uniq-eng-spa.txt](), de 18.759.269 segmentos. Este corpus se ha pasado por un proceso de rescoring utilizando [MTUOC-PCorpus-rescorer-txt.py y MTUOC-PCorpus-selector-txt.py](https://github.com/mtuoc/MTUOC-PCorpus-rescorer) y utilizando un índice de 0.75 para todos los parámetros, hemos obtenido el corpus [NTEU-rescored-075075075-eng-spa.txt]() de 14.484.106 segmentos.
 
+Para el corpus de validación se ha utilizado [Flores+](https://github.com/openlanguagedata/flores)
+
 
 
