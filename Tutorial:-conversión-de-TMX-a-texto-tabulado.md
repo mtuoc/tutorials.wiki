@@ -49,3 +49,36 @@ es
 También podemos poner en marcha la opción con intefaz gráfica de usuario MTUOC-TMXdetectlanguages-GUI.py o bien, si estamos en Windows, directamente su versión ejecutable MTUOC-TMXdetectlanguages-GUI.exe. Aparecerá una interfaz como la siguiente, donde indicaremos el archivo de entrada y nos aparecerán los códigos detectados, com en la siguiente imagen:
 
 ![](https://github.com/mtuoc/tutorials/blob/main/images/MTUOC-TMXdectectlanguages-GUI.JPG)
+
+También es posible detectar los códigos de lengua de todos los archivos TMX que se encuentran en un directorio. En terminal esto se puede hacer con el programa MTUOC-TMXdetectlanguagesDIR.py, que dispone de la opción `-h` que muestra la ayuda:
+
+```
+python MTUOC-TMXdetectlanguagesDIR.py -h
+usage: MTUOC-TMXdetectlanguagesDIR.py [-h] -d INPUTDIR
+
+MTUOC program for detecting the language code of all TMX files in a given directory.
+
+options:
+  -h, --help            show this help message and exit
+  -d INPUTDIR, --dir INPUTDIR
+                        The input directory where the TMX files are located.
+```
+
+Símplemente tendremos que indicar el directorio de entrada y el programa nos devolverá todos los códigos de lengua:
+
+```
+python MTUOC-TMXdetectlanguagesDIR.py -d directorio
+en-es.tmx
+gnome.tmx
+en
+es
+en-GB
+es-ES
+eng
+spa
+```
+
+También disponemos de la versión gráfica MTUOC-TMXdetectlanguagesDIR-GUI.py y MTUOC-TMXdetectlanguagesDIR-GUI.exe, que dispone de la siguiente intefaz gráfica donde tenemos que indicar el directorio de entrada:
+
+![](https://github.com/mtuoc/tutorials/blob/main/images/MTUOC-TMXdectectlanguagesDIR-GUI.JPG)
+
