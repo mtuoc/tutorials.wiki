@@ -14,3 +14,5 @@ Y tendremos programas para hacer dos acciones:
 
 * Detectar los códigos de lengua del archivo o archivos TMX.
 * Convertir el archivo o archivos TMX en un arhivo de texto tabulado.
+
+En la última [release](https://github.com/mtuoc/MTUOC-TMX2tabtxt/releases) disponible se distribuyen además las versiones ejecutables para Windows de los programas con interfaz gráfica de usuario. 
