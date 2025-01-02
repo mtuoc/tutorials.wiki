@@ -1,14 +1,14 @@
-# Introducción
+# 1. Introducción
 
 Para entrenar sistemas TAN necesitaremos disponer de un corpus paralelo de tamaño suficiente. Existen diversos repositorios en Internet de donde podemos obtener corpus paralelos para diversos pares de lenguas y especialidades. Existen diversos repositorios que disponen de corpus paralelos para su descarga libre. Como veremos hay uno que destaca entre todos ellos: Opus Corpus, aunque hay también otras opciones interesantes.
 
 En este tutorial también veremos los principales formatos en los que se distribuyen estos corpus paralelos.
 
-# Lectura recomendada
+# 2. Lectura recomendada
 
 [Tiedemann, J. (2022). From open parallel corpora to public translation tools: The success story of OPUS. In _LIVE and LEARN: Festschrift in honor of Lars Borin_ (pp. 133-138). University of Göteborg.](https://helda.helsinki.fi/server/api/core/bitstreams/bcc5e5f6-f7a0-40f0-8651-796c8178c658/content)
 
-# Opus Corpus
+# 3. Opus Corpus
 
 Hay un repositorio que destaca principalmente: [Opus Corpora](https://opus.nlpl.eu/). Acceded a este recurso e inspeccionadlo detenidamente. Como veréis, hay un buscador donde podéis poner la lengua de partida y la de llegada. Si ponés de partida Inglés y de llegada Español, y observad cuántos corpus salen. Os aparece una tabla con estadísticas básicas de número de segmentos y tokens. Es importante que cada nombre de corpus es un enlace y al clicar váis a una página donde se explican los detalles del corpus especificado.
 
@@ -17,6 +17,26 @@ Un aspecto muy importante a tener en cuenta sobre estos corpus es que la lengua 
 Otro aspecto es que algunos de los corpus son realmente enormes y la descarga necesita bastante tiempo y necesitas además bastante disco duro en el ordenador.
 
 Ahora bajad algun corpus pequeño, por ejemplo el EMEA con poco más de 1M de segmentos (no bajéis ahora el ELRC-EMEA, que es mucho más grande. Veréis que lo podéis bajar en formato Moses y en formato TMX. Bajad los dos formatos, descomprimid los archivos si es necesario y observad (abriéndolo en un buen editor de textos (un poco más adelante pongo algunos consejos sobre qué editores de texto son adecuados). Un poco más adelante en este tutorial explicamos todos los detalles sobre estos formatos y cómo pasar de uno al otro.
+
+# 3. ELRC-SHARE
+
+[ELRC-SHARE](https://elrc-share.eu) es un repositorio de datos lingüísticos que contiene aproximadamente 6,000 conjuntos de datos de diferentes tamaños. Es importante tener en cuenta que estos recursos tienen diferentes licencias de acceso y que no todas ellas son libres. Explora los corpus NTEU, que son los que se han utilizado para entrenar los sistemas de traducción automática neuronal [eTranslation](https://commission.europa.eu/resources-partners/etranslation_es).
+
+# 4. Formatos habituales de los corpus paralelos
+
+## Formato Moses
+
+El formato Moses es muy habitual y consiste en dos archivos de texto, uno para cada lengua, en el que cada línia tiene un segmento y estos segmentos están alineados línea a línea. Es decir, la primera línea del archivo de la lengua de partida se corresponde con la primera línea del archivo de la lengua de llegada.
+
+## Formato de texto tabulado
+
+Este formato también es muy habitual y se trata de un único archivo de texto con dos campos separados por un tabulador. El primer campo corresponde al segmento en la lengua de partida y el segundo campo al segmento en la lengua de llegada.
+
+## Formato TMX
+
+Este formato es el estándard para el intercambio de memorias de traducción. Recordemos que memorias de traducción y corpus paralelos son conceptos muy similares. Este formato es algo menos práctico para corpus paralelos de gran tamaño, ya que todo el marcaje que lleva hace que los tamaños de los archivos sean mucho mayores que el tamaño de los archivos Moses o de texto tabulado correspondientes.
+
+# Conversión entre formatos de corpus paralelos
 
 
 
