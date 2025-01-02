@@ -117,3 +117,6 @@ Con `-s`o `--sl` indicamos el código o códigos correspondientes la lengua de p
 
 La opción `-noTags` elimina todas las etiquetas HTML/XML de los segmentos. La opción `--simpleTags`, en cambio, substituye cualquier etiqueta por `<t>`, `</t>` o `<t\>`.
 
+La opción `--noEntities` reemplaza las entidades HTML/XML por sus correspondietens caracteres.
+
+La opción `--fixencoding` intenta reparar los posibles errores de codificación de carácteres que pueda haber en el archivo.
