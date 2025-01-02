@@ -24,21 +24,21 @@ Ahora bajad algun corpus pequeño, por ejemplo el EMEA con poco más de 1M de se
 
 # 4. Formatos habituales de los corpus paralelos
 
-## Formato Moses
+## 4.1. Formato Moses
 
 El formato Moses es muy habitual y consiste en dos archivos de texto, uno para cada lengua, en el que cada línia tiene un segmento y estos segmentos están alineados línea a línea. Es decir, la primera línea del archivo de la lengua de partida se corresponde con la primera línea del archivo de la lengua de llegada.
 
-## Formato de texto tabulado
+## 4.2. Formato de texto tabulado
 
 Este formato también es muy habitual y se trata de un único archivo de texto con dos campos separados por un tabulador. El primer campo corresponde al segmento en la lengua de partida y el segundo campo al segmento en la lengua de llegada.
 
-## Formato TMX
+## 4.3. Formato TMX
 
 Este formato es el estándard para el intercambio de memorias de traducción. Recordemos que memorias de traducción y corpus paralelos son conceptos muy similares. Este formato es algo menos práctico para corpus paralelos de gran tamaño, ya que todo el marcaje que lleva hace que los tamaños de los archivos sean mucho mayores que el tamaño de los archivos Moses o de texto tabulado correspondientes.
 
-# Conversión entre formatos de corpus paralelos
+# 5. Conversión entre formatos de corpus paralelos
 
-## Conversión de formato Moses a texto tabulado
+## 5.1. Conversión de formato Moses a texto tabulado
 
 Esta conversión se puede realizar fácilmente con instrucciones Unix estándard. Si tenemos los archivos Moses corpus.SL y corpus.TL podemos pasarlo a texto tabulado haciendo:
 
@@ -50,6 +50,8 @@ Podemos aprovechar esta operación para eliminar los segmentos repetidos mediant
 
 La parte `sort | uniq` elimina las repeticiones y da como resultado un archivo ordenado alfabéticamente. Para eliminar este orden alfabético utilizamos `shuf` para desordenar aleatóriamente los segmentos. Fíjate en la posibilidad que da Unix de concatenar instrucciones utilizando un _pipe_ (|).
 
+Aquí hay que recordar que cualquier operación sobre un corpus paralelo que implique la eliminación de algún segmento, como por ejemplo la que acabamos de ver de eliminar repeticiones, se tiene que hacer sobre un corpus tabulado y no sobre los dos archivos Moses, ya que si modificamos uno de los archivos Moses y no el otro, se pierde la alineación.
+
 Es muy importante tener en cuenta que en las instrucciones anteriores hemos considerado que los segmentos de los corpus no contienen tabuladores. Si algún segmento contiene tabulador, que coincide con el carácter de separación de los campos, el resultado de `paste` sería un segmento con más de dos campos y con una alineación incorrecta. Si no estamos seguros de si los segmentos contienen tabuladores nos podemos asegurar substituyendo todos los posibles tabuladores por espacios. Esto se puede conseguir con la siguiente instrucción:
 
 `sed 's/\t/ /g' file.txt > filemod.txt`
@@ -58,5 +60,14 @@ o bé amb:
 
 `expand -t 1 file.txt > filemod.txt`
 
+## 5.2. Conversión de texto tabulado a formato Moses
 
+Si tenemos un archivo en texto tabulado, corpus-SL-TL.txt, y lo queremos convertir en sus correspondientes dos archivos en formato Moses, podemos escribir en un terminal de Linux:
+
+```
+cut -f 1 corpus-SL-TL.txt > corpus.SL
+cut -f 2 corpus-SL-TL.txt > corpus.TL
+```
+
+## 5.3. Conversión de archivo TMX a texto tabulado
 
