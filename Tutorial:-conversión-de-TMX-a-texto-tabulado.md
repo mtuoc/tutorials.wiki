@@ -16,3 +16,36 @@ Y tendremos programas para hacer dos acciones:
 * Convertir el archivo o archivos TMX en un arhivo de texto tabulado.
 
 En la última [release](https://github.com/mtuoc/MTUOC-TMX2tabtxt/releases) disponible se distribuyen además las versiones ejecutables para Windows de los programas con interfaz gráfica de usuario. 
+
+# 2. Detección de los códigos de idioma
+
+Si no estamos seguros de qué lenguas incluye el TMX que queremos convertir ni que códigos de lengua utiliza para cada lengua, es recomendable detectar los códigos de lengua presentes en el TMX. Recordemos que por ejemplo el inglés podría tener los códigos en, en-GB, en-US, eng, etc.
+
+La detección se puede hacer sobre un único archivo en Terminal mediante el programa MTUOC-TMXdetectlanguages.p, que con la opción `-h`muestra la ayuda:
+
+```
+python3 MTUOC-TMXdetectlanguages.py -h
+usage: MTUOC-TMXdetectlanguages.py [-h] -i INPUTFILE
+
+MTUOC program for detecting the language codes of a TMX file.
+
+options:
+  -h, --help            show this help message and exit
+  -i INPUTFILE, --in INPUTFILE
+                        The input TMX file.
+```
+
+Como vemos, símplemente tendremos que indicar el archivo de entrada mediante la opción `-i`:
+
+`python3 MTUOC-TMXdetectlanguages.py -i archivo.tmx`
+
+y en pantalla aparecerán los códigos presentes:
+
+```
+en
+es
+```
+
+También podemos poner en marcha la opción con intefaz gráfica de usuario MTUOC-TMXdetectlanguages-GUI.py o bien, si estamos en Windows, directamente su versión ejecutable MTUOC-TMXdetectlanguages-GUI.exe. Aparecerá una interfaz como la siguiente, donde indicaremos el archivo de entrada y nos aparecerán los códigos detectados, com en la siguiente imagen:
+
+![](https://github.com/mtuoc/tutorials/blob/main/images/MTUOC-TMXdectectlanguages-GUI.JPG)
