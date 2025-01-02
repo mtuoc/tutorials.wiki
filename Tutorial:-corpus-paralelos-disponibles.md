@@ -38,5 +38,25 @@ Este formato es el estándard para el intercambio de memorias de traducción. Re
 
 # Conversión entre formatos de corpus paralelos
 
+## Conversión de formato Moses a texto tabulado
+
+Esta conversión se puede realizar fácilmente con instrucciones Unix estándard. Si tenemos los archivos Moses corpus.SL y corpus.TL podemos pasarlo a texto tabulado haciendo:
+
+`paste corpus.SL corpus.TL > corpus-SL-TL.txt`
+
+Podemos aprovechar esta operación para eliminar los segmentos repetidos mediante la siguiente instrucción:
+
+`paste corpus.SL corpus.TL | sort | uniq | shuf > corpus-uniq-SL-TL.txt`
+
+La parte `sort | uniq` elimina las repeticiones y da como resultado un archivo ordenado alfabéticamente. Para eliminar este orden alfabético utilizamos `shuf` para desordenar aleatóriamente los segmentos. Fíjate en la posibilidad que da Unix de concatenar instrucciones utilizando un _pipe_ (|).
+
+Es muy importante tener en cuenta que en las instrucciones anteriores hemos considerado que los segmentos de los corpus no contienen tabuladores. Si algún segmento contiene tabulador, que coincide con el carácter de separación de los campos, el resultado de `paste` sería un segmento con más de dos campos y con una alineación incorrecta. Si no estamos seguros de si los segmentos contienen tabuladores nos podemos asegurar substituyendo todos los posibles tabuladores por espacios. Esto se puede conseguir con la siguiente instrucción:
+
+`sed 's/\t/ /g' file.txt > filemod.txt`
+
+o bé amb:
+
+`expand -t 1 file.txt > filemod.txt`
+
 
 
