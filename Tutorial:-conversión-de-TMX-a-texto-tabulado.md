@@ -46,7 +46,7 @@ en
 es
 ```
 
-También podemos poner en marcha la opción con intefaz gráfica de usuario MTUOC-TMXdetectlanguages-GUI.py o bien, si estamos en Windows, directamente su versión ejecutable MTUOC-TMXdetectlanguages-GUI.exe. Aparecerá una interfaz como la siguiente, donde indicaremos el archivo de entrada y nos aparecerán los códigos detectados, com en la siguiente imagen:
+También podemos poner en marcha la opción con intefaz gráfica de usuario MTUOC-TMXdetectlanguages-GUI.py o bien, si estamos en Windows, directamente su versión ejecutable MTUOC-TMXdetectlanguages-GUI.exe. Aparecerá una interfaz como la siguiente, donde indicaremos el archivo de entrada mediante el botón *Input file* y haciendo clic en el botón *Go!* el programa nos mostrará los códigos detectados, com en la siguiente imagen:
 
 ![](https://github.com/mtuoc/tutorials/blob/main/images/MTUOC-TMXdectectlanguages-GUI.JPG)
 
@@ -64,7 +64,7 @@ options:
                         The input directory where the TMX files are located.
 ```
 
-Símplemente tendremos que indicar el directorio de entrada y el programa nos devolverá todos los códigos de lengua:
+Símplemente tendremos que indicar el directorio de entrada mediante el botón *Input dir* y haciendo clic en el botón *Go!* el programa nos mostrará todos los códigos de lengua:
 
 ```
 python MTUOC-TMXdetectlanguagesDIR.py -d directorio
