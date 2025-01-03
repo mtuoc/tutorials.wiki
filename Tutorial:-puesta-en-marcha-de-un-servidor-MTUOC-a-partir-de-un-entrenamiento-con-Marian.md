@@ -108,6 +108,21 @@ MTUOC server type:	MTUOC
 
 Ahora ya podemos utilizar el Motor.
 
+También podemos configurar el motor para que utilice una combinación de los tres mejores modelos, editando la línea:
+
+```startMarianCommand: "./marian-server-CPU --models model.iter1290000.npz model.iter1270000.npz model.iter1310000.npz --weights 0.34 0.33 0.33 -v vocab-es.yml vocab-en.yml -p 8250 --n-best --alignment hard --normalize 1 -b 20 --word-penalty 10 --max-length-factor 1.24 --quiet &"```
+
+Recuerda parar el motor antes de volverlo a poner en marcha:
+
+`python3 MTUOC-stop-server.py`
+
+Y volverlo a poner en marcha con:
+
+`python3 MTUOC-server.py`
+
+
+
+
 
 
 
