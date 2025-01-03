@@ -15,7 +15,7 @@ Para el corpus de validación se ha utilizado [Flores+](https://github.com/openl
 
 En la siguiente carpeta comprimida: [preprocessing-NTEU-eng-spa.zip](lpg.uoc.edu/tutorials/MTUOC-server-Marian/preprocessing-NTEU-eng-spa.zip) podemos obtener los archivos necesarios procedentes del preprocesamiento.
 
-En la seguiente carpeta comprimida podemos obtener los archivos resultantes del entrenamiento, con la excepción que hemos eliminado la mayoría de los modelos intermedios y los corpus de entrenamiento, para reducir el tamaño resultante: [training-NTEU-spa-eng.zip]()
+En la seguiente carpeta comprimida podemos obtener los archivos resultantes del entrenamiento, con la excepción que hemos eliminado la mayoría de los modelos intermedios y los corpus de entrenamiento, para reducir el tamaño resultante: [training-NTEU-spa-eng.zip](lpg.uoc.edu/tutorials/MTUOC-server-Marian/training-NTEU-spa-eng.zip)
 
 # 3. Archivos importantes resultantes del entrenamiento
 
@@ -27,5 +27,29 @@ Una vez realizado en entrenamiento tendremos una serie de archivos muy important
 
 Es habitual recuperar un número de modelos.iter, como por ejemplo 3, los que tengan mejores valores de una determinada métrica de validación, para evaluar un motor que utilice un _ensemble_ de estos modelos.
 
-Esto se puede hacer con el programa 
+Esto se puede hacer con el programa [getBestCheckpoint.py](https://raw.githubusercontent.com/mtuoc/MTUOC-Marian-training/refs/heads/main/getBestCheckpoint.py), de la siguiente manera:
 
+`python3 getBestCheckpoint.py valid.log bleu-detok 3`
+
+Que nos devuelve los tres modelos con mejor bleu-detok:
+
+```
+1290000 32.636
+1270000 32.4479
+1310000 32.4363
+model.iter1290000.npz model.iter1270000.npz model.iter1310000.npz
+```
+
+En los archivos del entrenamiento ya encontraréis únicamente estos modelos, junto con los finales.
+
+# 4. Archivos necesarios del preprocesamiento
+
+Para poder poner en marcha el servidor necesitaremos los siguientes archivos resultantes del preprocesamiento (y que podéis descargar del enlace indicado en la introducción):
+
+* spmodel.model
+* tc.es
+
+# 5. Montaje del servidor
+
+
+ 
