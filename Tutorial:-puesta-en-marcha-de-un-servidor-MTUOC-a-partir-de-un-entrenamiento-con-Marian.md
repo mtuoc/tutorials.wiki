@@ -1,8 +1,8 @@
-# Introducción
+# 1. Introducción
 
 En este tutorial se explica el procedimiento para poner en marcha un [servidor MTUOC](https://github.com/mtuoc/MTUOC-server) a partir de un entrenamiento realizado con [Marian](https://marian-nmt.github.io/) y considerando que el preprocesamiento del corpus se ha realizado con [MTUOC-corpus-preprocessing](https://github.com/mtuoc/MTUOC-corpus-preprocessing) utilizando [SentencePiece]. Para otras configuraciones el procedimiento será similar y se tendrán que ajustar algunos detalles.
 
-# Archivos necesarios
+# 2. Archivos necesarios
 
 En el tutorial proporcionamos los enlaces a todos los archivos necesarios de un entrenamiento español-inglés, a partir del corpus NTEU. También proporcionamos algunos archivos intermedios por si alguien desea replicar todos los pasos de entrenamiento. Concretamente hemos utilizado los siguientes dos corpus:
 
@@ -15,5 +15,17 @@ Para el corpus de validación se ha utilizado [Flores+](https://github.com/openl
 
 En la siguiente carpeta comprimida: [preprocessing-NTEU-eng-spa.zip](lpg.uoc.edu/tutorials/MTUOC-server-Marian/preprocessing-NTEU-eng-spa.zip) podemos obtener los archivos necesarios procedentes del preprocesamiento.
 
+En la seguiente carpeta comprimida podemos obtener los archivos resultantes del entrenamiento, con la excepción que hemos eliminado la mayoría de los modelos intermedios y los corpus de entrenamiento, para reducir el tamaño resultante: [training-NTEU-spa-eng.zip]()
 
+# 3. Archivos importantes resultantes del entrenamiento
+
+Una vez realizado en entrenamiento tendremos una serie de archivos muy importantes para poder poner en marcha el servidor:
+
+* Vocabularios: vocab-es.yml y vocab-en.yml
+* Modelos resultantes de los diferentes checkpoints:  model.iterXXXXX.npz (donde XXXXX indica el paso del checkpoint).
+* Modelos finales: model.npz y dado que hemos utilizado dos métricas de validación, los mejores modelos según estas métricas, en nuestro caso model.npz.best-bleu-detok.npz y model.npz.best-cross-entropy.npz.
+
+Es habitual recuperar un número de modelos.iter, como por ejemplo 3, los que tengan mejores valores de una determinada métrica de validación, para evaluar un motor que utilice un _ensemble_ de estos modelos.
+
+Esto se puede hacer con el programa 
 
