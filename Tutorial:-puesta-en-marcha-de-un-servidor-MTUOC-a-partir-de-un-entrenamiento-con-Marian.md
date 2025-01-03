@@ -51,5 +51,64 @@ Para poder poner en marcha el servidor necesitaremos los siguientes archivos res
 
 # 5. Montaje del servidor
 
+Ahora, para montar el servidor es necesario obtener la última versión disponible de [MTUOC-server](https://github.com/mtuoc/MTUOC-server), haciendo:
+
+`git clone https://github.com/mtuoc/MTUOC-server.git`
+
+Se creará una carpeta MTUOC-server que podemo renombrara para darle un nombre que indique de qué motor se trata. En nuestro caso por ejemplo MTUOC-NTEU-spa-eng.
+
+Entramos en el directorio y copiamos alli los archivos: model.npz, model.iter1290000.npz, model.iter1270000.npz, model.iter1310000.npz, vocab-es.yml, vocab-en.yml, spmodel.model, tc.es
+
+También necesitaremos los tokenizadores [MTUOC-tokenizer-spa.py](https://raw.githubusercontent.com/mtuoc/MTUOC-tokenizers/refs/heads/main/MTUOC_tokenizer_spa.py) y MTUOC-tokenizer-eng.py](https://raw.githubusercontent.com/mtuoc/MTUOC-tokenizers/refs/heads/main/MTUOC_tokenizer_eng.py), pero casualmente estos ya están incluídos en la distribución de MTUOC-server.
+
+Ahora tenemos que editar el archivo config-server.yaml y cambiar las líneas que indicamos:
+
+```
+MTEngine:
+  MTengine: Marian
+
+Preprocess:
+
+  truecase: upper
+  #one of always, never, upper
+  truecaser: MTUOC
+  #one of MTUOC, Moses
+  truecaser_tokenizer: MTUOC_tokenizer_spa
+  #one of None, MTUOC_tokenizer_xxx, Moses
+  tcmodel: tc.es
+
+  srxlang: Spanish
+
+Marian:
+  startMarianServer: True
+  startMarianCommand: "./marian-server-CPU -m model.npz -v vocab-es.yml vocab-en.yml -p 8250 --n-best --alignment hard --normalize 1 -b 20 --word-penalty 10 --max-length-factor 1.24 --quiet &"
+  IP: localhost
+
+```
+
+Ahora por último necesitaremos marian compilado para nuestra GPU, si tenemos, o bien una versión CPU que se puede descargar de [lpg.uoc.edu/marian-server-v1.11.0/marian-server-CPU](lpg.uoc.edu/marian-server-v1.11.0/marian-server-CPU). No olvides darle permisos de ejecución:
+
+`chmod +x marian-server-CPU`
+
+Ahora ya podremos poner en marcha el servidor:
+
+`python3 MTUOC-server.py`
+
+ATENCIÓN: antes se tendrán que instalar lo requisitos del archivo requirements.txt
+
+Una vez puesto en marcha aparecerá el siguiente mensaje:
+
+```
+2025-01-03 18:03:17.150846	Connection with Marian Server created	
+2025-01-03 18:03:17.245553	3	MTUOC server started using MTUOC protocol
+MTUOC server IP:	192.168.1.51
+MTUOC server port:	8000
+MTUOC server type:	MTUOC
+```
+
+Ahora ya podemos utilizar el Motor.
+
+
+
 
  
