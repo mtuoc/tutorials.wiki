@@ -20,8 +20,8 @@ En la sección anterior hemos aprendido a utilizar LF-Aligner, un programa que s
 
 En este paso podéis alinear los archivos que queráis, pero para hacer la prueba os propongo los mismos archivos que hemos alineado con LF-Aligner:
 
-* [N2130752-eng.docx](https://github.com/mtuoc/seminario_online_TAN/blob/main/semana_2/N2130752-eng.docx)
-* [N2130755-spa.docx](https://github.com/mtuoc/seminario_online_TAN/blob/main/semana_2/N2130755-spa.docx)
+* [N2130752-eng.docx](https://github.com/mtuoc/tutorials/blob/main/LF-ALigner/N2130752-eng.docx)
+* [N2130755-spa.docx](https://github.com/mtuoc/tutorials/blob/main/LF-ALigner/N2130755-spa.docx)
 
 ### Paso 1. Conversión de los archivos a texto
 
