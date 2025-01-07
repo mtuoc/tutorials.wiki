@@ -1,0 +1,226 @@
+# 1. Introducción
+
+En este tutorial vamos a aprender a alinear documentos con [Hunalign](https://github.com/danielvarga/hunalign), un programa que tiene ya muchos años pero que se continúa utilizando muy activamente en la creación de corpus paralelos. Es un programa en Terminal que nos permitirá tener un mayor control sobre todo el proceso y alinear un gran número de documentos a la vez de una manera muy ágil.
+
+# 2. Lectura recomendada
+
+D. Varga, L. Németh, P. Halácsy, A. Kornai, V. Trón, V. Nagy (2005). Parallel corpora for medium density languages In Proceedings of the RANLP 2005, pages 590-596. [(pdf)](https://github.com/danielvarga/hunalign/blob/master/www.kornai.com/Papers/ranlp05parallel.pdf)
+
+# 3. Pasos genéricos de alineación de documentos
+
+En la sección anterior hemos aprendido a utilizar LF-Aligner, un programa que se basa en el famoso programa [hunalign](https://github.com/danielvarga/hunalign). En esta sección vamos a aprender a utilizar directamente hunalign, lo que nos permitirá alinear un gran número de documentos en un solo paso. Pero hunalign, a diferencia de LF-Aligner, únicamente alinia los documentos, pero hay una serie de pasos genéricos que tendremos que realizar nosotros mismos. Los pasos genéricos para la alineación de documentos son:
+
+* Conversión de los archivos a texto.
+* Segmentación de los archivos de texto. En general querremos tener una alineación a nivel de oración o segmento, por lo que será necesario dividir el texto del documento, que de habitualmente está organizado en párrafos, en segmentos u oraciones.
+* Alineación propiamente dicha, que la realizaremos con hunalign. El programa relacionará los segmentos del archivo original con los segmentos del archivo traducido.
+* Selección de los segmentos, basada en un índice de calidad que ofrece hunalign para cada segmento.
+* Conversión de la alineación al formato requerido. Al finalizar el proceso tendremos un archivo de texto tabulado que quizás necesitemos convertir en algún otro formato, como por ejemplo TMX.
+
+# 4. Alineación de dos documentos con hunalign
+
+En este paso podéis alinear los archivos que queráis, pero para hacer la prueba os propongo los mismos archivos que hemos alineado con LF-Aligner:
+
+* [N2130752-eng.docx](https://github.com/mtuoc/seminario_online_TAN/blob/main/semana_2/N2130752-eng.docx)
+* [N2130755-spa.docx](https://github.com/mtuoc/seminario_online_TAN/blob/main/semana_2/N2130755-spa.docx)
+
+### Paso 1. Conversión de los archivos a texto
+
+Este primer paso lo podéis hacer con el programa que prefiráis. Aquí veremos un programa del conjunto de herramientas MTUOC que permite convertir un gran número de formatos a texto: [MTUOC-any2text](https://github.com/mtuoc/MTUOC-any2text)
+
+Todos los detalles sobre cómo utilizar esta herramienta los podéis encontrar en su [Wiki](https://github.com/mtuoc/MTUOC-any2text/wiki/MTUOC%E2%80%90any2text-(eng)), por lo que aquí símplemete reproduciré las instrucciones que tenemos que utilizar para realizar la conversión. Antes de ejectuar los programas no olvides instalar los prerequisitos.
+
+Para convertir a texto el archivo N2130752-eng.docx escribiremos en Terminal:
+
+`python3 MTUOC-any2text.py -i N2130752-eng.docx`
+
+Y para convertir el archivo N2130755-spa.docx escribiremos:
+
+`python3 MTUOC-any2text.py -i N2130755-spa.docx`
+
+Veréis que se han creado archivos de texto añadiendo la extensión .txt a los nombres de los archivos.
+
+### Paso 2. Segmentación de los archivos
+
+Este paso se puede realizar también con muchos programas y yo os propongo utilizar [https://github.com/mtuoc/MTUOC-segmenter](https://github.com/mtuoc/MTUOC-segmenter). Aquí utilizaremos un segmentador que se basa en un archivo SRX (*Segmentation Rules eXchange*). Con el programa se proporciona un archivo segment.srx, pero podéis utilizar cualquier otro archivo SRX. Abrid el archivo segment.srx con un buen editor de textos y observad el contenido. Veréis que hay una serie de lenguas que disponen de reglas específicas, si vuestras lenguas de trabajo no están incluídas en este archivo srx, podéis utilizar la lengua Generic, buscar otro archivo srx o mira el apartado **Más sobre segmentación** más adelante en esta misma semana.
+
+La explicación del programa se puede encontrar en su [Wiki](https://github.com/aoliverg/MTUOC-segmenter/wiki/MTUOC%E2%80%90segmenter-(eng)), por lo que aquí únicamente presentamos las instrucciones necesarias. De nuevo, no olvides instalar los prerequisitos como ya hemos explicado.
+
+Para segmentar el archivo N2130752-eng.docx.txt excribiremos en terminal:
+
+`python3 MTUOC-segmenter.py -i N2130752-eng.docx.txt -o N2130752-seg-eng.docx.txt -s segment.srx -l English -p`
+
+Y para segmentar el archivo N2130755-spa.docx.txt escribiremos:
+
+`python3 MTUOC-segmenter.py -i N2130755-spa.docx.txt -o N2130755-seg-spa.docx.txt -s segment.srx -l Spanish -p`
+
+Observad los archivos segmentados (con more o bien abriéndolos en un editor de textos). Si os fijáis, hemos utilizado la opción -p para que se añada la marca de párrafo <p> en cada salto de párrafo. Esta información es útil para hunalign.
+
+### Paso 3. Alineación
+
+En la página web de [Hunalign](https://github.com/danielvarga/hunalign) se dan todos los detalles de cómo utilizar esta herramienta. Podéis descarregar los binarios de hunalign para Linux, Windows y Mac también desde [https://github.com/mtuoc/hunalign](https://github.com/mtuoc/hunalign). Estos archivos son:
+
+* Para Linux: hunalign
+* Para Windows: hunalign.exe y también son necesarios msvcp100.dll y msvcr100.dll
+* Para Mac: hunalignMAC (quizás te será cómo cambiar en nombre por hunalign, o bien recuerda ejecutar el programa con el nombre correcto)
+
+Para alinear con hunalign es necesario disponer de un diccionario bilingüe en el formato adecuado. Podéis obtener diccionarios o crearlos vosotros mismos desde el repositorio [https://github.com/aoliverg/hunapertium](https://github.com/aoliverg/hunapertium) o utilizando el programa MUSE2Hunalign.py que se distribuye con [MTUOC-aligner](https://github.com/mtuoc/MTUOC-aligner). Aunque la precisión de la alineación mejora con el uso de diccionarios, si no se dispone de ninguno para el par de lenguas de trabajo, se puede trabajar con un archivo vacío (con [MTUOC-aligner](https://github.com/mtuoc/MTUOC-aligner) se distribuye el diccionario vacío null.dic). En Unix se puede crear un diccionario vacío escribiendo:
+
+`touch null.dic`
+
+Con los archivos de esta semana distribuimos el diccionario hunapertium-en-es.dic
+
+`./hunalign hunapertium-en-es.dic N2130752-seg-eng.docx.txt N2130755-seg-spa.docx.txt -text -utf -realign > alineacion-eng-spa.txt`
+
+En la documentación de [Hunalign](https://github.com/danielvarga/hunalign) puedes encotrar la explicación de cada uno de estos parámetros. Ahora en alinacion-eng-spa.txt tenemos el resultado de la alineación automática. A continuación podemos ver un fragmento:
+
+```
+<p>	<p>	0
+I.	I.	1.8
+Stocktaking of key global health and foreign policy commitments	Balance de los principales compromisos en materia de salud mundial y política exterior	1.09821
+<p>	<p>	0
+```
+
+Las marcas de párrafo <p> se alinean con marcas de párrafo, pero tienen un índice de 0, ya que es una alineación que no nos servirá. En el resto de segmentos tenemos el segmento en inglés, tabulador, el segmento en español, tabulador y el índice de fiabilidad. 
+
+
+### Paso 4. Selección de los segmentos
+
+Ahora lo que queremos hacer es seleccionar los pares de segmentos con una fiabilidad superior a un cierto lindar, por ejemplo, 0. Esto lo podemos hacer con el programa selectAlignmentsFile.py que se distribuye con [MTUOC-aligner](https://github.com/mtuoc/MTUOC-aligner). La opción -h os muestra la ayuda. Podemos escribir:
+
+`python3 selectAlignmentsFile.py -i alineacion-eng-spa.txt -o alineacion-seleccionada-eng-spa.txt -c 0`
+
+Y se seleccionarán únicamente los pares de segmentos con un índice de fiabilidad superior a 0. Observa el resultado con more o abiréndolo en un editor de textos.
+
+### Paso 5. Conversión al formato final
+
+Ahora tenemos nuestro corpus paralelo en un formato de texto tabulado, que ya nos va a ir bien para entrenar motores. Este corpus puede contener segmentos repetidos, recordar que podemos eliminarlos con la siguiente instrucción:
+
+```cat alineacion-seleccionada-eng-spa.txt | sort | uniq | shuf > alineacion-unic-eng-spa.txt```
+
+Si queremos covertir estos segmentos únicos a formato Moses podemos hacer:
+
+```
+cut -f 1 alineacion-unic-eng-spa.txt > alineacion-unic.en-es.en
+cut -f 2 alineacion-unic-eng-spa.txt > alineacion-unic.en-es.es
+```
+
+No ya para entrenar motores, pero sí quizás para utilizar este corpus paralelo como memoria de traducción en nuestras herramientas de traducción asistida, nos puede interesar convertir la alineación en formato TMX. Para ello podemos utilizar el programa [MTUOC-tabtxt2TMX.py](https://github.com/mtuoc/MTUOC-tabtxt2TMX). Este programa muestra la ayuda con la opción -h:
+
+```
+python3 MTUOC-tabtxt2TMX.py -h
+usage: MTUOC-tabtxt2TMX.py [-h] -i FENTRADA -o FSORTIDA -s L1 -t L2
+
+MTUOC-tabtxt2TMX: A script to convert a parallel corpus in tabbed text into a TMX file.
+
+options:
+  -h, --help            show this help message and exit
+  -i FENTRADA, --input FENTRADA
+                        The input file to convert.
+  -o FSORTIDA, --output FSORTIDA
+                        Fix some issues in PDF conversion.
+  -s L1, --L1code L1    The language code for the source language.
+  -t L2, --L2code L2    The language code for the target language.
+```
+
+Para convertir el archivo alineacion-unic-eng-spa.txt a TMX podemos escribir:
+
+`python3 MTUOC-tabtxt2TMX.py -i alineacion-unic-eng-spa.txt -o alineacion-eng-spa.tmx -s en-US -t es-ES`
+
+# 5 Alineación de múltiples documentos con hunalign
+
+La ventaja de utilizar hunalign respecto LF-Aligner, además de tener más control sobre todos los parámetros, es la posibilidad de alinear cientos o miles de pares de documentos de una manera muy rápida. En este apartado aprenderemos a alinear unos 260 pares de documentos docx que podéis encontrar en los siguientes archivos comprimidos:
+
+* [2023-en.zip](https://github.com/mtuoc/seminario_online_TAN/blob/main/semana_2/2023-en.zip)
+* [2023-es.zip](https://github.com/mtuoc/seminario_online_TAN/blob/main/semana_2/2023-es.zip)
+
+Descarga y descomprime estos archivos.
+
+Los programas que hemos presentado para los diferentes pasos de alineación de dos documentos están también en versión DIR, que es capaz de tratar todos los archivos de un determinado directorio. 
+
+**MUY IMPORTANTE:** Para poder alinear múltiples archivos de manera automática los nombres de los archivos de la lengua de partida y de llegada:
+
+* deberán ser exactamente el mismo nombre. Por ejemplo, archivo1.txt y archivo1.txt (que como estarán en directorios diferentes, no habrá problema)
+* o bien, serán exactamente el mismo nombre pero pueden diferir en códigos al final que indiquen la lengua del archivo. Por ejemplo, archivo1-en.txt y archivo1-es.txt
+
+Veremos ahora todos los pasos para alinear múltiples pares de documentos:
+
+### Paso 1. Conversión de les archivos a texto
+
+Utilizaremos la versión DIR de MTUOC-any2text, MTUOC-any2textDIR.py. Podéis ver las instrucciones de uso con la opción -h.
+
+```
+python3 MTUOC-any2textDIR.py -i 2023-en/ -o 2023-txt-en
+python3 MTUOC-any2textDIR.py -i 2023-es/ -o 2023-txt-es
+```
+
+En los directorios 2023-txt-en y 2023-txt-es tenemos los archivos convertidos a texto.
+
+### Paso 2. Segmentación de los archivos
+
+Utilizaremos la versión DIR de MTUOC-segmenter, MTUOC-segmentertDIR.py. Podéis ver las instrucciones de uso con la opción -h.
+
+```
+python3 MTUOC-segmenterDIR.py -i 2023-txt-en/ -o 2023-seg-en -s segment.srx -l English -p
+python3 MTUOC-segmenterDIR.py -i 2023-txt-es/ -o 2023-seg-es -s segment.srx -l Spanish -p
+```
+
+En los directorios 2023-seg-en y 2023-seg-es tenemos los archivos de texto segmentados.
+
+### Paso 3. Alineación
+
+El paso de alineación con hunalign lo realizaremos aprovechando el modo batch que ofrece este programa. A hunalign se le puede proporcionar un archivo batch que en cada línea tiene: archivo segmentado en la lengua de partida TABULADOR archivo segmentado en la lengua de llegada TABULADOR archivo que contendrá la alineación.
+
+[MTUOC-aligner](https://github.com/mtuoc/MTUOC-aligner) proporciona un programa, MTUOC-create-batchfile.py, que crea automáticamente este archivo batch. La opción -h muestra la siguiente ayuda:
+
+```
+python3 MTUOC-create-batchfile.py -h
+usage: MTUOC-create-batchfile.py [-h] --dirSL DIRSL --dirTL DIRTL --dirALI DIRALI --batchfile BATCHFILE [--r1 R1]
+                                 [--r2 R2]
+
+A script to create the batch file to be used with hunalign.
+
+options:
+  -h, --help            show this help message and exit
+  --dirSL DIRSL         The input dir containing the segmented text files for the source language.
+  --dirTL DIRTL         The input dir containing the segmented text files for the target language.
+  --dirALI DIRALI       The output dir to save the aligned files.
+  --batchfile BATCHFILE
+                        The name of the alignment script.
+  --r1 R1               The first string for name replacement.
+  --r2 R2               The second string for name replacement.
+```
+
+Fijaos bien en los archivos que vamos a alinear: el nombre de los archivos es exactamente el mismo para la lengua de partida y la de llegada. Si ejecutamos el siguiente comando:
+
+`python3 MTUOC-create-batchfile.py --dirSL 2023-seg-en/ --dirTL 2023-seg-es --dirALI 2023-ali-en-es --batchfile batchfile.txt`
+
+El programa creará el archivo batch que se llamará batchfile.txt. Además muestra la siguiente información por pantalla:
+
+```
+*** como-zimbabue-esta-construyendo-un-estado-de-vigilancia-del-gran-hermano.txt.docx.txt                               
+*** en-turquia-tribunal-condena-a-prision-a-popular-alcalde.txt.docx.txt                                                
+*** este-juego-en-linea-expone-los-peligros-de-la-mineria-en-alta-mar.txt.docx.txt    
+```
+Que indica que estos archivos en la lengua de partida no tienen su pareja en la lengua de llegada.
+
+En el caso que los archivos tengan códigos de lengua al final del nombre, por ejempo todos los archivos en la lengua de partida acaban en "-en.txt" y el los de la lengua de llegada en "-es.txt", ejecutaríamos el programa utilizando las opciones --r1 y --r2, de la siguiente manera:
+
+`python3 MTUOC-create-batchfile.py --dirSL 2023-seg-en/ --dirTL 2023-seg-es --dirALI 2023-ali-en-es --batchfile batchfile.txt --r1 en.txt --r2 es.txt`
+
+Observad el contenido del archivo batchfile.txt
+
+Ahora ya podemos alinear todos los archivos con una única instrucción:
+
+`./hunalign -batch hunapertium-en-es.dic -text -utf -realign batchfile.txt`
+ 
+En el directior 2023-ali-en-es tendremos todos los archivos alineados.
+
+### Paso 4. Selección de los segmentos
+
+La selección de los archivos la realizaremos con el programa selectAlignmentsDir.py, de la siguiente manera (recuerda que la opción -h muestra la ayuda del programa).
+
+`python3 selectAlignmentsDir.py -i 2023-ali-en-es/ -o alineaciones-seleccionadas-eng-spa.txt -c 0`
+
+### Paso 5. Conversión al formato final
+
+En este paso no cambia nada respecto a la alineación de dos documentos, por lo que podéis repetir las acciones explicadas anteriormente.
