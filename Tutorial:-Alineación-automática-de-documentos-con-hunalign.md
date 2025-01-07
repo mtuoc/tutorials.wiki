@@ -130,8 +130,8 @@ Para convertir el archivo alineacion-unic-eng-spa.txt a TMX podemos escribir:
 
 La ventaja de utilizar hunalign respecto LF-Aligner, además de tener más control sobre todos los parámetros, es la posibilidad de alinear cientos o miles de pares de documentos de una manera muy rápida. En este apartado aprenderemos a alinear unos 260 pares de documentos docx que podéis encontrar en los siguientes archivos comprimidos:
 
-* [2023-en.zip](https://github.com/mtuoc/seminario_online_TAN/blob/main/semana_2/2023-en.zip)
-* [2023-es.zip](https://github.com/mtuoc/seminario_online_TAN/blob/main/semana_2/2023-es.zip)
+* [2023-en.zip](https://github.com/mtuoc/tutorials/blob/main/Hunalign/2023-en.zip)
+* [2023-es.zip](https://github.com/mtuoc/tutorials/blob/main/Hunalign/2023-es.zip)
 
 Descarga y descomprime estos archivos.
 
