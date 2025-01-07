@@ -4,7 +4,7 @@ Su uso es muy fácil y simplemente es necesario ponerlo en marcha e ir siguiendo
 
 Podéis alinear los archivos que queráis, pero para hacer la prueba os propongo los siguientes archivos:
 
-* [N2130752-eng.docx](https://github.com/mtuoc/seminario_online_TAN/blob/main/semana_2/N2130752-eng.docx)
-* [N2130755-spa.docx](https://github.com/mtuoc/seminario_online_TAN/blob/main/semana_2/N2130755-spa.docx)
+* [N2130752-eng.docx](https://github.com/mtuoc/tutorials/blob/main/LF-ALigner/N2130752-eng.docx)
+* [N2130755-spa.docx](https://github.com/mtuoc/tutorials/blob/main/LF-ALigner/N2130755-spa.docx)
 
 La explicación detallada del uso de este programa la podéis encontrar en el siguiente [video](https://youtu.be/fzXvpHDKzpg).
