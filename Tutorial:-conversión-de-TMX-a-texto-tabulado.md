@@ -120,3 +120,20 @@ La opción `-noTags` elimina todas las etiquetas HTML/XML de los segmentos. La o
 La opción `--noEntities` reemplaza las entidades HTML/XML por sus correspondietens caracteres.
 
 La opción `--fixencoding` intenta reparar los posibles errores de codificación de carácteres que pueda haber en el archivo.
+
+Ahora ya podemos escribir la instucción, como por ejemplo:
+
+`python MTUOC-TMX2tabtxt.py -i gnome.tmx -o gnome-eng-spa.txt -s en en-GB eng -t es es-ES spa --noTags --noEntities --fixencoding`
+
+También podemos utilizar la versión GUI:  MTUOC-TMX2tabtxt-GUI.py o MTUOC-TMX2tabtxt-GUI.exe, que presenta la siguiente interfaz:
+
+![](https://github.com/mtuoc/tutorials/blob/main/images/MTUOC-TMX2tabtxt-GUI.JPG)
+
+
+También podemos utilizar la versión DIR, que trata todos los archivos de un directorio:
+
+`python MTUOC-TMX2tabtxtDIR.py -d directorio -o corpus-eng-spa.txt -s en en-GB eng -t es es-ES spa --noTags --noEntities --fixencoding`
+
+o bien la versión con interfaz gráfica: MTUOC-TMX2tabtxtDIR-GUI.py o MTUOC-TMX2tabtxtDIR-GUI.exe, con la siguiente interfaz gáfica:
+
+![](https://github.com/mtuoc/tutorials/blob/main/images/MTUOC-TMX2tabtxtDIR-GUI.JPG)
