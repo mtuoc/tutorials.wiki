@@ -4,7 +4,7 @@ Este tutorial lo dedicaremos a aprender a crear corpus comparables a partir de l
 
 # 2. Lectura recomendada
 
-Esta semana os recomiendo la lectura de un artículo que habla de cómo se ha creado el corpus Wikimatrix, ya que tiene cierta relación con lo que vamos a hacer esta semana nosotros.
+En este tutorial os recomiendo la lectura de un artículo que habla de cómo se ha creado el corpus Wikimatrix, ya que tiene cierta relación con lo que vamos a hacer nosotros.
 
 [Schwenk, H., Chaudhary, V., Sun, S., Gong, H., & Guzmán, F. (2021, April). WikiMatrix: Mining 135M Parallel Sentences in 1620 Language Pairs from Wikipedia. In Proceedings of the 16th Conference of the European Chapter of the Association for Computational Linguistics: Main Volume (pp. 1351-1361).](https://aclanthology.org/2021.eacl-main.115/)
 
@@ -20,7 +20,7 @@ La [Wikipedia](https://www.wikipedia.org/) es una enciclopedia colaborativa que 
 
 * Hay proyectos que convierten los contenidos de la Wikipedia en bases de datos, por ejemplo [dBPedia](https://www.dbpedia.org/)
 
-* Todo el contenido de la Wikipedia es descargable mediate los [dumps](https://dumps.wikimedia.org/). Son archivos muy voluminosos, en la segunda parte de esta semana aprenderemos a trabajar con estos archivos.
+* Todo el contenido de la Wikipedia es descargable mediate los [dumps](https://dumps.wikimedia.org/). Son archivos muy voluminosos, en la segunda parte de este tutorial aprenderemos a trabajar con estos archivos.
 
 
 # 4. Creación de corpus comparables con CCWikipedia
