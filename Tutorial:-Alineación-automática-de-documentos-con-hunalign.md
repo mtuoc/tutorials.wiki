@@ -41,7 +41,7 @@ Veréis que se han creado archivos de texto añadiendo la extensión .txt a los 
 
 ### Paso 2. Segmentación de los archivos
 
-Este paso se puede realizar también con muchos programas y yo os propongo utilizar [https://github.com/mtuoc/MTUOC-segmenter](https://github.com/mtuoc/MTUOC-segmenter). Aquí utilizaremos un segmentador que se basa en un archivo SRX (*Segmentation Rules eXchange*). Con el programa se proporciona un archivo segment.srx, pero podéis utilizar cualquier otro archivo SRX. Abrid el archivo segment.srx con un buen editor de textos y observad el contenido. Veréis que hay una serie de lenguas que disponen de reglas específicas, si vuestras lenguas de trabajo no están incluídas en este archivo srx, podéis utilizar la lengua Generic, buscar otro archivo srx o mira el apartado **Más sobre segmentación** más adelante en esta misma semana.
+Este paso se puede realizar también con muchos programas y yo os propongo utilizar [https://github.com/mtuoc/MTUOC-segmenter](https://github.com/mtuoc/MTUOC-segmenter). Aquí utilizaremos un segmentador que se basa en un archivo SRX (*Segmentation Rules eXchange*). Con el programa se proporciona un archivo segment.srx, pero podéis utilizar cualquier otro archivo SRX. Abrid el archivo segment.srx con un buen editor de textos y observad el contenido. Veréis que hay una serie de lenguas que disponen de reglas específicas, si vuestras lenguas de trabajo no están incluídas en este archivo srx, podéis utilizar la lengua Generic, o buscar otro archivo srx.
 
 La explicación del programa se puede encontrar en su [Wiki](https://github.com/aoliverg/MTUOC-segmenter/wiki/MTUOC%E2%80%90segmenter-(eng)), por lo que aquí únicamente presentamos las instrucciones necesarias. De nuevo, no olvides instalar los prerequisitos como ya hemos explicado.
 
@@ -67,7 +67,7 @@ Para alinear con hunalign es necesario disponer de un diccionario bilingüe en e
 
 `touch null.dic`
 
-Con los archivos de esta semana distribuimos el diccionario hunapertium-en-es.dic
+Con los archivos de este tutoria distribuimos el diccionario hunapertium-en-es.dic
 
 `./hunalign hunapertium-en-es.dic N2130752-seg-eng.docx.txt N2130755-seg-spa.docx.txt -text -utf -realign > alineacion-eng-spa.txt`
 
