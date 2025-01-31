@@ -10,7 +10,7 @@ En aquest tutorial us recomano la lectura d'un article que parla de com s'ha cre
 
 # 3. Viquipèdia
 
-La [Viquipèdia] (https: // www.wikipedia.org /) és una enciclopèdia col·laborativa disponible en unes 300 llengües diferents. Sobre la Viquipèdia cal tenir en compte el següent:
+La [Viquipèdia](https: // www.wikipedia.org /) és una enciclopèdia col·laborativa disponible en unes 300 llengües diferents. Sobre la Viquipèdia cal tenir en compte el següent:
 
 * Les Viquipèdies en cada llengua són independents. Encara que dues Viquipèdies tinguin un article sobre el mateix tema, no significa que siguin traduccions. Els articles es generen de manera independent, encara que és cert que sovint es parteix de la traducció d'un article en una altra llengua. Per tant, no es pot esperar que els articles sobre el mateix tema en dues llengües siguin traduccions. 
 
