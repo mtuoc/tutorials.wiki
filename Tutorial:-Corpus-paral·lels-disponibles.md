@@ -20,7 +20,7 @@ Ara baixeu algun corpus petit, per exemple l'EMEA amb poc més d'1M de segments 
 
 # 3. ELRC-SHARE
 
-[ELRC- SHARE] (https:/elrc- share.eu) és un repositori de dades lingüístiques que conté aproximadament 6,000 conjunts de dades de diferents mides. És important tenir en compte que aquests recursos   tenen diferents llicències d'accés i que no totes elles són lliures.  Explora els corpus NTEU, que són els que s'han emprat per a entrenar els sistemes de traducció automàtica neuronal [eTranslation] (htts:/commission.europa.eu/resources-partners/etranslation_ es).
+[ELRC- SHARE](https:/elrc- share.eu) és un repositori de dades lingüístiques que conté aproximadament 6,000 conjunts de dades de diferents mides. És important tenir en compte que aquests recursos   tenen diferents llicències d'accés i que no totes elles són lliures.  Explora els corpus NTEU, que són els que s'han emprat per a entrenar els sistemes de traducció automàtica neuronal [eTranslation](htts:/commission.europa.eu/resources-partners/etranslation_ es).
 
 # 4. Formats habituals dels corpus paral·lels
 
