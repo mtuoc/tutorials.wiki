@@ -10,7 +10,7 @@ En aquest tutorial també veurem els principals formats en què es distribueixen
 
 # 3. Opus Corpus
 
-Hi ha un repositori que destaca principalment: [Opus Corpora] (https:/opus.nlpl.eu /). Accediu a aquest recurs i inspeccioneu-lo detingudament. Com veureu, hi ha un cercador on podeu posar la llengua de partida i la d'arribada. Si poseu a la llengua de partida anglès i a la d'arribada espanyol, observeu quants corpus apareixen. Us apareix una taula amb estadístiques bàsiques amb el nombre de segments i tokens. És important  veure que cada nom de corpus és un enllaç i en clicar-hi us dirigeix a una pàgina on s'expliquen els detalls del corpus especificat.
+Hi ha un repositori que destaca principalment: [Opus Corpora](https:/opus.nlpl.eu /). Accediu a aquest recurs i inspeccioneu-lo detingudament. Com veureu, hi ha un cercador on podeu posar la llengua de partida i la d'arribada. Si poseu a la llengua de partida anglès i a la d'arribada espanyol, observeu quants corpus apareixen. Us apareix una taula amb estadístiques bàsiques amb el nombre de segments i tokens. És important  veure que cada nom de corpus és un enllaç i en clicar-hi us dirigeix a una pàgina on s'expliquen els detalls del corpus especificat.
 
 Un aspecte molt important a tenir en compte sobre aquests corpus és que ni la llengua de partida del corpus no té per què ser la llengua real original ni la d'arribada la traducció. Per exemple, en un corpus anglès - espanyol, en un segment potser l'anglès és l'original i l'espanyol la traducció, però en un altre podria ser a la inversa o fins i tot que les dues llengües siguin en realitat la traducció d'una tercera que seria l'original. Mirant la descripció detallada del corpus podrem saber, o millor dit, intuir, si són en realitat els originals o no.
 
@@ -20,7 +20,7 @@ Ara baixeu algun corpus petit, per exemple l'EMEA amb poc més d'1M de segments 
 
 # 3. ELRC-SHARE
 
-[ELRC- SHARE](https:/elrc- share.eu) és un repositori de dades lingüístiques que conté aproximadament 6,000 conjunts de dades de diferents mides. És important tenir en compte que aquests recursos   tenen diferents llicències d'accés i que no totes elles són lliures.  Explora els corpus NTEU, que són els que s'han emprat per a entrenar els sistemes de traducció automàtica neuronal [eTranslation](htts:/commission.europa.eu/resources-partners/etranslation_ es).
+[ELRC- SHARE](https:/elrc-share.eu) és un repositori de dades lingüístiques que conté aproximadament 6,000 conjunts de dades de diferents mides. És important tenir en compte que aquests recursos   tenen diferents llicències d'accés i que no totes elles són lliures.  Explora els corpus NTEU, que són els que s'han emprat per a entrenar els sistemes de traducció automàtica neuronal [eTranslation](htts:/commission.europa.eu/resources-partners/etranslation_es).
 
 # 4. Formats habituals dels corpus paral·lels
 
