@@ -35,6 +35,12 @@ El sitemap, como ya hemos comentado, es un archivo que contiene un conjunto de e
 
 ```python3 MTUOC-sitemap.py -u https://medlineplus.gov```
 
+O bien utilizar la versión GUI (MTUOS-sitemapGUI) que al ponerla en marcha muestra la siguiente interfaz:
+
+![](https://github.com/mtuoc/tutorials/blob/main/images/MTUOC-sitemapGUI.JPG)
+
+donde símplemente tendremos que escribir la URL y hacer clic en **Get sitemap!**
+
 Esto creará el archivo [sitemap-medlineplus_gov.txt](https://raw.githubusercontent.com/mtuoc/seminario_online_TAN/main/semana_3/sitemap-medlineplus_gov.txt)
 
 Sobre el archivo sitemap hay que tener en cuenta lo siguiente:
