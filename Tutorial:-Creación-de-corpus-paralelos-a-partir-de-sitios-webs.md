@@ -56,6 +56,10 @@ Una vez ya disponemos del archivo sitemap podemos descargar el sitio web. Esta d
 
 La descarga de un sitio web puede ser muy lenta y llevar horas e incluso días. El programa deja tiempos aleatorios sin hacer descargas para evitar que el servidor del sitio web lo detecte como algún tipo de ataque y bloquee su IP.
 
+La descarga del sitio web la podremos realizar tanto desde el terminal como desde una aplicación gráfica:
+
+### Desde el terminal
+
 Para hacer la descarga del sitio web utilizaremos el programa MTUOC-download-from-sitemap.py. Este programa dispone de la opción -h que muestra la ayuda:
 
 ```
@@ -104,6 +108,16 @@ Prueba ahora con esta estrategia si estás en Windows con WSL y con selenium (qu
 ```python3 MTUOC-download-from-sitemap.py -f sitemap-medlineplus_gov.txt```
 
 Después de muchas horas habréis descargado el sitio "entero". Como puede tardar mucho podéis dejarlo descargando durante un rato y después obtener el resultado de la descarga de este enlace: [http://lpg.uoc.edu/seminarioTAN/semana_3/download.zip](http://lpg.uoc.edu/seminarioTAN/semana_3/download.zip)(Si la descarga da error, copia el enlace y engánchalo en el navegador)
+
+### Mediante la aplicaciób gráfica
+
+Podemos utilizar el programa MTUOC-download-from-sitemapGUI que al ejecutarse muestra la siguiente interfaz gráfica:
+
+![](https://github.com/mtuoc/tutorials/blob/main/images/MTUOC-download-from-sitemapGUI.JPG)
+
+Las opciones son las mismas que en la versión de terminal explicadas más arriba.
+
+### Archivo log
 
 Mientras el programa realiza la descarga genera un archivo de log. Este archivo es muy interesante para analizar los errores que se han producido, reanudar una descarga que se ha detenido, etc. El archivo log de la descarga de medline lo podéis obtener de [aquí](https://raw.githubusercontent.com/mtuoc/seminario_online_TAN/main/semana_3/logdescargamedline.txt). El archivo tiene la siguiente estructura.
 
