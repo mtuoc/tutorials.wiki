@@ -109,7 +109,7 @@ Prueba ahora con esta estrategia si estás en Windows con WSL y con selenium (qu
 
 Después de muchas horas habréis descargado el sitio "entero". Como puede tardar mucho podéis dejarlo descargando durante un rato y después obtener el resultado de la descarga de este enlace: [http://lpg.uoc.edu/seminarioTAN/semana_3/download.zip](http://lpg.uoc.edu/seminarioTAN/semana_3/download.zip)(Si la descarga da error, copia el enlace y engánchalo en el navegador)
 
-### Mediante la aplicaciób gráfica
+### Mediante la aplicación gráfica
 
 Podemos utilizar el programa MTUOC-download-from-sitemapGUI que al ejecutarse muestra la siguiente interfaz gráfica:
 
