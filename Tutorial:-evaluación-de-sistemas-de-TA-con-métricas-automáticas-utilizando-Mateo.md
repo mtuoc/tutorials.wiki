@@ -34,4 +34,14 @@ El uso es extremadamente intuitivo y no requiere demasiadas explicaciones. Lo im
 
 * Referencia (Reference file): es el archivo que contiene la traducción de referencia de los segmentos del archivo de evaluación. (por ejemplo eval.es)
 * Original (Source file): es el archivo que contiene el original del conjunto de evaluación) (por ejemplo eval.en)
-* 
+* Hipótesis (que dependiendo de cuántos sistemas comparéis será System #1 file): la traducción automática con el sistema bajo evaluación (por ejemplo eval.en-Apertium.ca)
+
+Es importante tener en cuenta que podremos tantas hipótesis como sistemas estemos comparando. El número de sistemas a comparar se puede establecer con la opción How many systems do you wish to compare? (max. 4).
+
+# 3.1. Selección de las métricas
+
+# 3.2. Evaluación de un único sistema
+
+# 3.3. Comparación de diversos sistemas
+
+
