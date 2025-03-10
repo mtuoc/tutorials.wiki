@@ -40,7 +40,60 @@ Es importante tener en cuenta que podremos tantas hipótesis como sistemas estem
 
 ## 3.1. Selección de las métricas
 
+El primer paso consiste en seleccionar las métricas. Se trata símplemente de marcar las métricas que queremos utilizar:
+
+![](https://github.com/mtuoc/tutorials/blob/main/images/mateo-metric-selection.JPG)
+
+La métrica COMET tarda bastante en calcularse. Os aconsejo probar primero con otras métricas (BLEU, chrF2 y TER) y cuando os funcione todo bien incluir también COMET.
+
 ## 3.2. Evaluación de un único sistema
 
+Después se tienen que subir los archivos de evaluación, utilizando Drag and drop o bien el botón Browse. En la siguiente imagen se puede observar el resultado de subir los archivos (los nombres dependerán de tus archivos concretos):
+
+![](https://github.com/mtuoc/tutorials/blob/main/images/mateo-input-data-1.JPG)
+
+Una vez subidos los archivos haz clic en el botón Evaluate MT.
+
+Cuando finaliza la evaluación Mateo ofrece los resultados en diversos formatos, entre ellos una tabla como la siguiente:
+
+![](https://github.com/mtuoc/tutorials/blob/main/images/mateo-results-1.JPG)
+
+
 ## 3.3. Comparación de diversos sistemas
+
+Es interesante comparar diversos sistemas, ya que los valores de las métricas automáticas por sí solos ofrecen poca información. Si dispones del mismo conjunto de evaluación traducido con otro sistema, puedes incluirlo en la evaluaación. Si no, Mateo ofrece la posibilidad de traducir tu conjunto de evaluación con el sistema NLLB. 
+
+Para ello ves a Translate en el menú lateral y configura el traductor y sube el archivo a traducir, como en la siguiente imagen:
+
+![](https://github.com/mtuoc/tutorials/blob/main/images/mateo-translate.JPG)
+
+Ten en cuenta que la traducción puede tardar un buen rato y que aunque la barra de proceso marque el 100%, hasta que la icona RUNNING de la parte superior derecha no se ha detenido, la traducción no ha finalizado y no la puedes descargar. Cuando realmente acaba, aparece lo siguiente:
+
+![](https://github.com/mtuoc/tutorials/blob/main/images/mateo-translate-2.JPG)
+
+Descarga el archivo de texto de la traducción y ponlo en el mismo directorio que el conjunto de evaluación. Ahora podemos realizar la comparación de los sistemas.
+
+La selección de métricas es exactamente igual que en el caso de la evaluación de un único sistema. 
+
+En cuanto a la selección de archivos, ahora tendremos que indicar 2 en How many systems do you wish to compare? (max. 4) y nos aparecerá la opción de subir dos hipótesis. Una vez todo seleccionado, tendremos algo similar a lo siguiente (con los nombres reales de tus archivos):
+
+![](https://github.com/mtuoc/tutorials/blob/main/images/mateo-input-data-2.JPG)
+
+Ahora ya podemos hacer clic a Evaluate MT y observar los resultados, que se ofrecen en diversos formatos, entre ellos la tabla:
+
+![](https://github.com/mtuoc/tutorials/blob/main/images/mateo-results-2.JPG)
+
+Fijaros que el sistema traducido por el propio Mateo utilizando el NLLB (con nombre translations) es mucho mejor que Apertium. Era esperable ya que Apertium es un sistema de reglas y NLLB es neuronal.
+
+Sobre la evaluación podéis consultar todos los detalles en la documentación Mateo (las medidas se describen en [https://mateo.ivdnt.org/Background](https://mateo.ivdnt.org/Background). Pero tened en cuenta lo siguiente:
+
+* El primer sistema que pongamos (es decir, el primer archivo de hipótesis) constiuirá el _baseline_ y el resto de sistemas se compararán con este.
+* En todos los sistemas menos el primero aparece un valor de significancia estadística (p). Si viene marcado con * quiere decir que la diferencia con el de referencia es estadísticamente significativa. 
+
+Ahora no oblidéis probar también la medida COMET, que tardará un buen rato en calcularse.
+
+
+
+
+
 
