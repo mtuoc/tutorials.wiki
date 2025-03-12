@@ -15,7 +15,7 @@ Und wir werden Programme haben, um zwei Aktionen durchzuführen:
 * Sprachcodes der TMX-Datei oder -Dateien erkennen.
 * Konvertieren Sie die TMX-Datei(en) in eine tabellarische Textdatei.
 
-In der letzten [release](https://github.com/mtuoc/MTUOC-TMX2tabtxt/releases] werden auch die für Windows ausführbaren Versionen von Programmen mit grafischer Benutzeroberfläche verteilt. 
+In der letzten [release](https://github.com/mtuoc/MTUOC-TMX2tabtxt/releases) werden auch die für Windows ausführbaren Versionen von Programmen mit grafischer Benutzeroberfläche verteilt. 
 
 # 2. Erkennung von Sprachcodes
 
