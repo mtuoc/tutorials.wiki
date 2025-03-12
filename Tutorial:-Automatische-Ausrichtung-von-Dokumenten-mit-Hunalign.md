@@ -1,6 +1,6 @@
 # 1. Einleitung
 
-In diesem Tutorial werden wir lernen, wie man Dokumente mit [Hunalign] (https://github.com/danielvarga/hunalign) ausrichtet, einem Programm, das schon viele Jahre alt ist, aber immer noch sehr aktiv bei der Erstellung von parallelen Korpora eingesetzt wird. Es ist ein Terminal-Programm, dass es uns ermöglicht, mehr Kontrolle über den gesamten Prozess zu haben und eine große Anzahl von Dokumenten gleichzeitig auf eine sehr agile Weise auszurichten.
+In diesem Tutorial werden wir lernen, wie man Dokumente mit [Hunalign](https://github.com/danielvarga/hunalign) ausrichtet, einem Programm, das schon viele Jahre alt ist, aber immer noch sehr aktiv bei der Erstellung von parallelen Korpora eingesetzt wird. Es ist ein Terminal-Programm, dass es uns ermöglicht, mehr Kontrolle über den gesamten Prozess zu haben und eine große Anzahl von Dokumenten gleichzeitig auf eine sehr agile Weise auszurichten.
 
 # 2. Empfohlenes Lesen
 
