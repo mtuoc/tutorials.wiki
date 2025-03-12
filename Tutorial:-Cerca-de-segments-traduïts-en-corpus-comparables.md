@@ -17,7 +17,7 @@ Els passos per a buscar segments equivalents de traducció en corpus no paral·l
 * Comparem els vectors resultants corresponents als segments a L1 amb totes les representacions vectorials dels segments en L2.
     Si un segment a L1 té un segment a L2 amb vectors prou similars, aquests segments a L1 i L2 probablement seran equivalents de traducció.
 
-Aquest procés el podem realitzar amb els programes MTUOC-bitext_mining.py i MTUOC-bitext_mining-GPU.py del repostori https:/github.com/mtuoc/MTUOC-aligner. Els dos programes són el mateix, però el segon permet utilitzar unitats GPU. El procés de representació en vectors i la cerca de vectors similars té un gran cost computacional, de manera que es fa necessari en moltes ocasions utilitzar unitats GPU.
+Aquest procés el podem realitzar amb els programes MTUOC-bitext_mining.py i MTUOC-bitext_mining-GPU.py del repostori (https:/github.com/mtuoc/MTUOC-aligner). Els dos programes són el mateix, però el segon permet utilitzar unitats GPU. El procés de representació en vectors i la cerca de vectors similars té un gran cost computacional, de manera que es fa necessari en moltes ocasions utilitzar unitats GPU.
 
 Per provar aquests algoritmes utilitzarem el resultat de la conversió a text de la descàrrega de medline amb el programa genèric, que si recordeu creava dos arxius de text, un amb tots els segments en anglès i un d'altre amb tots els segments en espanyol. Podeu descarregar aquests fitxers dels següents enllaços:
 
