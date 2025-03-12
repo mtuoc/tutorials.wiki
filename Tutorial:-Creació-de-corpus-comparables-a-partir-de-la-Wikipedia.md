@@ -6,8 +6,7 @@ Aquest tutorial el dedicarem a aprendre a crear corpus comparables a partir de l
 
 En aquest tutorial us recomano la lectura d'un article que parla de com s'ha creat el corpus Wikimatrix, ja que té certa relació amb el que farem nosaltres.
 
-[Schwenk, H., Chaudhary, V., Sun, S., Gong, H., & Guzmán, F. (2021, April). WikiMatrix: Mining 135M Parallel Sentences in 1620 Language Pairs from Wikipedia. In Proceedings of the 16th Conference of the European Chapter of the Association for Computational Linguistics: Main Volume (pp. 1351-1361). 
- (https://aclanthology.org/2021.eacl-main.115/)
+[Schwenk, H., Chaudhary, V., Sun, S., Gong, H., & Guzmán, F. (2021, April). WikiMatrix: Mining 135M Parallel Sentences in 1620 Language Pairs from Wikipedia. In Proceedings of the 16th Conference of the European Chapter of the Association for Computational Linguistics: Main Volume (pp. 1351-1361).](https://aclanthology.org/2021.eacl-main.115/)
 
 # 3. Viquipèdia
 
