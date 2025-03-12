@@ -18,7 +18,7 @@ La [Viquipèdia](https://www.wikipedia.org/) és una enciclopèdia col·laborati
 
 * Els articles estan classificats per temes basats en una sèrie de categories. Aquestes categories en principi són lliures, però hi ha una sèrie de categories molt utilitzades que solen ser comunes. Aquestes categories, a més a més, poden estar relacionades amb àrees de coneixement. Mira: [Wikipedia: Contents/progies](https://en.wikipedia.org/wiki/Wikipedia:Contents/proegories).
 
-* Hi ha projectes que converteixen els continguts de la Viquipèdia en bases de dades, per exemple [dBPedia](https:/www.dbpedia.org/)
+* Hi ha projectes que converteixen els continguts de la Viquipèdia en bases de dades, per exemple [dBPedia](https://www.dbpedia.org/)
 
 * Tot el contingut de la Viquipèdia és descarregable a través dels [dumps](https:/dumps.wikimèdia.org/). Són fitxers molt voluminosos. A la segona part d'aquest tutorial aprendrem a treballar amb ells.
 
