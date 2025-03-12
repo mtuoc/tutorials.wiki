@@ -46,7 +46,7 @@ And now we can run the program as follows:
 
 The process without GPU is rather slow, so patience.
 
-You can download the result directly from: [http://lpg.uoc.edu/seminarioTAN/week_4/aliSBERT-uniq-brut-eng-spa.txt] (http://lpg.uoc.edu/seminarioTAN/week_4/aliSBERT-uniq-brut-eng-spa.txt)
+You can download the result directly from: [http://lpg.uoc.edu/seminarioTAN/week_4/aliSBERT-uniq-brut-eng-spa.txt](http://lpg.uoc.edu/seminarioTAN/week_4/aliSBERT-uniq-brut-eng-spa.txt)
 
 The alignment consists of the segment on the L1, tabulator, the segment on the L2, tabulator and a confidence index. The results are sorted by this confidence index.
 
