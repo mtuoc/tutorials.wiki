@@ -125,11 +125,11 @@ Si no disposem de GPU farem (però recordeu que el procés pot ser molt lent):
 Podeu descarregar els resultats dels processos dels següents enllaços:
 
 
-* Articles en anglès: http: // lpg.uoc.edu/seminarioTAN/setmana_ 5/medicine-eng.zip
-* Articles en espanyol: http: // lpg.uoc.edu/seminarioTAN/setmana_ 5/medicine-spa.zip
-* Articles en anglès segmentats: http: // lpg.uoc.edu/seminarioTAN/semana_ 5/medicine-seg-eng.zip
-* Articles en espanyol segmentats: http: // lpg.uoc.edu/seminarioTAN/semana_ 5/medicine-seg-spa.zip
-* Resultat de l'alineació: http: // lpg.uoc.edu/seminarioTAN/semana_5/medicine-aligne-brut-eng-spa.txt
+* Articles en anglès: http://lpg.uoc.edu/seminarioTAN/setmana_5/medicine-eng.zip
+* Articles en espanyol: http://lpg.uoc.edu/seminarioTAN/setmana_5/medicine-spa.zip
+* Articles en anglès segmentats: http://lpg.uoc.edu/seminarioTAN/semana_5/medicine-seg-eng.zip
+* Articles en espanyol segmentats: http://lpg.uoc.edu/seminarioTAN/semana_5/medicine-seg-spa.zip
+* Resultat de l'alineació: http://lpg.uoc.edu/seminarioTAN/semana_5/medicine-aligne-brut-eng-spa.txt
 
 Si observeu el resultat de l'alineació, veureu que en les primeres posicions (recordeu que el fitxer d'alineació està ordenat amb les alineacions amb índexs de confiança més grans a les primeres disposicions) hi ha alineacions anglès - anglès. Això es deu a que en els articles en espanyol hi ha també segments en anglès i per això s'alineen. Però això ho podrem filtrar automàticament mitjançant tècniques de neteja de corpus, que veurem la setmana que ve.
 
