@@ -20,7 +20,7 @@ Laden Sie nun einen kleinen Korpus herunter, z. B. den EMEA-Korpus mit knapp üb
 
 # 3. ELRC-SHARE
 
-[ELRC-SHARE](https://elrc-share.eu) ist ein sprachliches Datenarchiv mit etwa 6.000 Datensätzen unterschiedlicher Größe. Es ist wichtig zu beachten, dass diese Ressourcen  unterschiedliche Zugangslizenzen haben und nicht alle kostenlos sind. Es erforscht die NTEU-Korpora, die zum Training neuronaler maschineller Übersetzungssysteme verwendet wurden [eTranslation] (https://commission.europa.eu/resources-partners/etranslation_es).
+[ELRC-SHARE](https://elrc-share.eu) ist ein sprachliches Datenarchiv mit etwa 6.000 Datensätzen unterschiedlicher Größe. Es ist wichtig zu beachten, dass diese Ressourcen  unterschiedliche Zugangslizenzen haben und nicht alle kostenlos sind. Es erforscht die NTEU-Korpora, die zum Training neuronaler maschineller Übersetzungssysteme verwendet wurden [eTranslation](https://commission.europa.eu/resources-partners/etranslation_es).
 
 # 4. Standardformate für parallele Korpus
 
@@ -71,5 +71,5 @@ cut -f 2 corpus-SL-TL.txt > corpus.TL
 
 ## 5.3. Konvertierung von TMX-Datei in tabellierten Text
 
-Für diese Konvertierung können wir die Programme aus dem folgenden Repository verwenden: [https://github.com/mtuoc/MTUOC-TMX2tabtxt](https://github.com/mtuoc/MTUOC-TMX2tabtxt). Eine ausführliche Erklärung, wie man diese Konvertierung durchführt, finden Sie im [Tutorial: TMX to Tabular Text Conversion] (https://github.com/mtuoc/tutorials/wiki/Tutorial:-conversi%C3%B3n-de-TMX-a-texto-tabulado).
+Für diese Konvertierung können wir die Programme aus dem folgenden Repository verwenden: [https://github.com/mtuoc/MTUOC-TMX2tabtxt](https://github.com/mtuoc/MTUOC-TMX2tabtxt). Eine ausführliche Erklärung, wie man diese Konvertierung durchführt, finden Sie im [Tutorial: TMX to Tabular Text Conversion](https://github.com/mtuoc/tutorials/wiki/Tutorial:-conversi%C3%B3n-de-TMX-a-texto-tabulado).
 
