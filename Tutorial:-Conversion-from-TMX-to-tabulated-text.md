@@ -15,7 +15,7 @@ And we will have programs to do two actions:
 * Detect the language codes of the TMX file or files.
 * Convert the TMX file(s) into a tabulated text file.
 
-The latest available [release] (https://github.com/mtuoc/MTUOC-TMX2tabtxt/releases) also distributes Windows executable versions of graphical user interface programs. 
+The latest available [release](https://github.com/mtuoc/MTUOC-TMX2tabtxt/releases) also distributes Windows executable versions of graphical user interface programs. 
 
 # 2. Detection of language codes
 
