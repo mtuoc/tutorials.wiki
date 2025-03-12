@@ -1,6 +1,6 @@
 # 1. Introduction
 
-This tutorial will be dedicated to learning to create comparable corpus from [Wikipedia] (https://www.wikipedia.org/). This can be a very interesting resource, as this encyclopedia is in many languages and speaks many subjects. 
+This tutorial will be dedicated to learning to create comparable corpus from [Wikipedia](https://www.wikipedia.org/). This can be a very interesting resource, as this encyclopedia is in many languages and speaks many subjects. 
 
 # 2. Recommended reading
 
@@ -10,22 +10,22 @@ In this tutorial I recommend reading an article that talks about how the Wikimat
 
 # 3. Wikipedia
 
-[Wikipedia] (https://www.wikipedia.org/) is a collaborative encyclopedia available in some 300 different languages. The following should be taken into account about Wikipedia:
+[Wikipedia](https://www.wikipedia.org/) is a collaborative encyclopedia available in some 300 different languages. The following should be taken into account about Wikipedia:
 
 * Wikipedias in each language are independent. Even if two wikipedias have an article on the same subject, it doesn't mean they're translations. Articles are produced independently, although it is true that they are often part of the translation of an article into another language. Therefore, articles on the same subject in two languages cannot be expected to be translations. 
 
 * Wikipedia articles have an interlinguistic link, so that from an article in one language you can go directly to the same article in another language.
 
-* Items are classified by topic based on a number of categories. These categories are normally free, but there are a number of widely used categories that are generally common. These categories may also be related to areas of knowledge. Check: [Wikipedia:Contents/Categories] (https://en.wikipedia.org/wiki/Wikipedia:Contents/Categories).
+* Items are classified by topic based on a number of categories. These categories are normally free, but there are a number of widely used categories that are generally common. These categories may also be related to areas of knowledge. Check: [Wikipedia:Contents/Categories](https://en.wikipedia.org/wiki/Wikipedia:Contents/Categories).
 
-* There are projects that convert Wikipedia contents into databases, for example [dBPedia] (https://www.dbpedia.org/)
+* There are projects that convert Wikipedia contents into databases, for example [dBPedia](https://www.dbpedia.org/)
 
-* All Wikipedia content is downloadable through [dumps] (https://dumps.wikimedia.org/). They are very voluminous files, in the second part of this tutorial we will learn to work with these files.
+* All Wikipedia content is downloadable through [dumps](https://dumps.wikimedia.org/). They are very voluminous files, in the second part of this tutorial we will learn to work with these files.
 
 
 # 4. Creation of corpus comparable to CCWikipedia
 
-For this part of the activity we will use [https://github.com/aoliverg/CCWikipedia] (https://github.com/aoliverg/CCWikipedia). This application is explained in detail at [wiki] (https://github.com/aoliverg/CCWikipedia/wiki/CCWikipedia).  As you can see, there's a version with a visual interface. You can use this, but I advise you to use the version in Terminal, since you can use it even on servers without graphical interface.
+For this part of the activity we will use [https://github.com/aoliverg/CCWikipedia](https://github.com/aoliverg/CCWikipedia). This application is explained in detail at [wiki](https://github.com/aoliverg/CCWikipedia/wiki/CCWikipedia).  As you can see, there's a version with a visual interface. You can use this, but I advise you to use the version in Terminal, since you can use it even on servers without graphical interface.
 
 Remember that before starting, the database [CPfromWiki.sqlite] must be obtained (http://lpg.uoc.edu/smarterp/CPfromWiki.sqlite). ¡Do not create it, even being able to! To download it do:
 
