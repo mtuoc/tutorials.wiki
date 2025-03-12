@@ -71,5 +71,5 @@ cut -f 2 corpus-SL-TL.txt > corpus.TL
 
 ## 5.3. Conversion from TMX file to tabulated text
 
-To do this conversion we can use the programs found in the following repository: [https://github.com/mtuoc/MTUOC-TMX2tabtxt] (https://github.com/mtuoc/MTUOC-TMX2tabtxt). A detailed explanation of how to perform this conversion can be found in the [Tutorial: TMX to Tabular Text Conversion](https://github.com/mtuoc/tutorials/wiki/Tutorial:-conversi%C3%B3n-de-TMX-a-texto-tabulado).
+To do this conversion we can use the programs found in the following repository: [https://github.com/mtuoc/MTUOC-TMX2tabtxt](https://github.com/mtuoc/MTUOC-TMX2tabtxt). A detailed explanation of how to perform this conversion can be found in the [Tutorial: TMX to Tabular Text Conversion](https://github.com/mtuoc/tutorials/wiki/Tutorial:-conversi%C3%B3n-de-TMX-a-texto-tabulado).
 
