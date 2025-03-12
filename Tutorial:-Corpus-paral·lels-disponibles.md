@@ -71,5 +71,5 @@ cut -f 2 corpus-SL-TL.txt > corpus.TL
 
 ## 5.3. Conversió de fitxer TMX a text tabulat
 
-Per a fer aquesta conversió podem usar els programes que es troben en el següent repositori: [https:/github.com/mtuoc/MTUOC-TMX2tabtxt](https://github.com/mtuoc/MTUOC-TMX2tabtxt). Es pot trobar una explicació detallada de com dur a terme aquesta conversió en el [Tutorial: conversió de TMX a text tabulat](https://github.com/mtuoc/tutorials/wiki/Tutorial:-conversi% C3% B3n-de-TMX-a-text-tabulat).
+Per a fer aquesta conversió podem usar els programes que es troben en el següent repositori: [https:/github.com/mtuoc/MTUOC-TMX2tabtxt](https://github.com/mtuoc/MTUOC-TMX2tabtxt). Es pot trobar una explicació detallada de com dur a terme aquesta conversió en el [Tutorial: conversión de TMX a texto tabulado](https://github.com/mtuoc/tutorials/wiki/Tutorial:-conversi%C3%B3n-de-TMX-a-texto-tabulado).
 
