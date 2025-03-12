@@ -20,7 +20,7 @@ La [Viquipèdia](https://www.wikipedia.org/) és una enciclopèdia col·laborati
 
 * Hi ha projectes que converteixen els continguts de la Viquipèdia en bases de dades, per exemple [dBPedia](https://www.dbpedia.org/)
 
-* Tot el contingut de la Viquipèdia és descarregable a través dels [dumps](https:/dumps.wikimèdia.org/). Són fitxers molt voluminosos. A la segona part d'aquest tutorial aprendrem a treballar amb ells.
+* Tot el contingut de la Viquipèdia és descarregable a través dels [dumps](https://dumps.wikimedia.org/). Són fitxers molt voluminosos. A la segona part d'aquest tutorial aprendrem a treballar amb ells.
 
 
 # 4. Creació de corpus comparables amb CCWikipedia
