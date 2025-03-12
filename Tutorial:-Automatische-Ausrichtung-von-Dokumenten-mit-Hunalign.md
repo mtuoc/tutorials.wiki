@@ -27,7 +27,7 @@ In diesem Schritt könnt ihr die Dateien ausrichten, die ihr wollt, aber um den 
 
 Dieser erste Schritt kann mit dem Programm Ihrer Wahl durchgeführt werden. Hier ist ein Programm aus dem MTUOC-Toolkit, mit dem Sie eine große Anzahl von Formaten in Text umwandeln können: [MTUOC-any2text](https://github.com/mtuoc/MTUOC-any2text)
 
-Alle Einzelheiten zur Verwendung dieses Tools finden Sie im [Wiki] (https://github.com/mtuoc/MTUOC-any2text/wiki/MTUOC%E2%80%90any2text-(eng)), daher werde ich hier einfach die Anweisungen wiedergeben, die wir zur Durchführung der Konvertierung verwenden müssen. Vor dem Ausführen der Programme vergessen Sie nicht, die Anforderungen zu installieren.
+Alle Einzelheiten zur Verwendung dieses Tools finden Sie im [Wiki](https://github.com/mtuoc/MTUOC-any2text/wiki/MTUOC%E2%80%90any2text-(eng)), daher werde ich hier einfach die Anweisungen wiedergeben, die wir zur Durchführung der Konvertierung verwenden müssen. Vor dem Ausführen der Programme vergessen Sie nicht, die Anforderungen zu installieren.
 
 Um die Datei N2130752-eng.docx in Text umzuwandeln, schreiben wir in Terminal:
 
@@ -41,7 +41,7 @@ Sie werden sehen, dass Textdateien erstellt wurden, indem Sie die Erweiterung .t
 
 ### Schritt 2. Dateisegmentierung
 
-Dieser Schritt kann auch mit vielen Programmen durchgeführt werden, und ich schlage vor, [https://github.com/mtuoc/MTUOC-segmenter](https://github.com/mtuoc/MTUOC-segmenter] zu verwenden. Hier wird ein Segmentierer verwendet, der auf einer SRX-Datei (*Segmentation Rules eXchange*) basiert. Mit dem Programm wird eine segment.srx-Datei bereitgestellt, aber Sie können jede andere SRX-Datei verwenden. Öffnen Sie die Datei segment.srx mit einem guten Text-Editor und beobachten Sie den Inhalt. Sie werden sehen, dass es eine Reihe von Sprachen gibt, die spezifische Regeln haben. Wenn Ihre Arbeitssprachen nicht in dieser srx-Datei enthalten sind, können Sie die  Sprache Generic verwenden oder eine andere srx-Datei suchen.
+Dieser Schritt kann auch mit vielen Programmen durchgeführt werden, und ich schlage vor, [https://github.com/mtuoc/MTUOC-segmenter](https://github.com/mtuoc/MTUOC-segmenter) zu verwenden. Hier wird ein Segmentierer verwendet, der auf einer SRX-Datei (*Segmentation Rules eXchange*) basiert. Mit dem Programm wird eine segment.srx-Datei bereitgestellt, aber Sie können jede andere SRX-Datei verwenden. Öffnen Sie die Datei segment.srx mit einem guten Text-Editor und beobachten Sie den Inhalt. Sie werden sehen, dass es eine Reihe von Sprachen gibt, die spezifische Regeln haben. Wenn Ihre Arbeitssprachen nicht in dieser srx-Datei enthalten sind, können Sie die  Sprache Generic verwenden oder eine andere srx-Datei suchen.
 
 Die Erklärung des Programms finden Sie in Ihrem [Wiki](https://github.com/aoliverg/MTUOC-segmenter/wiki/MTUOC%E2%80%90segmenter-(eng)), so dass wir hier nur die notwendigen Anweisungen vorlegen. Vergiss nicht, die Voraussetzungen zu installieren, wie wir es bereits erläutert haben.
 
@@ -57,7 +57,7 @@ Beobachten Sie die segmentierten Dateien (mit more oder öffnen Sie sie in einem
 
 ### Schritt 3. Ausrichtung
 
-Ausführliche Informationen über die Verwendung dieses Tools finden Sie auf der Website [Hunalign] (https://github.com/danielvarga/hunalign). Sie können hunalign-Binärdateien für Linux, Windows und Mac auch von [https://github.com/mtuoc/hunalign](https://github.com/mtuoc/hunalign) herunterladen. Diese Dateien sind:
+Ausführliche Informationen über die Verwendung dieses Tools finden Sie auf der Website [Hunalign](https://github.com/danielvarga/hunalign). Sie können hunalign-Binärdateien für Linux, Windows und Mac auch von [https://github.com/mtuoc/hunalign](https://github.com/mtuoc/hunalign) herunterladen. Diese Dateien sind:
 
 * Für Linux: hunalign
 * Für Windows: hunalign.exe und sind auch msvcp100.dll und msvcr100.dll erforderlich
@@ -71,7 +71,7 @@ Mit den Dateien dieses Tutorials verteilen wir das hunapertium-en-de.dic Wörter
 
 `./hunalign hunapertium-en-es.dic N2130752-seg-eng.docx.txt N2130755-seg-spa.docx.txt -text -utf -realign > alineacion-eng-spa.txt`
 
-In der [Hunalign]-Dokumentation (https://github.com/danielvarga/hunalign) finden Sie die Erklärung zu jedem dieser Parameter. Jetzt haben wir in alinacion-eng-spa.txt das Ergebnis der automatischen Ausrichtung. Im Folgenden finden Sie ein Fragment:
+In der [Hunalign](https://github.com/danielvarga/hunalign) Dokumentation finden Sie die Erklärung zu jedem dieser Parameter. Jetzt haben wir in alinacion-eng-spa.txt das Ergebnis der automatischen Ausrichtung. Im Folgenden finden Sie ein Fragment:
 
 ```
 <p>	<p>	0
