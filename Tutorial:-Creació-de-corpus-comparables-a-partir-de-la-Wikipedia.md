@@ -25,7 +25,7 @@ La [Viquipèdia](https://www.wikipedia.org/) és una enciclopèdia col·laborati
 
 # 4. Creació de corpus comparables amb CCWikipedia
 
-Per a aquesta part de l'activitat farem servir [https://github.com/aoliverg/CCWikipedia](https://github.com/aoliverg/CCWikipedia). En el [wiki] (https://github.com/aoliverg/CCWikipedia/wiki/CCWikipedia) s'explica amb detall aquesta aplicació. Com veureu, hi ha una versió amb interfície visual. Podeu utilitzar aquesta, però us aconsello usar la versió a Terminal, ja que la podreu usar fins i tot en servidors sense interfície gràfica.
+Per a aquesta part de l'activitat farem servir [https://github.com/aoliverg/CCWikipedia](https://github.com/aoliverg/CCWikipedia). En el [wiki](https://github.com/aoliverg/CCWikipedia/wiki/CCWikipedia) s'explica amb detall aquesta aplicació. Com veureu, hi ha una versió amb interfície visual. Podeu utilitzar aquesta, però us aconsello usar la versió a Terminal, ja que la podreu usar fins i tot en servidors sense interfície gràfica.
 
 Recordeu que abans de començar cal obtenir la base de dades [CPfromWiki. sqlite](http:/lpg.uoc.edu/smarterp/CPfromWiki.sqlite). No la creeu vosaltres encara, encara que es pogueu! Per a baixar- la feu:
 
