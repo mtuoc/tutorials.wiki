@@ -46,7 +46,7 @@ I ara podrem executar el programa de la següent manera:
 
 El procés sense GPU és bastant lent, així que paciència.
 
-Podeu descarregar el resultat directament de: [http: // lpg.uoc.edu/seminarioTAN/semana_4/aliSBERT-uniq-brut-eng-spa.txt] (http:/lpg.uoc.edu/seminarioTAN/semana_4/aliSBERT-uniq-brut-eng-spa.txt)
+Podeu descarregar el resultat directament de: [http: // lpg.uoc.edu/seminarioTAN/semana_4/aliSBERT-uniq-brut-eng-spa.txt](http:/lpg.uoc.edu/seminarioTAN/semana_4/aliSBERT-uniq-brut-eng-spa.txt)
 
 L'alineació consisteix en el segment a l’L1, tabulador, el segment a l’L2, tabulador i un índex de confiança. Els resultats estan ordenats per aquest índex de confiança.
 
