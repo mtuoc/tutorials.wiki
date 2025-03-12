@@ -10,7 +10,7 @@ In this tutorial we will also see the main formats in which these parallel corpu
 
 # 3. Opus Corpus
 
-There is a repository that highlights mainly: [Opus Corpora] (https://opus.nlpl.eu/). Access this resource and inspect it carefully. As you will see, there is a seeker where you can put the starting language and the arrival language. If you start with English and end with Spanish, see how many corpora come out. You will find a table with basic statistics on the number of segments and tokens. It is important to remember that each corpus name is a link and by clicking on them, you go to a page where the details of the specified corpus are explained.
+There is a repository that highlights mainly: [Opus Corpora](https://opus.nlpl.eu/). Access this resource and inspect it carefully. As you will see, there is a seeker where you can put the starting language and the arrival language. If you start with English and end with Spanish, see how many corpora come out. You will find a table with basic statistics on the number of segments and tokens. It is important to remember that each corpus name is a link and by clicking on them, you go to a page where the details of the specified corpus are explained.
 
 A very important aspect to take into account about these corpus is that the starting language of the corpus does not have to be the original real language as well as the arrival one does not have to be the translation. For example, in an English-Spanish corpus, in one segment it may be English as the original and Spanish as the translation, but in another it may be the other way around or even that the two languages are in fact the translation of a third language which would be the original. By looking at the detailed description of the corpus we will be able to know, or rather intuit, whether they are in fact the originals or not.
 
@@ -71,5 +71,5 @@ cut -f 2 corpus-SL-TL.txt > corpus.TL
 
 ## 5.3. Conversion from TMX file to tabulated text
 
-To do this conversion we can use the programs found in the following repository: [https://github.com/mtuoc/MTUOC-TMX2tabtxt](https://github.com/mtuoc/MTUOC-TMX2tabtxt). A detailed explanation of how to perform this conversion can be found in the [Tutorial: TMX to Tabular Text Conversion](https://github.com/mtuoc/tutorials/wiki/Tutorial:-conversi%C3%B3n-de-TMX-a-texto-tabulado).
+To do this conversion we can use the programs found in the following repository: [https://github.com/mtuoc/MTUOC-TMX2tabtxt] (https://github.com/mtuoc/MTUOC-TMX2tabtxt). A detailed explanation of how to perform this conversion can be found in the [Tutorial: TMX to Tabular Text Conversion](https://github.com/mtuoc/tutorials/wiki/Tutorial:-conversi%C3%B3n-de-TMX-a-texto-tabulado).
 
