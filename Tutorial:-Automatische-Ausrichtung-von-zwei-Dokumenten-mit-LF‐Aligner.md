@@ -7,4 +7,4 @@ Ihr könnt die Dateien ausrichten, die ihr wollt, aber um den Test zu machen, sc
 * [N2130752-eng.docx](https://github.com/mtuoc/tutorials/blob/main/LF-ALigner/N2130752-eng.docx)
 * [N2130755-spa.docx](https://github.com/mtuoc/tutorials/blob/main/LF-ALigner/N2130755-spa.docx)
 
-Eine ausführliche Erläuterung der Verwendung dieses Programms finden Sie im folgenden [Video] (https://youtu.be/fzXvpHDKzpg).
+Eine ausführliche Erläuterung der Verwendung dieses Programms finden Sie im folgenden [Video](https://youtu.be/fzXvpHDKzpg).
