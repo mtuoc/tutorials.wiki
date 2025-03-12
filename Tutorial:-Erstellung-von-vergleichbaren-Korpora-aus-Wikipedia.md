@@ -1,6 +1,6 @@
 # 1. Einleitung
 
-In diesem Tutorial lernen wir, wie wir vergleichbare Korpora aus [Wikipedia] (https://www.wikipedia.org/) erstellen können. Dies kann eine sehr interessante Ressource sein, denn diese Enzyklopädie ist in vielen Sprachen und spricht von vielen Themen. 
+In diesem Tutorial lernen wir, wie wir vergleichbare Korpora aus [Wikipedia](https://www.wikipedia.org/) erstellen können. Dies kann eine sehr interessante Ressource sein, denn diese Enzyklopädie ist in vielen Sprachen und spricht von vielen Themen. 
 
 # 2. Empfohlenes Lesen
 
