@@ -1,6 +1,6 @@
 # 1. Introducció
 
-Aquest tutorial el dedicarem a aprendre a crear corpus comparables a partir de la [Viquipèdia] (https:/www.wikipedia.org/). Aquest pot ser un recurs molt interessant, ja que aquesta enciclopèdia està en molts idiomes i tracta molts de temes. 
+Aquest tutorial el dedicarem a aprendre a crear corpus comparables a partir de la [Viquipèdia] [https:/www.wikipedia.org/]. Aquest pot ser un recurs molt interessant, ja que aquesta enciclopèdia està en molts idiomes i tracta molts de temes. 
 
 # 2. Lectura recomanada
 
