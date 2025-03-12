@@ -41,9 +41,9 @@ You will see that text files have been created by adding the.txt extension to th
 
 ### Step 2. Files segmentation
 
-This step can also be done with many programs but I suggest to use [https://github.com/mtuoc/MTUOC-segmenter] (https://github.com/mtuoc/MTUOC-segmenter). Here we will use a segmenter based on a SRX file (*Segmentation Rules eXchange*). The program provides a segment.srx file, but you can use any other SRX file. Open the segment.srx file with a proper text editor and observe the content. You will see that there are a number of languages that have specific rules. If your working languages are not included in this srx file, you can use the Generic language, look for another srx file or take a look at the **More about segmentation** section later this week.
+This step can also be done with many programs but I suggest to use [https://github.com/mtuoc/MTUOC-segmenter](https://github.com/mtuoc/MTUOC-segmenter). Here we will use a segmenter based on a SRX file (*Segmentation Rules eXchange*). The program provides a segment.srx file, but you can use any other SRX file. Open the segment.srx file with a proper text editor and observe the content. You will see that there are a number of languages that have specific rules. If your working languages are not included in this srx file, you can use the Generic language, look for another srx file or take a look at the **More about segmentation** section later this week.
 
-The explanation of the program can be found on its [Wiki] (https://github.com/aoliverg/MTUOC-segmenter/wiki/MTUOC%E2%80%90segmenter-(eng)), so here we will just provide the necessary instructions. Again, do not forget to install the prerequisites as previously explained.
+The explanation of the program can be found on its [Wiki](https://github.com/aoliverg/MTUOC-segmenter/wiki/MTUOC%E2%80%90segmenter-(eng)), so here we will just provide the necessary instructions. Again, do not forget to install the prerequisites as previously explained.
 
 To segment the file N2130752-eng.docx.txt we will write in terminal:
 
