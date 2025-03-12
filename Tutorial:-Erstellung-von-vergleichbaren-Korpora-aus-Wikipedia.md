@@ -25,7 +25,7 @@ Die [Wikipedia](https://www.wikipedia.org/) ist eine kollaborative Enzyklopädie
 
 # 4. Erstellung von vergleichbaren Korpora mit CCWikipedia
 
-Für diesen Teil der Tätigkeit verwenden wir [https://github.com/aoliverg/CCWikipedia](https://github.com/aoliverg/CCWikipedia). Das [wiki] (https://github.com/aoliverg/CCWikipedia/wiki/CCWikipedia) erklärt diese Anwendung im Detail. Wie Sie sehen werden, gibt es eine Version mit einer visuellen Schnittstelle. Sie können diese Version verwenden, aber ich empfehle Ihnen, die Terminal-Version zu benutzen, da Sie sie auch auf Servern ohne grafische Oberfläche verwenden können.
+Für diesen Teil der Tätigkeit verwenden wir [https://github.com/aoliverg/CCWikipedia](https://github.com/aoliverg/CCWikipedia). Das [wiki](https://github.com/aoliverg/CCWikipedia/wiki/CCWikipedia) erklärt diese Anwendung im Detail. Wie Sie sehen werden, gibt es eine Version mit einer visuellen Schnittstelle. Sie können diese Version verwenden, aber ich empfehle Ihnen, die Terminal-Version zu benutzen, da Sie sie auch auf Servern ohne grafische Oberfläche verwenden können.
 
 Denken Sie daran, dass Sie vor dem Start die Datenbank [CPfromWiki.sqlite](http://lpg.uoc.edu/smarterp/CPfromWiki.sqlite] erhalten müssen. (Erstellen Sie es noch nicht selbst, obwohl es möglich ist). Um es herunterzuladen, macht es:
 
