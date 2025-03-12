@@ -8,7 +8,7 @@ D. Varga, L. Németh, P. Halácsy, A. Kornai, V. Trón, V. Nagy (2005). Parallel
 
 # 3. Allgemeine Schritte zur Dokumentausrichtung
 
-Im vorigen Abschnitt haben wir gelernt, LF-Aligner zu verwenden, ein Programm, das auf dem berühmten Programm [hunalign][https://github.com/danielvarga/hunalign] basiert. In diesem Abschnitt werden wir lernen, Hunalign direkt zu verwenden, so dass wir eine große Anzahl von Dokumenten in einem einzigen Schritt ausrichten können. Aber hunalign richtet im Gegensatz zu LF-Aligner nur die Dokumente aus, aber es gibt eine Reihe von generischen Schritten, die wir selbst durchführen müssen. Die allgemeinen Schritte zur Dokumentausrichtung sind:
+Im vorigen Abschnitt haben wir gelernt, LF-Aligner zu verwenden, ein Programm, das auf dem berühmten Programm [hunalign](https://github.com/danielvarga/hunalign) basiert. In diesem Abschnitt werden wir lernen, Hunalign direkt zu verwenden, so dass wir eine große Anzahl von Dokumenten in einem einzigen Schritt ausrichten können. Aber hunalign richtet im Gegensatz zu LF-Aligner nur die Dokumente aus, aber es gibt eine Reihe von generischen Schritten, die wir selbst durchführen müssen. Die allgemeinen Schritte zur Dokumentausrichtung sind:
 
 * Konvertierung von Dateien in Text.
 * Segmentierung der Textdateien. In der Regel wird eine Ausrichtung auf Satz- oder Segmentebene gewünscht, so dass der Text des Dokuments, der normalerweise in Absätzen organisiert ist, in Segmente oder Sätze unterteilt werden muss.
