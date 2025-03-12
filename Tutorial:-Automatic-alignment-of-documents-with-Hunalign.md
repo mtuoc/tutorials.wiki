@@ -1,6 +1,6 @@
 # 1. Introduction
 
-In this tutorial we will learn to align documents with [Hunalign] (https://github.com/danielvarga/hunalign), an old but still very actively used program in the creation of parallel corpus. It is a program in Terminal that will allow us to have wider control over the whole process and align a large number of documents at once in a very agile way.
+In this tutorial we will learn to align documents with [Hunalign](https://github.com/danielvarga/hunalign), an old but still very actively used program in the creation of parallel corpus. It is a program in Terminal that will allow us to have wider control over the whole process and align a large number of documents at once in a very agile way.
 
 # 2. Recommended reading
 
@@ -8,7 +8,7 @@ D. Varga, L. Németh, P. Halácsy, A. Kornai, V. Trón, V. Nagy (2005). Parallel
 
 # 3. Generic steps in document alignment
 
-In the previous section we learned how to use LF-Aligner, a program based on the famous [hunalign] (https://github.com/danielvarga/hunalign). In this section we will learn to directly use hunalign, which will allow us to align a large number of documents in a single step. But Hunalign, unlike LF-Aligner, only aligns the documents, but there are a number of generic steps that we will have to take ourselves. The generic steps for document alignment are:
+In the previous section we learned how to use LF-Aligner, a program based on the famous [hunalign](https://github.com/danielvarga/hunalign). In this section we will learn to directly use hunalign, which will allow us to align a large number of documents in a single step. But Hunalign, unlike LF-Aligner, only aligns the documents, but there are a number of generic steps that we will have to take ourselves. The generic steps for document alignment are:
 
 * Conversion of files to text.
 * Segmentation of text files. In general we want to have an alignment at the sentence or segment level, so it will be necessary to divide the text of the document, which is usually organized into paragraphs, segments or sentences.
@@ -25,7 +25,7 @@ In this step you can align the files you want, but for the test I propose the sa
 
 ### Step 1. Conversion of the files to text
 
-You can do this first step with the program you prefer. Here is a program of the MTUOC toolkit that allows you to convert a large number of formats to text: [MTUOC-any2text] (https://github.com/mtuoc/MTUOC-any2text)
+You can do this first step with the program you prefer. Here is a program of the MTUOC toolkit that allows you to convert a large number of formats to text: [MTUOC-any2text](https://github.com/mtuoc/MTUOC-any2text)
 
 All details on how to use this tool can be found in its [Wiki](https://github.com/mtuoc/MTUOC-any2text/wiki/MTUOC%E2%80%90any2text-(eng)), so here I will simply reproduce the instructions that we have to use to perform the conversion. Before running the programs do not forget to install the prerequisites.
 
@@ -57,11 +57,11 @@ Observe the segmented files (with more or by just opening them in a text editor)
 
 ### Step 3. Alignment
 
-The [Hunalign] website (https://github.com/danielvarga/hunalign) provides all the details of how to use this tool. You can also download the hunalign binaries for Linux, Windows and Mac from [https://github.com/mtuoc/hunalign] (https://github.com/mtuoc/hunalign). These files are:
+The [Hunalign](https://github.com/danielvarga/hunalign) website provides all the details of how to use this tool. You can also download the hunalign binaries for Linux, Windows and Mac from [https://github.com/mtuoc/hunalign](https://github.com/mtuoc/hunalign). These files are:
 
 * For Linux: hunalign* For Windows: hunalign.exe as well as msvcp100.dll and msvcr100.dll * For Mac: hunalignMAC (maybe you will have to change the name to hunalign, or just remember to run the program with the correct name)
 
-In order to align with hunalign, a bilingual dictionary must be available in the appropriate format. You can obtain dictionaries or create them yourself from the repository [https://github.com/aoliverg/hunapertium] (https://github.com/aoliverg/hunapertium) or using the MUSE2Hunalign.py program distributed with [MTUOC-aligner] (https://github.com/mtuoc/MTUOC-aligner). Although the accuracy of alignment improves with the use of dictionaries, if none are available for the working language pair, you can work with an empty file (with [MTUOC-aligner] (https://github.com/mtuoc/MTUOC-aligner) the empty dictionary null.dic is distributed). In Unix you can create an empty dictionary by writing:
+In order to align with hunalign, a bilingual dictionary must be available in the appropriate format. You can obtain dictionaries or create them yourself from the repository [https://github.com/aoliverg/hunapertium](https://github.com/aoliverg/hunapertium) or using the MUSE2Hunalign.py program distributed with [MTUOC-aligner](https://github.com/mtuoc/MTUOC-aligner). Although the accuracy of alignment improves with the use of dictionaries, if none are available for the working language pair, you can work with an empty file (with [MTUOC-aligner](https://github.com/mtuoc/MTUOC-aligner) the empty dictionary null.dic is distributed). In Unix you can create an empty dictionary by writing:
 
 `touch null.dic`
 
@@ -69,7 +69,7 @@ With this week's files we distribute the dictionary hunapertium-en-es.dic
 
 `./hunalign hunapertium-en-es.dic N2130752-seg-eng.docx.txt N2130755-seg-spa.docx.txt -text -utf -realign > alineacion-eng-spa.txt`
 
-In the [Hunalign] documentation (https://github.com/danielvarga/hunalign) you can find the explanation for each of these parameters. Now in alinacion-eng-spa.txt we have the result of automatic alignment. Here is a fragment:
+In the [Hunalign](https://github.com/danielvarga/hunalign) documentation you can find the explanation for each of these parameters. Now in alinacion-eng-spa.txt we have the result of automatic alignment. Here is a fragment:
 
 ```
 <p>	<p>	0
@@ -80,7 +80,7 @@ Paragraph marks <p> are aligned with paragraph marks, but have an index of 0, as
 
 ### Step 4. Selection of segments
 
-Now what we want to do is select the pairs of segments with a higher reliability than a certain threshold, for example, 0. We can do this with the selectAlignmentsFile.py program that is distributed with [MTUOC-aligner] (https://github.com/mtuoc/MTUOC-aligner). The -h option shows you the help. We can write:
+Now what we want to do is select the pairs of segments with a higher reliability than a certain threshold, for example, 0. We can do this with the selectAlignmentsFile.py program that is distributed with [MTUOC-aligner](https://github.com/mtuoc/MTUOC-aligner). The -h option shows you the help. We can write:
 
 `python3 selectAlignmentsFile.py -i alineacion-eng-spa.txt -o alineacion-seleccionada-eng-spa.txt -c 0`
 
@@ -99,7 +99,7 @@ cut -f 1 alineacion-unic-eng-spa.txt > alineacion-unic.en-es.en
 cut -f 2 alineacion-unic-eng-spa.txt > alineacion-unic.en-es.es
 ```
 
-Not to train engines, but perhaps to use this parallel corpus as a translation memory in our assisted translation tools, we may be interested in converting alignment into TMX format. For this we can use the program [MTUOC-tabtxt2TMX.py] (https://github.com/mtuoc/MTUOC-tabtxt2TMX). This program shows the help with option -h:
+Not to train engines, but perhaps to use this parallel corpus as a translation memory in our assisted translation tools, we may be interested in converting alignment into TMX format. For this we can use the program [MTUOC-tabtxt2TMX.py](https://github.com/mtuoc/MTUOC-tabtxt2TMX). This program shows the help with option -h:
 
 ```
 python3 MTUOC-tabtxt2TMX.py -h
