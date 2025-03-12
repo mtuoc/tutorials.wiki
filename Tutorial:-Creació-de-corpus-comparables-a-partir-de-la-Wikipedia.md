@@ -6,7 +6,7 @@ Aquest tutorial el dedicarem a aprendre a crear corpus comparables a partir de l
 
 En aquest tutorial us recomano la lectura d'un article que parla de com s'ha creat el corpus Wikimatrix, ja que té certa relació amb el que farem nosaltres.
 
-[Schwenk, H., Chaudhary, V., Sun, S., Gong, H., & Guzmán, F.(2021, April). WikiMatrix: Mining 135M Parallel Sentences in 1620 Language Pairs from Wikipedia. In Proceedings of the 16th Conference of the European Chapter of the Association for Computational Linguistics: Main Volume (pp. 1351-1361).](https://aclanthology.org/2021.eacl-main.115/)
+[Schwenk, H., Chaudhary, V., Sun, S., Gong, H., & Guzmán, F.(2021, April). WikiMatrix: Mining 135M Parallel Sentences in 1620 Language Pairs from Wikipedia. In Proceedings of the 16th Conference of the European Chapter of the Association for Computational Linguistics: Main Volume (pp. 1351-1361).(https://aclanthology.org/2021.eacl-main.115/)
 
 # 3. Viquipèdia
 
@@ -16,18 +16,18 @@ La [Viquipèdia](https://www.wikipedia.org/) és una enciclopèdia col·laborati
 
 * Els articles de la Viquipèdia tenen un enllaç interlingüístic, de manera que a partir de l'article en una llengua es pot anar directament al mateix article en una d'altra.
 
-* Els articles estan classificats per temes basats en una sèrie de categories. Aquestes categories en principi són lliures, però hi ha una sèrie de categories molt utilitzades que solen ser comunes. Aquestes categories, a més a més, poden estar relacionades amb àrees de coneixement. Mira: [Wikipedia: Contents/progies] (https://en.wikipedia.org/wiki/Wikipedia:Contents/proegories).
+* Els articles estan classificats per temes basats en una sèrie de categories. Aquestes categories en principi són lliures, però hi ha una sèrie de categories molt utilitzades que solen ser comunes. Aquestes categories, a més a més, poden estar relacionades amb àrees de coneixement. Mira: [Wikipedia: Contents/progies](https://en.wikipedia.org/wiki/Wikipedia:Contents/proegories).
 
-* Hi ha projectes que converteixen els continguts de la Viquipèdia en bases de dades, per exemple [dBPedia] (https:/www.dbpedia.org/)
+* Hi ha projectes que converteixen els continguts de la Viquipèdia en bases de dades, per exemple [dBPedia](https:/www.dbpedia.org/)
 
-* Tot el contingut de la Viquipèdia és descarregable a través dels [dumps] (https:/dumps.wikimèdia.org/). Són fitxers molt voluminosos. A la segona part d'aquest tutorial aprendrem a treballar amb ells.
+* Tot el contingut de la Viquipèdia és descarregable a través dels [dumps](https:/dumps.wikimèdia.org/). Són fitxers molt voluminosos. A la segona part d'aquest tutorial aprendrem a treballar amb ells.
 
 
 # 4. Creació de corpus comparables amb CCWikipedia
 
-Per a aquesta part de l'activitat farem servir [[https:/github.com/aoliverg/CCWikipedia]] (https:/github.com/aoliverg/CCWikipedia). En el [wiki](https:/github.com/aoliverg/CCWikipedia/wiki/CCWikipedia) s'explica amb detall aquesta aplicació. Com veureu, hi ha una versió amb interfície visual. Podeu utilitzar aquesta, però us aconsello usar la versió a Terminal, ja que la podreu usar fins i tot en servidors sense interfície gràfica.
+Per a aquesta part de l'activitat farem servir [https:/github.com/aoliverg/CCWikipedia](https:/github.com/aoliverg/CCWikipedia). En el [wiki](https:/github.com/aoliverg/CCWikipedia/wiki/CCWikipedia) s'explica amb detall aquesta aplicació. Com veureu, hi ha una versió amb interfície visual. Podeu utilitzar aquesta, però us aconsello usar la versió a Terminal, ja que la podreu usar fins i tot en servidors sense interfície gràfica.
 
-Recordeu que abans de començar cal obtenir la base de dades [CPfromWiki. sqlite] (http:/lpg.uoc.edu/smarterp/CPfromWiki.sqlite). No la creeu vosaltres encara, encara que es pogueu! Per a baixar- la feu:
+Recordeu que abans de començar cal obtenir la base de dades [CPfromWiki. sqlite](http:/lpg.uoc.edu/smarterp/CPfromWiki.sqlite). No la creeu vosaltres encara, encara que es pogueu! Per a baixar- la feu:
 
 `wget http://lpg.uoc.edu/smarterp/CPfromWiki.sqlite`
 
@@ -158,7 +158,7 @@ Observeu el contingut d'aquests fitxers. Com podeu veure, aquests fitxers són f
 
 Una vegada tenim els dump ens interessa extreure un fitxer de text per a cada un dels articles d'interès. Potser ens interessa extreure els textos de tots els articles, o bé ens interessarà limitar-nos a una sèrie de categories.
 
-En el repositori [htts:/github.com/aoliverg/dumpsWikipedia] (https:/github.com/aoliverg/dumpsWikipedia) teniu disponibles una sèrie d'scripts que ens facilitaran aquesta tasca.
+En el repositori [htts:/github.com/aoliverg/dumpsWikipedia](https:/github.com/aoliverg/dumpsWikipedia) teniu disponibles una sèrie d'scripts que ens facilitaran aquesta tasca.
 
 L' script wikipedia2text.py, que disposa de l' opció - h que mostra l' ajuda, ens permet convertir un dump de Viquipèdia en fitxers de text, un per a cada article:
 
@@ -196,7 +196,7 @@ Ara bé, en molts casos ens interessarà limitar els articles convertits a text 
 
 Per a saber quines categories posar al fitxer de categories i així limitar els fitxers generats tenim diverses opcions:
 
-* Opció manual I. La Viquipèdia anglesa ofereix una pàgina amb categories organitzades per disciplines acadèmiques: [https://en.wikipedia.org/wiki/Outline_ of_ academic_disciplines] (http://en.wikipedia.org/wiki/Outline_ of_ academic_ disciplines). Si us fixeu a la part superior, aquesta mateixa pàgina està disponible en altres llengües. Si la llengua que us interessa està entre aquestes llengües, podeu obtenir informació interessant sobre les categories que us interessen allà.
+* Opció manual I. La Viquipèdia anglesa ofereix una pàgina amb categories organitzades per disciplines acadèmiques: [https://en.wikipedia.org/wiki/Outline_ of_ academic_disciplines](http://en.wikipedia.org/wiki/Outline_ of_ academic_ disciplines). Si us fixeu a la part superior, aquesta mateixa pàgina està disponible en altres llengües. Si la llengua que us interessa està entre aquestes llengües, podeu obtenir informació interessant sobre les categories que us interessen allà.
 * Opció manual II. Podeu cercar articles relacionats amb les temàtiques que us interessin, i fixar-vos en la part inferior, a quines categories estan relacionades aquestes pàgines. Si feu clic sobre aquesta categoria, s'obrirà una pàgina que moltes vegades conté informació sobre subcategories. Explorant tot això podreu anar generant el fitxer de categories.
 * Opció automàtica: En el mateix repositori tenim el programa exploreCategories.py que ens permet explorar les categories que tenen els articles. Aquest programa també disposa de l'opció -h que ens mostra l'ajuda:
 
