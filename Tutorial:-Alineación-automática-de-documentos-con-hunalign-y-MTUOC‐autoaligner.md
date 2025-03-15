@@ -122,4 +122,95 @@ Este programa también se distribuye con una interfaz gráfica sencilla: MUSE2Hu
 
 en la que seleccionamos los archivos y hacemos clic a **Process**
 
+# 5. Pasos de alineación de múltiples documentos
 
+## PASO 1. Conversión de los archivos a texto
+
+Los archivos a alinear tienen que estar en formato texto. Este primer paso lo podéis hacer con el programa que prefiráis. Aquí veremos un programa del conjunto de herramientas MTUOC que permite convertir un gran número de formatos a texto: [MTUOC-any2text](https://github.com/mtuoc/MTUOC-any2text)
+
+Todos los detalles sobre cómo utilizar esta herramienta los podéis encontrar en su [Wiki](https://github.com/mtuoc/MTUOC-any2text/wiki/MTUOC%E2%80%90any2text-(eng)), por lo que aquí símplemete reproduciré las instrucciones que tenemos que utilizar para realizar la conversión. Antes de ejectuar los programas no olvides instalar los prerequisitos o bien utilizar la versión ejecutable para vuestro sistema operativo.
+
+## PASOS 2,3 y 4. Alineación con MTUOC-autoaligner-hunalig
+
+Este programa nos permite realizar los pasos:
+
+2. Segmentación de los archivos de texto. En general querremos tener una alineación a nivel de oración o segmento, por lo que será necesario dividir el texto del documento, que de habitualmente está organizado en párrafos, en segmentos u oraciones.
+3. Alineación propiamente dicha, que la realizaremos con hunalign. El programa relacionará los segmentos del archivo original con los segmentos del archivo traducido.
+4. Selección de los segmentos, basada en un índice de calidad que ofrece hunalign para cada segmento.
+
+Su uso es muy sencillo ya que únicamente requiere configurar convenientemente el archivo config.yaml, que es un archivo que se puede editar en cualquier editor de texto y que tiene los siguientes campos:
+
+```
+dirSL: ./2023-text-en
+dirTL: ./2023-text-es
+dirALI: ./2023-ali-en-es
+batchfile: batchfile.txt
+srxfile: segment.srx
+SLname: English
+TLname: Spanish
+paramark: True
+r1: None
+r2: None
+alignmentdictionary: hunapertium-en-es.dic
+minconfidence: 0
+outfile: alineacion-2023-eng-spa.txt
+OperatingSystem: Windows
+#one of Windows, Linux, MacOS
+```
+
+A continuación ofrecemos la explicación de cada uno de estos parámetros:
+
+* dirSL: es la ruta al directorio que contine los archivos en la lengua de partida ya convertidos a texto.
+* dirTL: es la ruta al directorio que contine los archivos en la lengua de llegada ya convertidos a texto.
+* dirALI: es la ruta al directorio que contendrá los archivos de alineación para cada par de documentos. Si este directorio no existe, se creará-
+* batchfile: es el nombre del archivo batch que se creará para llevar a cabo la alineación. Normalmente no se utilizará para nada, pero permite la inspección o la reproducción manual de la alineación.
+* srxfile: es la ruta al archivo SRX que contiene las reglas de segmentación que se van a utilizar.
+* SLname: es el nombre de la lengua de partida tal y como aparece en el archivo SRX utilizado.
+* TLname: es el nombre de la lengua de llegada tal y como aparece en el archivo SRX utilizado.
+* paramark: True si se quieren utilizar las marcas de párrafo (<p>) en la segmentación; False si no se quieren utilizar. Se recomienda en la mayoría de los casos utilizar True.
+* r1: None si el nombre del archivo en la lengua de partida es el mismo que el de la lengua de llegada. Si no, la parte final del archivo que se tiene que eliminar para que los nombres coincidan. Por ejemplo: eng.docx.
+* r2: None si el nombre del archivo en la lengua de llegada es el mismo que el de la lengua de partida. Si no, la parte final del archivo que se tiene que eliminar para que los nombres coincidan. Por ejemplo: spa.docx.
+* alignmentdictionary: la ruta al diccionario de alineación que vamos a utilizar. Si no se dispone de diccionario de alineación utiliza el diccionario vacía null.dic.
+* minconfidence: el nivel de confianza mínimo para seleccionar una alineación como válida. 0 es una buena opción de partida. Se puede determinar observando alguno de los archivos de alineación individiuales que se encuentran en el directorio indicado. El índice de confianza es el número final de cada línea.
+* outfile: la ruta y nombre de archivo que contendrá la alineación.
+* OperatingSystem: el sistema operativo utilizado (Windows, Linux o Mac)
+
+Una vez configurado el archivo de configuración config.yaml, podemos llevar a cabo la alineación escribiendo en Terminal:
+
+`python MTUOC-autoaligner-hunalign.py config.yaml`
+
+(el archivo de configuración puede tener otro nombre). 
+
+Si no indicamos ningún archivo o bien ejectuamos el programa haciendo doble clic en el explorador de archivos, aparecerá una interfaz gráfica que nos permitirá escoger el archivo de configuración e iniciar el proceso de alineación haciendo clic en el botón **Align**.
+
+![](https://github.com/mtuoc/tutorials/blob/main/images/MTUOC-autoaligner-hunalign.JPG)
+
+## PASO 5. Conversión de la alineación al formato requerido
+
+El programa MTUOC-autoaligner-hunalign proporciona la alineació en formato de texto tabulado. Es importante tener en cuenta que esta alineación puede contener segmentos repetidos. Para eliminar los segmentos repetidos puedes utilizar un terminal de linux escribiendo:
+
+`cat alineacion-2023-eng-spa.txt | sort | uniq | shuf > alineacio-2023-uniq-eng-spa.txt`
+
+o bien utilizar el programa [MTUOC-sort-uniq-shuf-GUI](https://github.com/mtuoc/MTUOC-utils/blob/main/MTUOC-sort-uniq-shuf-GUI.py).
+
+No ya para entrenar motores, pero sí quizás para utilizar este corpus paralelo como memoria de traducción en nuestras herramientas de traducción asistida, nos puede interesar convertir la alineación en formato TMX. Para ello podemos utilizar el programa [MTUOC-tabtxt2TMX.py](https://github.com/mtuoc/MTUOC-tabtxt2TMX). Este programa muestra la ayuda con la opción -h:
+
+```
+python3 MTUOC-tabtxt2TMX.py -h
+usage: MTUOC-tabtxt2TMX.py [-h] -i FENTRADA -o FSORTIDA -s L1 -t L2
+
+MTUOC-tabtxt2TMX: A script to convert a parallel corpus in tabbed text into a TMX file.
+
+options:
+  -h, --help            show this help message and exit
+  -i FENTRADA, --input FENTRADA
+                        The input file to convert.
+  -o FSORTIDA, --output FSORTIDA
+                        Fix some issues in PDF conversion.
+  -s L1, --L1code L1    The language code for the source language.
+  -t L2, --L2code L2    The language code for the target language.
+```
+
+Para convertir el archivo alineacion-unic-eng-spa.txt a TMX podemos escribir:
+
+`python3 MTUOC-tabtxt2TMX.py -i alineacion-2023-unic-eng-spa.txt -o alineacion-2023-eng-spa.tmx -s en-US -t es-ES`
