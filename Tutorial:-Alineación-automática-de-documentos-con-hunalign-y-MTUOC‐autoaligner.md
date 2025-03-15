@@ -25,6 +25,8 @@ Un aspecto muy importante a tener en cuenta para poder alinear una gran candidad
 
 # 4. Archivos necesarios
 
+## 4.1. Documentos a alinear
+
 En este apartado aprenderemos a alinear unos 260 pares de documentos docx que podéis encontrar en los siguientes archivos comprimidos:
 
 * [2023-en.zip](https://github.com/mtuoc/tutorials/blob/main/Hunalign/2023-en.zip)
@@ -32,4 +34,4 @@ En este apartado aprenderemos a alinear unos 260 pares de documentos docx que po
 
 Descarga y descomprime estos archivos.
 
-# 5. Archivos de alineación
+## 4.2. Diccionarios de alineación
