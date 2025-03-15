@@ -69,6 +69,7 @@ Donde en el archivo dictali-eng-spa.txt tendremos el diccionario de alineación 
 
 Este programa también se distribuye en versió con una interfaz gráfica sencilla (y en versiones ejecutables para diversos sistemas operativos en la Releases recientes):  MUSE2HunalignGUI. Cuando se pone en marcha aparece la siguiente interfaz gráfica:
 
+![](https://github.com/mtuoc/tutorials/blob/main/images/MUSE2Hunalign.JPG)
 
 donde tendremos que indicar el archivo MUSE y el de salida y hacer clic en el botón **Process**.
 
