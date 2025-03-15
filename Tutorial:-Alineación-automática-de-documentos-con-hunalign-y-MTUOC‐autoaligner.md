@@ -214,3 +214,9 @@ options:
 Para convertir el archivo alineacion-unic-eng-spa.txt a TMX podemos escribir:
 
 `python3 MTUOC-tabtxt2TMX.py -i alineacion-2023-unic-eng-spa.txt -o alineacion-2023-eng-spa.tmx -s en-US -t es-ES`
+
+Este programa también está disponible en versión con interfaz gráfica y como ejectuable para diversos sitemas operativos: MTUOC-tabtxt2TMX-GUI:
+
+![](https://github.com/mtuoc/tutorials/blob/main/images/MTUOC-tabtxt2TMX-GUI.JPG)
+
+Símplemente tenemos que indicar el archivo de texto tabulado de entrada, el TMX de salida y los códigos de lengua que queremos utilizar y hacer clic al botón **Convert!** 
