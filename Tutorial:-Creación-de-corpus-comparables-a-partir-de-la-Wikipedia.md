@@ -43,3 +43,43 @@ En el siguiente apartado veremos los pasos para la creación de corpus comparabl
 
    2b- Mediante los dumps de la Wikipedia. Esta acción requerirá dos pasos: 1) Creación de la base de datos a partir del archivo dump; 2) Obtención de los textos a parti de la base de datos.
 
+
+# 1. Creación de la lista de artículos a descargar
+
+Para crear la lista de categorías y artículos a descargar necesitamos una base de datos que se calucla a partir de ciertos archivos del dump de la Wikipedia inglesa [https://dumps.wikimedia.org/enwiki/](https://dumps.wikimedia.org/enwiki/) (concretamente los archivos langlinks.sql.gz and pages-articles.xml.bz2). Al final de este tutorial se explica cómo crear esta base de dados, aunque en la mayoría de los casos no sera necesario, ya que se puede descargar la base de datos ya creada de [http://lpg.uoc.edu/CCWikipedia/CPfromWiki-20250301.sqlite](http://lpg.uoc.edu/CCWikipedia/CPfromWiki-20250301.sqlite).
+
+Una vez disponemos de la base de datos podemos utilizar el programa createWikipediaDatabase (que está disponible en versión en línea de comandos y en versió con interfaz gráfica de usuario en [https://github.com/mtuoc/MTUOC-Wikipedia](https://github.com/mtuoc/MTUOC-Wikipedia).
+
+La versión en Terminal dispone de la versión -h que ofrece la ayuda del programa:çç
+
+```
+python createLists.py -h
+usage: createLists.py [-h] -d DATABASE -c CATEGORIES --depth DEPTH --lang LANG [-cl CATEGORY_LIST] [-tl TITLE_LIST]
+
+Create category and title lists from a database.
+
+options:
+  -h, --help            show this help message and exit
+  -d DATABASE, --database DATABASE
+                        Path to the SQLite database file.
+  -c CATEGORIES, --categories CATEGORIES
+                        Comma-separated list of categories to start with.
+  --depth DEPTH         Depth of category relations.
+  --lang LANG           Language code.
+  -cl CATEGORY_LIST, --category_list CATEGORY_LIST
+                        Output file for the category list.
+  -tl TITLE_LIST, --title_list TITLE_LIST
+                        Output file for the title list.
+```
+
+Con la opción `-d` indicamos la base de datos descargada o creada, por ejemplo CPfromWiki-20250301.sqlite.
+
+Con la opción `-c` o `--categories`` debemos indicar una categoría o varias, separadas por "," que nos interesen para la descarga. Las categorías se deben indicar en inglés y un buen lugar para explorarlas es [https://en.wikipedia.org/wiki/Outline_of_academic_disciplines](https://en.wikipedia.org/wiki/Outline_of_academic_disciplines).
+
+Con la opción `--depth` debemos indicar la *profundidad* de las categorías, es decir, si queremos incluir subcategorías (depth 2), subsubcategorías (depth 3), etc. Aunque las categorías de la Wikipedia son libres , el proyecto [dbPedia](https://es.dbpedia.org/) ha organizado las categorías por niveles y esta información se utiliza para crear la lista de categorías.
+
+Con `--lang` indicamos la lengua con la que queremos trabajar. 
+
+Con `-cl` indicamos el archivo en el que queremos que se guarde la lista de categorías que se ha generado.
+
+Con `-tl` indicamos el archivo en el que queremos que se guarde la lista de artículos que se ha generado.
