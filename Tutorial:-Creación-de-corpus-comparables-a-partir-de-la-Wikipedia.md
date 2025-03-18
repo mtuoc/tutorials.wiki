@@ -1,0 +1,38 @@
+# 1. Introducción
+
+Este tutorial lo dedicaremos a aprender a crear corpus comparables a partir de la [Wikipedia](https://www.wikipedia.org/). Este puede ser un recurso muy interesante, ya que esta enciclopedia está en muchos idiomas y habla de muchísimos temas. 
+
+# 2. Lectura recomendada
+
+En este tutorial os recomiendo la lectura de un artículo que habla de cómo se ha creado el corpus Wikimatrix, ya que tiene cierta relación con lo que vamos a hacer nosotros.
+
+[Schwenk, H., Chaudhary, V., Sun, S., Gong, H., & Guzmán, F. (2021, April). WikiMatrix: Mining 135M Parallel Sentences in 1620 Language Pairs from Wikipedia. In Proceedings of the 16th Conference of the European Chapter of the Association for Computational Linguistics: Main Volume (pp. 1351-1361).](https://aclanthology.org/2021.eacl-main.115/)
+
+# 3. Wikipedia
+
+La [Wikipedia](https://www.wikipedia.org/) es una enciclopedia colaborativa que está disponible en unas 300 lenguas diferentes. Sobre la Wikipedia hay que tener en cuenta lo siguiente:
+
+* Las wikipedias en cada lengua son independientes. Aunque dos wikipedias tengan un artículo sobre el mismo tema no significa que sean traducciones. Los artículos se generan de manera independiente, aunque es cierto que a menudo se parte de la traducción de un artículo en otra lengua. Por lo tanto no se puede esperar que los artículos sobre el mismo tema en dos lenguas vayan a ser traducciones. 
+
+* Los artículos de la Wikipedia tienen un enlace interlingüístico, de manera que a partir del artículo en una lengua se pueden ir directament al mismo artículo en otra lengua.
+
+* Los artículos están clasificados por temas en base a una serie de categorías. Estas categorías en principio son libres, pero existen una serie de categorías muy utilizadas que suelen ser comunes. Estas categorías, además, pueden estar relacionadas con áreas de conocimiento. Mira: [Wikipedia:Contents/Categories](https://en.wikipedia.org/wiki/Wikipedia:Contents/Categories).
+
+* Hay proyectos que convierten los contenidos de la Wikipedia en bases de datos, por ejemplo [dBPedia](https://www.dbpedia.org/)
+
+* Todo el contenido de la Wikipedia es descargable mediate los [dumps](https://dumps.wikimedia.org/). Son archivos muy voluminosos, en la segunda parte de este tutorial aprenderemos a trabajar con estos archivos.
+
+
+# 4. Descarga de artículos versus uso de dumps
+
+Para crear los corpus tendremos dos opciones diferenciadas:
+
+* Bajar artículo a artículo las páginas de interés. Esta forma es adecuada para crear pequeños corpus con un conjunto limitado de artículos. El problema es que hacemos peticiones masivas a la Wikipedia y esto hace que abusemos de su tráfico de datos, por lo que es una práctica poco recomendada por la Wikipedia misma. Podríamos decir que si tenemos que bajar hasta 500 artículos, esta práctica sería adecuada (es una cifra orientativa).
+
+* Utilizar los dumps de la Wikipedia, ya que bajando un único archivo y procesándolo,podremos crear corpus con cualquier número de activos sin perjudicar a los servidores de la Wikipedia. En este caso el problema es que lo archivos dump son entre muy grandes y realmente enormes, dependiendo de la versión lingüística de la Wikipedia que necesitemos. Además, antes de crear los corpus tendremos que preprocesar estos dumps (creando una base de datos), para que la búsqueda de archivos por título se rápida. Estre preprocesamiento puede durar entre horas y días, dependiendo otra vez de la versión lingüística de la Wikipedia con la que queramos trabajar. Además, para utilizar esta opción necesitaremos gran cantidad de disco libre en nuestro ordenador.
+
+En el siguiente apartado veremos los pasos para la creación de corpus comparables a partir de la Wikipedia y observaremos que algunos pasos son comunes para las dos estrategias.
+
+# 5. Pasos para la creación de corpus comparables a partir de la Wikipedia
+
+
