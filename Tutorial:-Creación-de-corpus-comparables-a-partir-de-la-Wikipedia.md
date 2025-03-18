@@ -35,13 +35,11 @@ En el siguiente apartado veremos los pasos para la creación de corpus comparabl
 
 # 5. Pasos para la creación de corpus comparables a partir de la Wikipedia
 
-1. Creación de la lista de artículos a descargar. Esta creación se puede hacer de manera manual, pero aprenderemos a crearla de manera automática a partir de una serie de categorías de nuestro interés. Para hacer este paso necesitamos una base de datos espefíca que podremos descagar o crear nosotros mismos. Explicaremos también el proceso de creación, pero habitualmente no es necesario hacerlo, ya que podréis obtener fácilmente una versión relativamente reciente de la base de datos necesaria.
+1- Creación de la lista de artículos a descargar. Esta creación se puede hacer de manera manual, pero aprenderemos a crearla de manera automática a partir de una serie de categorías de nuestro interés. Para hacer este paso necesitamos una base de datos espefíca que podremos descagar o crear nosotros mismos. Explicaremos también el proceso de creación, pero habitualmente no es necesario hacerlo, ya que podréis obtener fácilmente una versión relativamente reciente de la base de datos necesaria.
 
-2. Obtención de los artículos seleccionados. Como hemos comentado, esto lo podremos hacer de dos maneras
+2- Obtención de los artículos seleccionados. Como hemos comentado, esto lo podremos hacer de dos maneras
 
-2a. Mediante la descarga de los artículos
+   2a- Mediante la descarga de los artículos
 
-2b. Mediante los dumps de la Wikipedia. Esta acción requerirá dos pasos:
-2b1. Creación de la base de datos a partir del archivo dump.
-2b2. Obtención de los textos a parti de la base de datos.
+   2b- Mediante los dumps de la Wikipedia. Esta acción requerirá dos pasos: 1) Creación de la base de datos a partir del archivo dump; 2) Obtención de los textos a parti de la base de datos.
 
