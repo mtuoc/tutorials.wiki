@@ -83,3 +83,66 @@ Con `--lang` indicamos la lengua con la que queremos trabajar.
 Con `-cl` indicamos el archivo en el que queremos que se guarde la lista de categorías que se ha generado.
 
 Con `-tl` indicamos el archivo en el que queremos que se guarde la lista de artículos que se ha generado.
+
+Por ejemplo:
+
+`python createLists.py -d CPfromWiki-20250301.sqlite -c Medicine --depth 3 --lang es -cl categories-Medicine-spa.txt -tl titles-medicine-spa.txt`
+
+Si abrimos el archivo que contiene las categorías observaremos dos cosas: (1) las categorías están en inglés; (2) hay un total de 2.272 categorías. Si ahora abrimos el archivo que contiene los título veremos: (2) que están en español (ya que hemos indicado --lang es); (2) y que hay un total de 12.637 títulos.
+
+Estos archivos se pueden editar en cualquier editor de textos y añadir o eliminar títulos.
+
+Si queremos tener la lista de más de una categoría las podemos indicar separadas por comas:
+
+`python createLists.py -d CPfromWiki-20250301.sqlite -c Medicine,Health --depth 3 --lang es -cl categories-Medicine-spa.txt -tl titles-medicine-spa.txt`
+
+Este mismo programa se ofrece en versión visual, createLists-GUI, que presenta la siguiente interfaz que pide los mismo parámetros:
+
+![](https://github.com/mtuoc/tutorials/blob/main/images/createList-GUI.JPG)
+
+Cuando hacemos clic en **Create lists!** nos ofrece también el número de categorías y artículos.
+
+Ahora ya podremos descargar la lista de artículos, pero si queremos obtener un corpus comparable en dos lenguas necesitaremos tener la lista de artículos en la otra lengua. Esto lo podemos hacer de dos maneras:
+
+1. Crear una lista independiente de categorías y artículos para la otra lengua. 
+
+2. Traducir la lista de artículos a la otra lengua. Con traducir nos referimos a recuperar automáticamente los títulos de los artículos en la otra lengua, si es que existe.
+
+Cada una de estas estrategias tiene sus ventajas e inconvenientes. Si una de las dos Wikipedias es mucho más grande que la otra, la opción 1 puede crear listas de artículos muy descompensadas. En este caso es mejor la estrategia 2, pero empezando por la lengua que tenga una Wikipedia menor y "traducir" los títulos a la otra lengua.
+
+Podemos traducir la lista de títulos con el programa translateTitleList, que dispone de la opción `-h` para mostrar la ayuda.
+
+```
+python translateTitleList.py -h
+usage: translateTitleList.py [-h] -d FILENAME -i INPUTFILE --sl SL --tl TL -o OUTPUTFILE
+
+Translates a list of wikipedia titles
+
+options:
+  -h, --help            show this help message and exit
+  -d FILENAME, --database FILENAME
+                        The CCW sqlite database to use.
+  -i INPUTFILE, --input INPUTFILE
+                        The text file containing the list of titles to translate
+  --sl SL               The source language code.
+  --tl TL               The target language code.
+  -o OUTPUTFILE, --output OUTPUTFILE
+                        The path of the output file.
+```
+
+Para traducir la lista de artículos creada anteriormente al inglés podemos escribir:
+
+`python translateTitleList.py -d CPfromWiki-20250301.sqlite -i titles-medicine-spa.txt --sl es --tl en -o titles-medicine-eng.txt`
+
+Es posible que la primera vez que se ejecute sobre una base de datos tarde un poco más ya que crea algún índice necesario para acelerar el proceso. En este caso la pantalla muestra:
+
+```
+Verifying indexes.
+Creating index: titles_title_idx
+Creating index: langlinks_ident_idx
+Creating index: langlinks_title_idx
+```
+
+Este programa también se ofrece en versión con interfaz gráfica de usuario, translateTitleLis-GUI: 
+
+![](https://github.com/mtuoc/tutorials/blob/main/images/translateTitleList-GUI.JPG)
