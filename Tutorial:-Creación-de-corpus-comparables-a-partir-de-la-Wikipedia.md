@@ -146,3 +146,36 @@ Creating index: langlinks_title_idx
 Este programa también se ofrece en versión con interfaz gráfica de usuario, translateTitleLis-GUI: 
 
 ![](https://github.com/mtuoc/tutorials/blob/main/images/translateTitleList-GUI.JPG)
+
+# 2. Obtención de los artículos
+
+## 2.a. Descarga de los artículos
+
+Esto lo podemos hacer con el programa downloadWikipediaArticles, que ofrece la ayuda con la opción `-h`
+
+```
+python downloadWikipediaArticles.py -h
+usage: downloadWikipediaArticles.py [-h] --tl TITLELIST --lang LANG -o OUTDIR
+
+Script for the creation of parallel corpora from Wikipedia
+
+options:
+  -h, --help            show this help message and exit
+  --tl TITLELIST        The file containing the list of titles to download.
+  --lang LANG           The language (two letter ISO code used in Wikipedia).
+  -o OUTDIR, --output OUTDIR
+                        The path to the output dir where the article files will be stored (if it does'nt exist, it is
+                        created).
+```
+
+Por ejemplo, para descargar los artículo en español, podemos escribir:
+
+`python downloadWikipediaArticles.py --tl titles-medicine-spa.txt --lang es -o medicine-spa`
+
+y para obtener los artículos en inglés:
+
+`python downloadWikipediaArticles.py --tl titles-medicine-eng.txt --lang en -o medicine-eng`
+
+Este programa también se ofrece e una versión con una interfaz gráfica sencilla: downloadWikipediaArticles-GUI:
+
+![](https://github.com/mtuoc/tutorials/blob/main/images/downloadWikipediaArticles-GUI.JPG)
