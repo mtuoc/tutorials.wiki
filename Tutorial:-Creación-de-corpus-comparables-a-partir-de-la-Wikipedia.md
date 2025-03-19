@@ -179,3 +179,50 @@ y para obtener los artículos en inglés:
 Este programa también se ofrece e una versión con una interfaz gráfica sencilla: downloadWikipediaArticles-GUI:
 
 ![](https://github.com/mtuoc/tutorials/blob/main/images/downloadWikipediaArticles-GUI.JPG)
+
+## 2.b. Conversión de los dumps a texto
+
+Podemos obtener el texto de los artículos de la Wikipedia a partir de los dumps. Para ello utilizaremos también la lista de títulos que hemos obtenido en los pasos anteriores. Para hacer este paso de creación eficiente a partir de los dumps, se tiene que convertir el dump de la Wikipedia a una base de datos SQLite que tiene los títulos y el texto de los artículos. Se puede crear fácilmente esta base de datos con el programa createWikipediaDatabase, que dispone de la opción `-h` que muestra la ayuda:
+
+```
+python createWikipediaDatabase.py -h
+usage: createWikipediaDatabase.py [-h] --dump DUMP --database DATABASE
+
+Processes a Wikipedia dump to create a SQLite database with titles and texts.
+
+options:
+  -h, --help           show this help message and exit
+  --dump DUMP          Wikipedia dump file in .bz2
+  --database DATABASE  SQLite database
+```
+
+Únicamente tenemos que indicar el dump que queremos utilizar con la opción `--dump` y el nombre que queremos dar a la base de datos resultante mediante la opción `--database`. Por ejemplo:
+
+```
+python createWikipediaDatabase.py --dump eswiki-20250301-pages-articles.xml.bz2 --database eswiki-20250301.sqlite
+```
+
+También existe una versión de este programa con una interfaz gráfica sencilla, createWikipediaDatabase-GUI, que cuando se pone en marcha muestra la siguiente interfaz que pide los mismos parámetros:
+
+![](https://github.com/mtuoc/tutorials/blob/main/images/createWikipediaDatabase-GUI.JPG)
+
+Es importante tener en cuenta que el proceso de creación de la base de datos pueder durar horas, dependiendo del tamaño del dump de la Wikipedia,
+
+
+Una vez disponemos de la base de datos de la Wikipedia podemos obtener los textos de los artículos con el programa wikipedia2textByTitles que dispone de la opción `-h` que proporciona la ayuda:
+
+```
+python wikipedia2textByTitles.py -h
+usage: wikipedia2textByTitles.py [-h] -d DATABASE -o OUTDIR [-t TITLESFILE]
+
+Script to convert Wikipedia dumps to text files from a list of titles
+
+options:
+  -h, --help            show this help message and exit
+  -d DATABASE, --database DATABASE
+                        The wikipedia database create from de dump file.
+  -o OUTDIR, --outdir OUTDIR
+                        The output directory.
+  -t TITLESFILE, --titlesfile TITLESFILE
+                        A file where the converted article titles will be stored. By default titles-list.txt.
+```
