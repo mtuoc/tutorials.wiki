@@ -226,3 +226,24 @@ options:
   -t TITLESFILE, --titlesfile TITLESFILE
                         A file where the converted article titles will be stored. By default titles-list.txt.
 ```
+
+donde con la opción `-d` indicamos la base de datos que acabamos de crear a partir del dump de la Wikipedia; con `-o` indicamos el directorio de salida donde se guardará un archivo por artículo. El nombre del archivo coincide con el del título. Con la opción `-t` indicamos el archivo que contiene los títulos a descargar. Por ejemplo:
+
+```
+python wikipedia2textByTitles.py -d enwiki-20250301.sqlite -o directorio -t listatitulos.txt
+```
+
+Este programa también tiene una variante visual, wikipedia2textByTitles-GUI, que ofrece la siguiente interfaz que pide los mismos parámetros:
+
+![](https://github.com/mtuoc/tutorials/blob/main/images/wikipedia2textGUI.JPG)
+
+# 3. Pasos adiciones
+
+Hasta ahora hemos obtenido un directorio que contiene un archivo de texto por cada artículo relevante de la Wikipedia en la lengua escogida. Ahora nos interesará obtener un único archivo de texto que contenga todos los segmentos de estos archivos. Para ello haremos lo siguiente:
+
+* Segmentar todos los archivos del directorio. Lo podemos hacer con los programas del repositorio [MTUOC-segmenter] (https://github.com/mtuoc/MTUOC-segmenter)
+* Concatenar todos los archivos del directorio y eliminar repetidos. Esto se puede hacer fácimente en terminal con intrucciones de [Unix](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Instrucciones-de-Unix-b%C3%A1sicas-para-el-tratamiento-de-corpus-textuales) o bien con los programas del repositorio [MTUOC-utils](https://github.com/mtuoc/MTUOC-utils).
+
+Ahora ya tenemos un corpus de la temática y la lengua escogido. Si repetimos todos los pasos para la misma temática pero en otra lengua, dispondremos de un corpus comparables entre las dos lenguas.
+
+Recordad que es posible buscar los segmentos que son equivalentes de traducción en un corpus comparable. Esto se puede hacer con el programa [MTUOC-bitext_mining](https://github.com/mtuoc/MTUOC-aligner/blob/main/MTUOC-bitext_mining.py) del repositorio [MTUOC-aligner](https://github.com/mtuoc/MTUOC-aligner) (o las variantes para GPU o con GUI). De esta manera obtendremos un corpus paralelo a partir de uno comparable. Este corpus comparable se tendrá que [limpiar](https://github.com/mtuoc/MTUOC-clean-parallel-corpus/) y/o realizar un proceso de [rescoring](https://github.com/mtuoc/MTUOC-PCorpus-rescorer).
