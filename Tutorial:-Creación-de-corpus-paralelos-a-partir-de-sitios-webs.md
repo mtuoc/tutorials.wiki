@@ -153,8 +153,8 @@ Los archivos que obtengamos de esta manera no se podrán alinear de manera clás
 El programa MTUOC-downloadedweb2text.py dispone de la opción -h que muestra la ayuda:
 
 ```
-python3 MTUOC-downloadedweb2text.py -h
-usage: MTUOC-downloadedweb2text.py [-h] -d DIRENTRADA [-p PREFFIX] [--ldm LANGDETMODEL] [-s SRXFILE]
+python MTUOC-downloadedweb2text.py -h
+usage: MTUOC-downloadedweb2text.py [-h] -d DIRENTRADA [-p PREFFIX] [--ldm LANGDETMODEL] [-s SRXFILE] [--pdf]
 
 MTUOC program to convert a downloaded web into text.
 
@@ -167,6 +167,7 @@ options:
   --ldm LANGDETMODEL    The fastText language detection model. By default lid.176.bin.
   -s SRXFILE, --srx SRXFILE
                         The SRX file containing the segmentation rules. By default segment.srx.
+  --pdf                 To convert downloaded pdf files. By default pdfs are not converted into text.
 ```
 
 Recuerda que, además de los prerequisitios, es imprescindible obtener un archivo de modelo de detección de lengua de fasttext. Por defecto se utiliza el lid.176.bin, que se puede descargar de [https://dl.fbaipublicfiles.com/fasttext/supervised-models/lid.176.bin](https://dl.fbaipublicfiles.com/fasttext/supervised-models/lid.176.bin)
@@ -176,6 +177,10 @@ Si queréis mantener las opciones por defecto, para convertir la web que está d
 `python3 MTUOC-downloadedweb2text.py -d download/`
 
 Y obtendréis un archivo de texto por cada lengua: [text-en.txt](http://lpg.uoc.edu/seminarioTAN/semana_3/text-en.txt), [text-es.txt](http://lpg.uoc.edu/seminarioTAN/semana_3/text-es.txt) y quizás alguna más. Es posible que se generen archivos espúroes por errores en el proceso de detección de lengua.
+
+Este mismo programa se ofrece en versión con interfaz gráfica de usuario y en versión ejecutable para Windows en las releases: MTUOC-downloadedweb2textGUI. Al poner en marcha este programa se muestra la siguiente interfaz (que pide los mismo parámetros que en la versión en Terminal):
+
+![](https://github.com/mtuoc/tutorials/blob/main/images/MTUOC-downloadedweb2textGUI.JPG)
 
 ### Conversión con scripts personalizados
 
