@@ -61,38 +61,34 @@ noUPPER: False
 verbose: True
 ```
 
-Si nos fijamos, este programa tiene una gran cantidad de opciones diferentes. A continuación explicamos brevemente cada una de estas opciones:
+Si nos fijamos, este programa tiene una gran cantidad de opciones diferentes. A continuación explicamos brevemente cada una de estas opciones. Una cuestión muy importante es que el programa limpia corpus paralelos que estén en formato de texto tabulado. Cuando se elimina una línia, se elimina tanto el segmento de la lengua 1 como el de la lengua 2, por lo que la paralelización se mantiene.
 
-* remove_control_characters: True
-* remove_non_printable: True
-* norm_apos: False
-* norm_unicode: True
-* remove_tags: True
-* unescape_html: True
-* fixencoding: True
-* remove_empty: True
-* remove_short: 10
-* remove_equal: True
-* remove_NUMPC: 60
-* remove_URLPC: 60
-* remove_URL: False
-* remove_long: False
-#False or int
-* remove_non_latin: False
-* remove_non_script: False
-* check_weights: False
-* escapeforMoses: False
-* stringFromFile: False
-* regexFromFile: False
-* vSL: en
-#False or language code en es fr ...
-* vTL: es
-#False or language code en es fr ...
-* vSetLanguages: False
-#False or list separated by ,: en,fr,es
-* vTNOTL: False
-* noUPPER: False
-* verbose: True
+* remove_control_characters: True/False, para eliminar los caracteres de control.
+* remove_non_printable: True/False, para eliminar los caracteres no imprimible
+* norm_apos: True/False, convierte cualquier tipo de apóstrofe (' ’ ‘) al apóstrofe estándar plano (')
+* norm_unicode: True/False, normaliza los caracteres unicode a [NFC](https://en.wikipedia.org/wiki/Unicode_equivalence)
+* remove_tags: True/False, elimina las etiquetas XML/HTML.
+* unescape_html: True/False, convierte las entidades html a su correspondiente caracter unicode (p.ej. &aacute; - á)
+* fixencoding: True/False, intenta corregir los errores en la codificación de caracteres.
+* remove_empty: True/False, elimina toda la línea si uno de los segmentos está vacío.
+* remove_short: número entero, p.e. 10, elimina toda la línea si uno de los segmentos tiene menos de 10 caracteres.
+* remove_equal: True/False, elimina toda la línea si el segento de la lengua 1 es igual al segmento de la lengua 2.
+* remove_NUMPC: número entero, p.e. 60, elimina toda la línea si uno de los segmentos tiene más del 60% de caracteres numéricos.
+* remove_URLPC: número entero, p.e. 60, elimina toda la línea si uno de los segmentos tiene más del 60% de caracteres en URLs.
+* remove_URL: True/False, elimina toda la línea si uno de los segmentos tienes ULRs.
+* remove_long: False o número entero, elimina toda la línea si uno de los segmentos tiene más caracteres de los indicados
+* remove_non_latin: True/False, elimina toda la línea si uno de los segmentos contiene caracteres no latinos.
+* remove_non_script: True/False, elimina toda la línea si uno de los segmentos tiene caracteres que no se corresponen a ningún sistema de escritura.
+* check_weights: True/False, elimina la línia que no contenga un tercer campo con el peso (que tiene que ser un número real válido).
+* escapeforMoses: True/False, elimina toda la línea si uno de los segmentos contiene los caracteres | [ ] < >
+* stringFromFile: False o el nombre de un archivo que contiene cadenas prohibidas, es decir cadenas que obligan a eliminar toda la línea.
+* regexFromFile: False o el nombre de un archivo que contiene expresiones regulares que si se cumplen hacen que se elimine toda la línea:
+* vSL: False o código lengua de dos letras, verifica que la lengua 1 sea la indicada, si no, elimina el segmento.
+* vTL: False o código lengua de dos letras, verifica que la lengua 2 sea la indicada, si no, elimina el segmento.
+* vSetLanguages: False o una série de códigos de lengua de dos letras separados por comas (p.ej. en,fr,es). Limita la lenguas a detectar a las indicadas.
+* vTNOTL: False o código lengua de dos letras, verifica que la lengua 2 no sea la indicada, si lo es, elimina el segmento.
+* noUPPER: True/False, elimina toda la línea si uno de los segmentos está todo en mayúsculas.
+* verbose: True/False, muestra por pantalla las acciones que realiza.
 
 Ahora vamos a ver unos cuantos ejemplos de uso con los archivos que hemos ido creando durante las pasadas semanas,
 
