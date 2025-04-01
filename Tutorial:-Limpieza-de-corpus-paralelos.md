@@ -63,77 +63,51 @@ verbose: True
 
 Si nos fijamos, este programa tiene una gran cantidad de opciones diferentes. A continuación explicamos brevemente cada una de estas opciones. Una cuestión muy importante es que el programa limpia corpus paralelos que estén en formato de texto tabulado. Cuando se elimina una línia, se elimina tanto el segmento de la lengua 1 como el de la lengua 2, por lo que la paralelización se mantiene.
 
-* remove_control_characters: True/False, para eliminar los caracteres de control.
-* remove_non_printable: True/False, para eliminar los caracteres no imprimible
-* norm_apos: True/False, convierte cualquier tipo de apóstrofe (' ’ ‘) al apóstrofe estándar plano (')
-* norm_unicode: True/False, normaliza los caracteres unicode a [NFC](https://en.wikipedia.org/wiki/Unicode_equivalence)
-* remove_tags: True/False, elimina las etiquetas XML/HTML.
-* unescape_html: True/False, convierte las entidades html a su correspondiente caracter unicode (p.ej. &aacute; - á)
-* fixencoding: True/False, intenta corregir los errores en la codificación de caracteres.
-* remove_empty: True/False, elimina toda la línea si uno de los segmentos está vacío.
-* remove_short: número entero, p.e. 10, elimina toda la línea si uno de los segmentos tiene menos de 10 caracteres.
-* remove_equal: True/False, elimina toda la línea si el segento de la lengua 1 es igual al segmento de la lengua 2.
-* remove_NUMPC: número entero, p.e. 60, elimina toda la línea si uno de los segmentos tiene más del 60% de caracteres numéricos.
-* remove_URLPC: número entero, p.e. 60, elimina toda la línea si uno de los segmentos tiene más del 60% de caracteres en URLs.
-* remove_URL: True/False, elimina toda la línea si uno de los segmentos tienes ULRs.
-* remove_long: False o número entero, elimina toda la línea si uno de los segmentos tiene más caracteres de los indicados
-* remove_non_latin: True/False, elimina toda la línea si uno de los segmentos contiene caracteres no latinos.
-* remove_non_script: True/False, elimina toda la línea si uno de los segmentos tiene caracteres que no se corresponen a ningún sistema de escritura.
-* check_weights: True/False, elimina la línia que no contenga un tercer campo con el peso (que tiene que ser un número real válido).
-* escapeforMoses: True/False, elimina toda la línea si uno de los segmentos contiene los caracteres | [ ] < >
-* stringFromFile: False o el nombre de un archivo que contiene cadenas prohibidas, es decir cadenas que obligan a eliminar toda la línea.
-* regexFromFile: False o el nombre de un archivo que contiene expresiones regulares que si se cumplen hacen que se elimine toda la línea:
-* vSL: False o código lengua de dos letras, verifica que la lengua 1 sea la indicada, si no, elimina el segmento.
-* vTL: False o código lengua de dos letras, verifica que la lengua 2 sea la indicada, si no, elimina el segmento.
-* vSetLanguages: False o una série de códigos de lengua de dos letras separados por comas (p.ej. en,fr,es). Limita la lenguas a detectar a las indicadas.
-* vTNOTL: False o código lengua de dos letras, verifica que la lengua 2 no sea la indicada, si lo es, elimina el segmento.
-* noUPPER: True/False, elimina toda la línea si uno de los segmentos está todo en mayúsculas.
-* verbose: True/False, muestra por pantalla las acciones que realiza.
-
-Ahora vamos a ver unos cuantos ejemplos de uso con los archivos que hemos ido creando durante las pasadas semanas,
-
-En primer lugar vamos a hacer una limpieza básica al corpus EMEA eng-spa una vez eliminados los archivos. Puedes descargar este archivo desde [http://lpg.uoc.edu/seminarioTAN/semana_6/corpusEMEA-uniq-eng-spa.txt](http://lpg.uoc.edu/seminarioTAN/semana_6/corpusEMEA-uniq-eng-spa.txt), o bien escribiendo en el terminal:
-
-`wget http://lpg.uoc.edu/seminarioTAN/semana_6/corpusEMEA-uniq-eng-spa.txt`
-
-Para hacer la limpieza con las opciones más habituales mediante la opción -a. Así, podemos escribir:
-
-`python3 MTUOC-clean-parallel-corpus.py -i corpusEMEA-uniq-eng-spa.txt -o corpusEMEA-uniq-clean-eng-spa.txt -a`
-
-Ahora podemos contar los segmentos para observar si se han eliminado algunos de los segmentos:
-
-```
-wc -l corpusEMEA-uniq-*                                      
-1111327 corpusEMEA-uniq-clean-eng-spa.txt                                                                               
-1144260 corpusEMEA-uniq-eng-spa.txt                                                                                     
-2255587 total
+* **remove_control_characters**: True/False, para eliminar los caracteres de control.
+* **remove_non_printable**: True/False, para eliminar los caracteres no imprimible
+* **norm_apos**: True/False, convierte cualquier tipo de apóstrofe (' ’ ‘) al apóstrofe estándar plano (')
+* **norm_unicode**: True/False, normaliza los caracteres unicode a [NFC](https://en.wikipedia.org/wiki/Unicode_equivalence)
+* **remove_tags**: True/False, elimina las etiquetas XML/HTML.
+* **unescape_html**: True/False, convierte las entidades html a su correspondiente caracter unicode (p.ej. &aacute; - á)
+* **fixencoding**: True/False, intenta corregir los errores en la codificación de caracteres.
+* **remove_empty**: True/False, elimina toda la línea si uno de los segmentos está vacío.
+* **remove_short**: número entero, p.e. 10, elimina toda la línea si uno de los segmentos tiene menos de 10 caracteres.
+* **remove_equal**: True/False, elimina toda la línea si el segento de la lengua 1 es igual al segmento de la lengua 2.
+* **remove_NUMPC**: número entero, p.e. 60, elimina toda la línea si uno de los segmentos tiene más del 60% de caracteres numéricos.
+* **remove_URLPC**: número entero, p.e. 60, elimina toda la línea si uno de los segmentos tiene más del 60% de caracteres en URLs.
+* **remove_URL**: True/False, elimina toda la línea si uno de los segmentos tienes ULRs.
+* **remove_long**: False o número entero, elimina toda la línea si uno de los segmentos tiene más caracteres de los indicados
+* **remove_non_latin**: True/False, elimina toda la línea si uno de los segmentos contiene caracteres no latinos.
+* **remove_non_script**: True/False, elimina toda la línea si uno de los segmentos tiene caracteres que no se corresponen a ningún sistema de escritura.
+* **check_weights**: True/False, elimina la línia que no contenga un tercer campo con el peso (que tiene que ser un número real válido).
+* **escapeforMoses**: True/False, elimina toda la línea si uno de los segmentos contiene los caracteres | [ ] < >
+* **stringFromFile**: False o el nombre de un archivo que contiene cadenas prohibidas, es decir cadenas que obligan a eliminar toda la línea.
+* **regexFromFile**: False o el nombre de un archivo que contiene expresiones regulares que si se cumplen hacen que se elimine toda la línea:
+* **vSL**: False o código lengua de dos letras, verifica que la lengua 1 sea la indicada, si no, elimina el segmento.
+* **vTL**: False o código lengua de dos letras, verifica que la lengua 2 sea la indicada, si no, elimina el segmento.
+* **vSetLanguages**: False o una série de códigos de lengua de dos letras separados por comas (p.ej. en,fr,es). Limita la lenguas a detectar a las indicadas.
+* **vTNOTL**: False o código lengua de dos letras, verifica que la lengua 2 no sea la indicada, si lo es, elimina el segmento.
+* **noUPPER**: True/False, elimina toda la línea si uno de los segmentos está todo en mayúsculas.
+* **verbose**: True/False, muestra por pantalla las acciones que realiza.
 ```
 
-Puedes descargar el archivo resultante de la limpieza de este enlace: [http://lpg.uoc.edu/seminarioTAN/semana_6/corpusEMEA-uniq-clean-eng-spa.txt](http://lpg.uoc.edu/seminarioTAN/semana_6/corpusEMEA-uniq-clean-eng-spa.txt)
+Es muy habitual que para segmentos cortos, la detección de lengua no funcione correctamente, por lo que se debe utilizar la opción de detección de lenguas con precaución. Es decir, la detección de lengua no es fiable para segmentos cortos, y podemos eliminar segmentos correctos. Pero normalmente, si el corpus es de tamaño suficiente, es mejor eliminar cosas correctas que que queden cosas incorrectas.
 
-El programa de limpieza permite también verificar las lenguas de los segmentos y eliminarlos si los segmentos no están en la lengua correcta. Ahora podemos limpiar el archivo resultante de la alineación mediante SBERT aliSBERT-uniq-brut-eng-spa.txt que podéis recuperar del siguiente enlace: [http://lpg.uoc.edu/seminarioTAN/semana_4/aliSBERT-uniq-brut-eng-spa.txt](http://lpg.uoc.edu/seminarioTAN/semana_4/aliSBERT-uniq-brut-eng-spa.txt). Podemos escribir:
+Para ejecutar el programa símplemente tienes que editar el archivo de configuración para seleccionar la opciones que deseas utilizar y escribir en terminal:
 
-`python3 MTUOC-clean-parallel-corpus.py -i aliSBERT-uniq-brut-eng-spa.txt -o aliSBERT-uniq-clean-eng-spa.txt -a --vSL en --vTL es --vSetLanguages en,es --verbose`
+```python3 MTUOC-clean-parallel-corpus.py config.yaml corpus-a-limpiar.txt corpus-salida-limpio.txt```
 
-Con la opción --vSL indicamos la lengua de partida y con --vTL la de llegada. --vSetLanguages nos permite limitar el número de lenguas a detectar. Esto puede ser muy útil cuando estamos muy seguros que no pueden haber otras lenguas en juego. La opción --verbose nos permite ver en pantalla las acciones que realiza el programa de limpieza. Si las observamos veremos algo como esto:
+Recuerda que puedes poner el nombre que quieras al archivo de configuración. Si utilizas otro archivo, indica el nombre correcto. Lo mismo para los nombres de los corpus, que aquí he puesto hipotéticos.
 
-```
-TARGET NOT MATCHING: es en 'ALERTA DE MEDWATCH'
-TARGET NOT MATCHING: es en 'Acute Supplementation of Yerba Mate Extract Did Not Change Muscle Strength in Physically Active Men Following the Strength Muscle Test:'
-TARGET NOT MATCHING: es en 'Senokot Package Labeling, Purdue Products, L.'
-```
+Este programa si se ejecuta sin parámetros abre una interfaz gráfica sencilla:
 
-Si os fijáis, en el primer caso detecta el segmento como inglés cuando en realidad está en español. De hecho ALERTA y DE son español, pero MEDWATCH es un nombre de un producto o servicio que está en inglés. Es muy habitual que para segmentos cortos, la detección de lengua no funcione correctamente. En el segundo caso la oración se detecta correctamente en inglés, cuando debería estar en castellano. Parece que este segmento es una referencia a un título de un artículo en inglés. Y en el tercer caso se trata del nombre de un compañía, que está en inglés pero se mantiene en español.
+```python3 MTUOC-clean-parallel-corpus.py```
 
-Es decir, la detección de lengua no es fiable para segmentos cortos, y podemos eliminar segmentos correctos. Pero normalmente, si el corpus es de tamaño suficiente, es mejor eliminar cosas correctas que que queden cosas incorrectas.
+o bien haciendo doble clic sobre el programa .py o sobre el ejecutable para Windows si utilizas este sistema operativo. Se abre la siguiente interfaz:
 
-Puedes descargar el archivo resultante de la limpieza de este enlace: [http://lpg.uoc.edu/seminarioTAN/semana_6/aliSBERT-uniq-clean-eng-spa.txt](http://lpg.uoc.edu/seminarioTAN/semana_6/aliSBERT-uniq-clean-eng-spa.txt)
+![](https://github.com/mtuoc/tutorials/blob/main/images/MTUOC-clean-parallel-corpusGUI.JPG)
 
-Por último limpiaremos de la misma manera el corpus resultante de alinear la descarga de Medline utilizando hunalign: medline-uniq-eng-spa.txt, que podéis recuperar del siguiente enlace:  [http://lpg.uoc.edu/seminarioTAN/semana_6/medline-uniq-eng-spa.txt](http://lpg.uoc.edu/seminarioTAN/semana_6/medline-uniq-eng-spa.txt)
-
-`python3 MTUOC-clean-parallel-corpus.py -i medline-uniq-eng-spa.txt -o medline-uniq-clean-eng-spa.txt -a --vSL en --vTL es --vSetLanguages en,es`
-
-Podéis descargar el resultado de la limpieza de [http://lpg.uoc.edu/seminarioTAN/semana_6/medline-uniq-clean-eng-spa.txt](http://lpg.uoc.edu/seminarioTAN/semana_6/medline-uniq-clean-eng-spa.txt)
+Utiliza los botones para seleccionar el corpus a limpiar, el corpus limpio resultante y el archivo de configuración a utilizar.
 
 # 3. *Rescoring* de corpus
 
