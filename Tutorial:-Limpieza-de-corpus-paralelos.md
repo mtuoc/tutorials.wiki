@@ -89,7 +89,6 @@ Si nos fijamos, este programa tiene una gran cantidad de opciones diferentes. A 
 * **vTNOTL**: False o código lengua de dos letras, verifica que la lengua 2 no sea la indicada, si lo es, elimina el segmento.
 * **noUPPER**: True/False, elimina toda la línea si uno de los segmentos está todo en mayúsculas.
 * **verbose**: True/False, muestra por pantalla las acciones que realiza.
-```
 
 Es muy habitual que para segmentos cortos, la detección de lengua no funcione correctamente, por lo que se debe utilizar la opción de detección de lenguas con precaución. Es decir, la detección de lengua no es fiable para segmentos cortos, y podemos eliminar segmentos correctos. Pero normalmente, si el corpus es de tamaño suficiente, es mejor eliminar cosas correctas que que queden cosas incorrectas.
 
@@ -120,56 +119,107 @@ En el siguiente artículos se dan más detalles sobre el funcionamiento de este 
 [Oliver, A., & Álvarez, S. (2023). Filtering and rescoring the CCMatrix corpus for Neural Machine Translation training. In Proceedings of the 24th Annual Conference of the European Association for Machine Translation (pp. 39-45)](https://aclanthology.org/2023.eamt-1.5/)
 
 
+Por defecto, el programa utiliza el modelo de identificación de idiomas de fasttext [lid.176.bin](https://dl.fbaipublicfiles.com/fasttext/supervised-models/lid.176.bin). Debes descargar este modelo en el mismo directorio que los programas. Puedes usar cualquier otro modelo de identificación de idiomas de fasttext e incluso entrenar tu propio modelo, como se explica en el apartado 4 de este tutorial.
 
-El proceso de rescoring puede ser lento y conviene tener paciencia para corpus muy grandes. Para probar el algoritmo hemos creado un archivo de 100 segmentos que contiene más o menos la mitad de los pares de segmentos que son equivalentes de traducción y la mitad que no lo son: [medline-part-toscore.txt](https://github.com/mtuoc/seminario_online_TAN/blob/main/semana_6/medline-part-toscore.txt)
+El archivo requirements.txt contiene los requisitos necesarios para ejecutar los programas.
 
-Entonces, para ejecutar el programa MTUOC-PCorpus-rescorer.py escribiremos:
+Es importante instalar la versión de numpy indicada en el archivo requirements.txt. También se recomienda usar un entorno virtual de Python para evitar conflictos con bibliotecas ya instaladas en tu sistema.
 
-(no olvides descargar el modelo de detección de lengua)
-
-`wget https://dl.fbaipublicfiles.com/fasttext/supervised-models/lid.176.bin`
-
-Y entonces:
-
-`python3 MTUOC-PCorpus-rescorer.py -i medline-part-toscore.txt -d medline-part-rescore-database.sqlite`
-
-Es posible que aparezcan algunos warnings que podrás ignorar.
-
-Una vez acabado el proceso se habrá creado la base de datos SQLite medline-part-rescore-database.sqlite que contendrá toda la información.
-
-Al tratarse de una base de datos SQLite se puede explorar directamente con sqlite3, pero para facilitar el uso de este programa se proporciona el script MTUOC-PCorpus-selector.py, que también dispopne de la opción -h para obtener la ayuda:
+Si encuentras el siguiente error:
 
 ```
-python3 MTUOC-PCorpus-selector.py -h
-usage: MTUOC-PCorpus-selector.py [-h] -d DATABASE --sl SL --sldc SLDC --tl TL --tldc TLDC [-m MINSBERT] [-l LIMIT] -o
-                                 OUTFILE
+"ERROR: (<class 'ValueError'>, ValueError('Unable to avoid copy while creating an array as requested.\nIf using np.array(obj, copy=False) replace it with np.asarray(obj) to allow a copy when needed (no behavior change in NumPy 1.x).\nFor more details, see https://numpy.org/devdocs/numpy_2_0_migration_guide.html#adapting-to-changes-in-the-copy-keyword.'), <traceback object at 0x7f78cc533900>)"
+```
 
-MTUOC-PCorpus-selector: a script to select parallel segments from a rescorer database created with MTUOC_PCorpus-
-rescorer.
+Instala la siguiente versión de numpy:
+
+`pip install numpy==1.24.4`
+
+Los programas se ofrecen en versión en línea de comandos y en versión con una interfaz gráfica sencilla. El proceso se divide en dos pasos:
+
+* PASO 1: creación del archivo con la información
+* PASO 2: selección de los archivos que cumplen una serie de criterios.
+
+### PASO 1: creación del archivo con la información
+
+Este paso en terminla lo realizaremos con el programa MTUOC-PCorpus-rescorer-txt.py. La opción -h muestra la ayuda del programa.
+
+```
+python3 MTUOC-PCorpus-rescorer-txt.py -h
+usage: MTUOC-PCorpus-rescorer-txt.py [-h] -i INPUT -o OUTPUT [-SEmodel SEMODEL]
+                                     [-LDmodel LDMODEL]
+
+MTUOC-PCorpus-rescorer: a script to score parallel corpora. The parallel corpus file
+should be a TSV file with source segment, target segment and, optionally, a score. It
+creates a text file that should be used with the companion program MTUOC-PCorpus-selector-
+txt.
 
 options:
   -h, --help            show this help message and exit
-  -d DATABASE, --database DATABASE
-                        The SQLITE database file.
+  -i INPUT, --input INPUT
+                        The input parallel corpus file.
+  -o OUTPUT, --output OUTPUT
+                        The output file with the data.
+  -SEmodel SEMODEL      The SentenceTransformer model. Default model: LaBSE
+  -LDmodel LDMODEL      The fasttext language detection model. Default model: lid.176.bin
+```
+
+Así, si queremos hacer el rescorer del corpus-entrada.txt, crearemos una archivo con la información que llamaremos corpus-rescore-info.txt (y considerando que dejamos los modelos por defecto y que tenemos lid.176.bin en el mismo directorio).
+
+`python3 MTUOC-PCorpus-rescorer-txt.py -i corpus-entrada.txt -o corpus-rescore-info.txt
+
+Este mismo proceso se puede realizar con la versión visual del programa MTUOC-PCorpus-rescorer-txtGUI (que se ofrece también en versión ejecutable para Windows). Una vez ponemos en marcha el programa aparece la siguiente interfaz que nos permite indicar los mismos parámetros que la versión en terminal.
+
+![](https://github.com/mtuoc/tutorials/blob/main/images/MTUOC.PCorpus-rescorerGUI.JPG)
+
+Cuando finaliza el proceso, que es lento si no disponemos de unidades GPU, el archivo corpus rescorer contiene la siguiente información:
+
+```
+Compare that to the tiny movements involved in online shopping.	Compare eso con los pequeñísimos movimientos que involucran las compras en línea.	en:0.9686876535415649;vi:0.003173261182382703;pt:0.0018109100637957454;id:0.0013031522976234555;ro:0.0012691440060734749	es:0.9898275136947632;pt:0.005487409885972738;en:0.00130145950242877;ast:0.0009181745117530227;ca:0.0007383363554254174	0.9280933141708374
+```
+
+Es decir, (1) el segmento en la lengua 1; (2) el segmento en la lengua 2; (3) la información de detección de lengua del segmento en la lengua 1; (4) la información de detección de lengua del segmento en la lengua 2; (5) el índice de similitud coseno entre los segmentos en las dos lenguas.
+
+Fíjate que la detección de lengua ofrece diferentes lenguas con distintos porcentages de seguridad en la detección.
+
+
+Once the text file with the rescoring information is created, the program MTUOC-PCorpus-selector-txt.py should be used.
+
+### PASO 2: selección de los archivos que cumplen una serie de criterios
+
+Este paso en terminal lo podremos realizar con el programa MTUOC-PCorpus-selector-txt.py. La opció -h muestra la ayuda del programa:
+
+```
+python3 MTUOC-PCorpus-selector-txt.py -h
+usage: MTUOC-PCorpus-selector-txt.py [-h] -i INPUT --sl SL --sldc SLDC --tl TL --tldc TLDC
+                                     [-m MINSBERT] -o OUTFILE
+
+MTUOC-PCorpus-selector: a script to select parallel segments from a rescorer text file
+created with MTUOC_PCorpus-rescorer-txt.
+
+options:
+  -h, --help            show this help message and exit
+  -i INPUT, --input INPUT
+                        The text file resulting from MTUOC-PCorpus-rescorer.py.
   --sl SL               The source language code.
   --sldc SLDC           The minimum source language detection confidence.
   --tl TL               The target language code.
   --tldc TLDC           The minimum target language detection confidence.
   -m MINSBERT, --minSBERT MINSBERT
                         The minimum value for SBERT score.
-  -l LIMIT, --limit LIMIT
-                        The number of segments to be selected.
   -o OUTFILE, --outfile OUTFILE
                         The output file containing the parallel corpus.
 ```
 
-Si queremos obtener únicamente los segmentos que tengan inglés como lengua de partida y español como lengua de llegada, con una confianza del 0.75 para la detección de lenguas y que sean equivalentes de traducción con una confianza también del 0.75, escribiremos:
+Por ejemplo, para seleccionar los segmentos que cumplan un mínimo de 0.75 para la detección de lengua y de mínima similitud coseno, y la lengua SL sea en y la TL es, escxribiremos:
 
-`python3 MTUOC-PCorpus-selector.py -d medline-part-rescore-database.sqlite --sl en --sldc 0.75 --tl es --tldc 0.75 -m 0.75 -o medline-part-rescored.txt
-`
+`python MTUOC-PCorpus-selector.py -i corpus-rescore-info.txt --sl en --sldc 0.75 --tl es --tldc 0.75 -m 0.75 -o corpus-rescored.txt`
 
-El programa muestra en la salida el número de segmentos resultantes, en este caso 38 y crea el archivo de salida medline-part-rescored.txt
+En corpus-rescored.txt tendremos los segmentos que cumplen todos los criterios.
 
+Esta misma operación se puede realizar con la versión visual del programa, que al ponerse en marcha muestra la siguiente interfaz que permite indicar los mismos parámetros que la versión en terminal.
+
+![](https://github.com/mtuoc/tutorials/blob/main/images/MTUOC-PCorpus-selector-txtGUI.JPG)
 
 # 4. Entrenamiento de un modelo de detección de lengua
 
