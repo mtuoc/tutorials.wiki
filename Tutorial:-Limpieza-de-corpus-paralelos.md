@@ -61,20 +61,38 @@ noUPPER: False
 verbose: True
 ```
 
-Si nos fijamos, este programa tiene una gran cantidad de opciones diferentes. Para facilitar su uso, dispone también de la opción -a --all, que realiza las opciones de limpieza más habituales, concretamente:
+Si nos fijamos, este programa tiene una gran cantidad de opciones diferentes. A continuación explicamos brevemente cada una de estas opciones:
 
-* Remove control characters
-* Remove non printable characters
-* Normalization of apostrophes
-* Normalization of unicode characters
-* Remove tags
-* Unescape html characters
-* Fix encoding errors
-* Remove empty segments
-* Remove short segments (less than 5characters)
-* Remove segments with more thant 60% of numerical characters
-* Remove segments with equal source and target segments
-* Remove segments with more than 10% of segments in URLs
+* remove_control_characters: True
+* remove_non_printable: True
+* norm_apos: False
+* norm_unicode: True
+* remove_tags: True
+* unescape_html: True
+* fixencoding: True
+* remove_empty: True
+* remove_short: 10
+* remove_equal: True
+* remove_NUMPC: 60
+* remove_URLPC: 60
+* remove_URL: False
+* remove_long: False
+#False or int
+* remove_non_latin: False
+* remove_non_script: False
+* check_weights: False
+* escapeforMoses: False
+* stringFromFile: False
+* regexFromFile: False
+* vSL: en
+#False or language code en es fr ...
+* vTL: es
+#False or language code en es fr ...
+* vSetLanguages: False
+#False or list separated by ,: en,fr,es
+* vTNOTL: False
+* noUPPER: False
+* verbose: True
 
 Ahora vamos a ver unos cuantos ejemplos de uso con los archivos que hemos ido creando durante las pasadas semanas,
 
