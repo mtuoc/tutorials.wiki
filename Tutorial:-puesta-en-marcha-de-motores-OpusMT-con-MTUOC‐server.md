@@ -8,3 +8,11 @@ Recuerda que puedes obtener MTUOC-server del repositorio: [https://github.com/mt
 
 Es interesante leer el artículo relacionado con los motores de traducción automática OpusMT:
 
+[Tiedemann, J., Aulamo, M., Bakshandaeva, D., Boggia, M., Grönroos, S. A., Nieminen, T., ... & Virpioja, S. (2024). Democratizing neural machine translation with OPUS-MT. Language Resources and Evaluation, 58(2), 713-755.](https://link.springer.com/article/10.1007/s10579-023-09704-w)
+
+# 3. Puesta en marcha de motores bilingües
+
+La mayoría de motores disponibles en OpusMT son bilingües, es decir, traducen de una lengua de partida a una de llegada. En el siguiente apartado veremos que algunos motores son multilingües y cómo ponerlos en marcha.
+
+
+
