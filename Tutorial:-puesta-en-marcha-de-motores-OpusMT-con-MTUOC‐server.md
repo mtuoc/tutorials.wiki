@@ -14,5 +14,33 @@ Es interesante leer el artículo relacionado con los motores de traducción auto
 
 La mayoría de motores disponibles en OpusMT son bilingües, es decir, traducen de una lengua de partida a una de llegada. En el siguiente apartado veremos que algunos motores son multilingües y cómo ponerlos en marcha.
 
+El servidor MTUOC-server se configura mediante archivos yaml. Los archivos yaml son archivos de texto que se pueden abrir en cualquier editor de textos. En primer lugar tendremos que configurar el archivo config-server.yaml. Si lo abrimos veremos algo como lo siguiente en las primeras líneas:
+```
+MTengine: OpusMT
+system_name: OpusMT-eng-spa
+
+MTUOCServer:
+  port: 8000
+  type: MTUOC
+  #one of MTUOC, Moses, ModernMT, OpenNMT, NMTWizard
+  verbosity_level: 2
+  log_file: log.log
+```
+
+El campo **MTengine** nos indicará qué tipo de motor de traducción o modelo de lenguaje queremos utilizar. El campo **system_name** es un nombre que podemos dar a nuestro sistema, que puede ser cualquiera.
+
+En el apartado **MTUOCServer** indicaremos el puerto (con **port**) que queremos utilizar. Se puede utilizar cualquier puerto que no esté en uso en el ordenador donde se ejecuta el motor. En **type** indicaremos el protocolo de comunicación que queremos que utilice el servidor. Las otras dos opciones por ahora no es necesario conocerlas.
+
+Una vez configurado el servidor para que utilice OpusMT tendremos que editar también el archivo config-OpusMT.yaml que contiene los siguientes campos:
+
+```
+OpusMT:
+  #model_path: fine-tuned-opusmt-EP-es-ca
+  model_path: Helsinki-NLP/opus-mt-es-fr
+  beam_size: 5
+  num_hypotheses: 5
+  multilingual: ">>por<<"
+```
+
 
 
