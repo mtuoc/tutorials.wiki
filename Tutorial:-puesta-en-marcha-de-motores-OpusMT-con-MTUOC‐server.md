@@ -42,5 +42,9 @@ OpusMT:
   multilingual: ">>por<<"
 ```
 
+En **model_path** tenemos que indicar el modelo que queremos utilizar. Hay dos opciones, indicar el directorio donde se encuentra localmente el motor, o bien indicar la dirección de HuggingFace del motor. La opción que empieza por **#** está invalidada y el sistema no la tiene en cuenta. En el ejemplo se ha indicado **Helsinki-NLP/opus-mt-es-fr** lo que significa que la primera vez que utilicemos el modelo se descargará en nuestro ordenador el modelo en [https://huggingface.co/Helsinki-NLP/opus-mt-es-fr](https://huggingface.co/Helsinki-NLP/opus-mt-es-fr). Si queremos ver todos los modelos disponibles en HuggingFace de la colección OpusMT podemos consultar [https://huggingface.co/Helsinki-NLP](https://huggingface.co/Helsinki-NLP), en el apartado **Models** donde hay más de 1.500 modelos disponibles. Por ahora no es necesario que cambies el **beam_size** ni el **num_hypotheses**. La opción **multilingual** únicamente se utiliza para modelos multilingües, como explicaremos en la siguiente sección.
 
+
+
+Una vez 
 
