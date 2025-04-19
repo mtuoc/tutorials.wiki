@@ -70,7 +70,7 @@ Algunos modelos de OpusMT son multilingües, es decir, que pueden traducir desde
 
 # 5. Prueba de funcionamiento del servidor
 
-!()[https://github.com/mtuoc/tutorials/blob/main/images/MTUOC-test-server.PNG] 
+![](https://github.com/mtuoc/tutorials/blob/main/images/MTUOC-test-server.PNG)
 
-!()[https://github.com/mtuoc/tutorials/blob/main/images/MTUOC-test-server-IP.PNG]
+![](https://github.com/mtuoc/tutorials/blob/main/images/MTUOC-test-server-IP.PNG)
 
