@@ -61,16 +61,55 @@ Y el motor estará listo para utilizar en la IP que se indica y el puerto.
 
 # 4. Puesta en marcha de motores multilingües
 
-Algunos modelos de OpusMT son multilingües, es decir, que pueden traducir desde una o más lenguas a diversas lenguas.  
+Algunos modelos de OpusMT son multilingües, es decir, que pueden traducir desde una o más lenguas a una o diversas lenguas. Podemos distiguir dos grupos de modelos multilingües:
+
+* Los que traducen a diversas lenguas.
+* Los que traducen a una única lengua
+
+## 4.1. Configuración para sistemas que traducen a diversas lenguas
+
+En este tipo de modelos, como por ejemplo el [Helsinki-NLP/opus-mt-en-ROMANCE](https://huggingface.co/Helsinki-NLP/opus-mt-en-ROMANCE), que traduce del inglés a diversas lenguas románicas, hay que configurar el archivo config-OpusMT.yaml indicando la lengua de llegada que queramos, por ejemplo:
+
+```
+OpusMT:
+#use the same configuration for OpusMT
+  #model_path: fine-tuned-opusmt-EP-es-ca
+  model_path: Helsinki-NLP/opus-mt-en-ROMANCE
+  beam_size: 5
+  num_hypotheses: 5
+  multilingual: ">>pt_PT<<"
+```
+En este caso traducirá del inglés al portugués de Portugal.
 
 
 
+## 4.1. Configuración para sistemas que traducen a una única lengua
 
+Hay modelos multilingües que traducen de diversas lenguas a una única lengua, como por ejemplo el modelo [Helsinki-NLP/opus-mt-mul-en](https://huggingface.co/Helsinki-NLP/opus-mt-mul-en) que puede traducir de una gran cantidad de lenguas al inglés. En este caso no se tiene que indicar la lengua de llegada y se tiene que poner **False** en **multilingual**. Como en el siguiente ejemplo:
+
+```
+OpusMT:
+#use the same configuration for OpusMT
+  #model_path: fine-tuned-opusmt-EP-es-ca
+  model_path: Helsinki-NLP/opus-mt-mul-en
+  beam_size: 5
+  num_hypotheses: 5
+  multilingual: False
+```
+Aunque el modelo sea multilingüe se pone **False** ya que no es necesario indicar al sistema a qué lengua queremos traducir. 
 
 
 # 5. Prueba de funcionamiento del servidor
 
+Una vez puesto en marcha el servidor lo podemos probar fácilmente con la aplicación **MTUOC-test-server**, que se distribuye tanto en versión ejecutable para Windows (que se puede poner en marcha haciendo doble clic sobre la aplicación en el navegador de archivos) o en versión Python, que se puede poner en marcha escribiendo en terminal:
+
+`python3 MTUOC-test-server.py`
+
+Cuando se pone en marcha la aplicación toma la IP y el puerto del servidor automáticamente y muestra la siguiente pantalla donde podemos escribir un mensaje de prueba y traducirlo:
+
 ![](https://github.com/mtuoc/tutorials/blob/main/images/MTUOC-test-server.PNG)
+
+Si queremos probar un servidor con otra IP y/o puerto podemos cambiarlos en la pestaña **Server**.
 
 ![](https://github.com/mtuoc/tutorials/blob/main/images/MTUOC-test-server-IP.PNG)
 
