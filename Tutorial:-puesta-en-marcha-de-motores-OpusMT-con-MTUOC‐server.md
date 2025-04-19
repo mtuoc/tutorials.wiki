@@ -44,7 +44,33 @@ OpusMT:
 
 En **model_path** tenemos que indicar el modelo que queremos utilizar. Hay dos opciones, indicar el directorio donde se encuentra localmente el motor, o bien indicar la dirección de HuggingFace del motor. La opción que empieza por **#** está invalidada y el sistema no la tiene en cuenta. En el ejemplo se ha indicado **Helsinki-NLP/opus-mt-es-fr** lo que significa que la primera vez que utilicemos el modelo se descargará en nuestro ordenador el modelo en [https://huggingface.co/Helsinki-NLP/opus-mt-es-fr](https://huggingface.co/Helsinki-NLP/opus-mt-es-fr). Si queremos ver todos los modelos disponibles en HuggingFace de la colección OpusMT podemos consultar [https://huggingface.co/Helsinki-NLP](https://huggingface.co/Helsinki-NLP), en el apartado **Models** donde hay más de 1.500 modelos disponibles. Por ahora no es necesario que cambies el **beam_size** ni el **num_hypotheses**. La opción **multilingual** únicamente se utiliza para modelos multilingües, como explicaremos en la siguiente sección.
 
+Una vez puesto configurado el servidor lo podemos poner en marcha. Si queremos utilizar la versión ejecutable para Windows es suficiente hacer doble clic sobre MTUOC-server.exe. Si utilizamos la versión Python, desde un terminal tenemos que escribir:
+
+`python3 MTUOC-server.py`
+
+(o python dependiendo de cómo se llame a Python 3 desde vuestro ordenador). Una vez se ha puesto en marcha el sistema, se visualizará en el terminal:
+
+```
+2025-04-19 09:24:51.102386      2       MTUOC server started using MTUOC protocol
+MTUOC server IP:        192.168.43.40
+MTUOC server port:      8000
+MTUOC server type:      MTUOC
+```
+
+Y el motor estará listo para utilizar en la IP que se indica y el puerto. 
+
+# 4. Puesta en marcha de motores multilingües
+
+Algunos modelos de OpusMT son multilingües, es decir, que pueden traducir desde una o más lenguas a diversas lenguas.  
 
 
-Una vez 
+
+
+
+
+# 5. Prueba de funcionamiento del servidor
+
+!()[https://github.com/mtuoc/tutorials/blob/main/images/MTUOC-test-server.PNG] 
+
+!()[https://github.com/mtuoc/tutorials/blob/main/images/MTUOC-test-server-IP.PNG]
 
