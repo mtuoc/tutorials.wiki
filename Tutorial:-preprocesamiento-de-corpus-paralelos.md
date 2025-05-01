@@ -444,3 +444,205 @@ Para val:
 Para eval:
 
 `tail -n 5000 corpus-eng-spa.txt > eval-eng-spa.txt
+
+# 2. Script de preprocesamiento
+
+## 2.1. Introducción
+
+En la sección anterior hemos aprendido los pasos básicos de preprocesamiento de un corpus y cómo ejecutarlos uno a uno en un terminal. En la práctica utilizaremos un script de preprocesamiento que realizará todos los pasos uno detrás de otro. El proyecto MTUOC proporciona un script muy versatil para preprocesar corpus.
+
+El script se puede obterner de: [https://github.com/mtuoc/MTUOC-corpus-preprocessing ](https://github.com/mtuoc/MTUOC-corpus-preprocessing)
+
+Puedes clonar el repositorio haciendo:
+
+```git clone  https://github.com/mtuoc/MTUOC-corpus-preprocessing.git```
+
+## 2.2. Archivo de configuración
+
+Antes de utilizar el programa MTUOC-corpus-preprocessing.py es necesario editar el archivo de configuración config-corpus-preprocessing.yaml. Los archivos yaml son archivos de texto que se pueden editar en cualquier editor de textos. El archivo de configuración contiene los siguientes campos:
+
+```
+MTUOC: /MTUOC
+
+preprocess_type: sentencepiece
+#one of smt sentencepiece subwordnmt
+
+corpus: corpus-eng-spa.txt
+from_train_val: False
+train_corpus: train-eng-spa.txt
+val_corpus: val-eng-spa.txt
+valsize: 5000
+evalsize: 5000
+
+SLcode3: eng
+SLcode2: en
+TLcode3: spa
+TLcode2: es
+
+SL_DICT: /MTUOC/eng.dict
+TL_DICT: /MTUOC/spa.dict
+#state None or null.dict if not word form dictionary available for that languages
+
+SL_TOKENIZER: MTUOC_tokenizer_eng.py
+TOKENIZE_SL: False
+TL_TOKENIZER: MTUOC_tokenizer_spa.py
+TOKENIZE_TL: False
+
+###PREPARATION
+REPLACE_EMAILS: True
+EMAIL_CODE: "@EMAIL@"
+REPLACE_URLS: True
+URL_CODE: "@URL@"
+
+TRAIN_SL_TRUECASER: True
+TRUECASE_SL: True
+SL_TC_MODEL: auto
+#if auto the name will be tc.+SLcode2
+
+TRAIN_TL_TRUECASER: True
+TRUECASE_TL: True
+TL_TC_MODEL: auto
+#if auto the name will be tc.+TLcode2
+
+CLEAN: False
+
+MIN_TOK: 1
+MAX_TOK: 80
+
+MIN_CHAR: 1
+MAX_CHAR: 1000
+
+#SENTENCE PIECE and SUBWORD NMT
+bos: <s>
+#<s> or None
+eos: </s>
+#</s> or None
+JOIN_LANGUAGES: True
+SPLIT_DIGITS: True
+VOCABULARY_THRESHOLD: 50
+
+#SMT
+REPLACE_NUM: True
+NUM_CODE: "@NUM@"
+
+#SENTENCE PIECE
+CONTROL_SYMBOLS: ""
+USER_DEFINED_SYMBOLS: "@EMAIL@,@URL@,<tag0>,<tag1>,<tag2>,<tag3>,<tag4>,<tag5>,<tag6>,<tag7>,<tag8>,<tag9>,<tag10>,</tag0>,</tag1>,</tag2>,</tag3>,</tag4>,</tag5>,</tag6>,</tag7>,</tag8>,</tag9>,</tag10>,<tag0/>,<tag1/>,<tag2/>,<tag3/>,<tag4/>,<tag5/>,<tag6/>,<tag7/>,<tag8/>,<tag9/>,<tag10/>,"
+SP_MODEL_PREFIX: spmodel
+MODEL_TYPE: bpe
+#one of unigram, bpe, char, word
+
+VOCAB_SIZE: 32000
+CHARACTER_COVERAGE: 1.0
+CHARACTER_COVERAGE_SL: 1.0
+CHARACTER_COVERAGE_TL: 1.0
+INPUT_SENTENCE_SIZE: 5000000
+
+#SUBWORD NMT
+LEARN_BPE: True
+JOINER: "@@"
+
+#use one of ￭ or @@
+
+NUM_OPERATIONS: 85000
+APPLY_BPE: True
+BPE_DROPOUT: True
+BPE_DROPOUT_P: 0.1
+```
+
+Una vez editado el archivo de configuración, para iniciar el preprocesamiento escribiremos:
+
+`python3 MTUOC-corpus-preprocessing.py`
+
+## C2.3. Explicación de los campos del archivo de configuración:
+
+* **MTUOC**: Se tiene que indicar el directorio donde están ubicados los archivos y programas auxiliares del proyecto MTUOC ([https://github.com/mtuoc/MTUOC](https://github.com/mtuoc/MTUOC)). Se aconseja ubicarlos en la raíz del sistema, pero pueden estar en cualquier otro directorio. Es muy importante recordar que los siguientes scripts tienen que tener permisos de ejecución: atools, build_binary, eflomal_align.py, fast_alig y lmplz. Para ello podemos escribir (si tenemos los scripts en /MTUOC):
+
+`sudo chmod +x /MTUOC/fast_align /MTUOC/build_binary /MTUOC/eflomal-align.py /MTUOC/fast_align /MTUOC/lmplz`
+
+* **preprocess_type:**: Se incluyen tres tipos de preprocesamiento: **smt**: para traducción automática estadística; **subword-nmt**: para traducción automática neuronal utilizando subword-nmt; **sentencepiece**: para traducción automática neuronal utilizando sentencepiece.
+* **corpus**: La ruta y el nombre del corpus paralelo a utilizar. El corpus tiene que estar en formato de texto tabulado.
+* **from_train_val**: False/True: Si utilizamos el corpus paralelo indicado en el punto anterior, se tiene que poner en **False**; si se quiere utilizar un corpus de entrenamiento y uno de validació (que se indican en los siguientes dos puntos), se tiene que poner en **True**. Un caso típico para poner True es si hemos utilizado el programa de combinación de corpus MTUOC-corpus-combination.py.
+* **train_corpus**: La ruta y nombre del corpus de entrenamiento si hemos puesto True en **from_train_val**
+* **val_corpus**: La ruta y nombre del corpus de validación si hemos puesto True en **from_train_val**
+* **valsize**: El número de segmentos que ser reservarán para el corpus de validación si hemos puesto **from_train_val** en False.
+* **evalsize**: El número de segmentos que ser reservarán para el corpus de evalaución si hemos puesto **from_train_val** en False.
+* **SLcode3**: El [código ISO](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) de tres letras de la lengua de partida.
+* **SLcode2**: El [código ISO](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) de dosletras de la lengua de partida.
+* **TLcode3**: El [código ISO](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) de tres letras de la lengua de llegada.
+* **TLcode2**: El [código ISO](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) de dos letras de la lengua de llegada.
+* **SL_DICT**: La ruta y nombre del diccionario de formas de la lengua de partida (si se desea entrenar un truecaser utilizado este diccionaro). Por ejemplo: /MTUOC/eng.dict. Poner None o /MTUOC/null.dic si no se desea utilizar ningún diccionario para el entrenamiento del truecaser.
+* **TL_DICT**: La ruta y nombre del diccionario de formas de la lengua de llegada(si se desea entrenar un truecaser utilizado este diccionaro). Por ejemplo: /MTUOC/spa.dict. Poner None o /MTUOC/null.dic si no se desea utilizar ningún diccionario para el entrenamiento del truecaser.
+* **SL_TOKENIZER**: El tokenizader para la lengua de partida. Se utilizará este tokenizador si se quiere tokenizar el corpus de partida (en True la siguiente opción) y si se quiere entrenar un truecaser para la lengua de partida.
+* **TOKENIZE_SL**: **True** si se desea tokenizar el corpus de la lengua de partida o **False** si no se desea tokenizar. 
+* **TL_TOKENIZER**: El tokenizader para la lengua de llegada. Se utilizará este tokenizador si se quiere tokenizar el corpus de partida (en True la siguiente opción) y si se quiere entrenar un truecaser para la lengua de llegada.
+* **TOKENIZE_TL**: **True** si se desea tokenizar el corpus de la lengua de llegada o **False** si no se desea tokenizar.
+* **REPLACE_EMAILS**: **True** si se desean reemplazar las direcciones de correo electrónico por el código que se indica en el apartado siguiente; **False** si no se desea realizar este reemplazo.
+* **EMAIL_CODE**: Código a utilizar al reemplazar las direcciones de correo electónico (por ejemplo "@EMAIL@")
+* **REPLACE_URLS**: **True** si se desean reemplazar las URLs por el código que se indica en el apartado siguiente; **False** si no se desea realizar este reemplazo.
+* **URL_CODE**: Código a utilizar al reemplazar las URLs (por ejemplo "@URL@")
+
+* **TRAIN_SL_TRUECASER**: **True** si se desea entrenar un truecaser para la lengua de partida; **False** en caso contrario.
+* **TRUECASE_SL**: **True** si se desea realizar el truecasing del corpus de la lengua de partida. El truecasing se realizará con el modelo indicado en el apartado siguiente. El modelo puede haberse entrenado durante este preprocesamiento, o bien se puede utilizar un modelo de truecasing ya existente.
+* **SL_TC_MODEL**: La ruta y nombre del modelo de truecasing a entrenar y/o utilizar. Si se indica **auto**, se utilizará como nombre tc.+SLcode2 y se considera que está en la misma ruta que este archivo de configuración.
+
+* **TRAIN_TL_TRUECASER**: **True** si se desea entrenar un truecaser para la lengua de llegada; **False** en caso contrario.
+* **TRUECASE_TL**: **True** si se desea realizar el truecasing del corpus de la lengua de llegada. El truecasing se realizará con el modelo indicado en el apartado siguiente. El modelo puede haberse entrenado durante este preprocesamiento, o bien se puede utilizar un modelo de truecasing ya existente.
+* **TL_TC_MODEL**: auto
+
+* **CLEAN**: **True** si se desea limpiar el corpus de segmentos demasiado cortos o largos, atendiendo a los criterios que se indican en los apartados siguientes:
+* **MIN_TOK**: Número mínimo de tokens.
+* **MAX_TOK**: Número máximo de tokens
+* **MIN_CHAR**: Número mínimo de caracteres.
+* **MAX_CHAR**: Número máximo de caracteres.
+
+* #SENTENCE PIECE and SUBWORD NMT: Las siguientes 5 opciones son comunes en subword-nmt y sentencepiece.
+
+* **bos**: El token de inicio de segmento a añadir (por ejemplo **<s>**). Si no se desea ninguno poner **None**.
+* **eos**: El token de final de segmento a añadir (por ejemplo **</s>**). Si no se desea ninguno poner **None**.
+* **JOIN_LANGUAGES**: Si se desea concatenar los corpus de la lengua de partida y de llegada para el cálculo de los modelos. En general, para lenguas que comparten alfabeto se indica **True**. Para lenguas que no comparten alfabeto, generalmente si indica **False**.
+* **SPLIT_DIGITS**: Si se desean separar las cifras de las expresiones numéricas por un espacio. Generalmente se indica **True**.
+* **VOCABULARY_THRESHOLD**: Es una opción que se explica en detalle en las webs de [subword-nmt ](https://github.com/rsennrich/subword-nmt) y [sentencepiece](https://github.com/google/sentencepiece)
+
+* #SMT: Las siguientes dos opciones son específicas para el procesamiento para sistemas estadísticos.
+* **REPLACE_NUM**: **True** si se desea reemplazar las expresiones numéricas por el código que se indica en la siguiente opción, **False** en caso contrario. Generalmente se indica **True**.
+* **NUM_CODE**: El código a utilizar al reemplazar las expreiones numéricas (por ejemplo "@NUM@").
+
+* #SENTENCE PIECE: Estas opciones son específicas para sentencepiece y coinciden en nombre con las opciones originales que se pueden consultar en la web de [sentencepiece](https://github.com/google/sentencepiece)
+* **CONTROL_SYMBOLS**: ""
+* **USER_DEFINED_SYMBOLS**: \"@EMAIL@,@URL@,<tag0>,<tag1>,<tag2>,<tag3>,<tag4>,<tag5>,<tag6>,<tag7>,<tag8>,<tag9>,<tag10>,</tag0>,</tag1>,</tag2>,</tag3>,</tag4>,</tag5>,</tag6>,</tag7>,</tag8>,</tag9>,</tag10>,<tag0/>,<tag1/>,<tag2/>,<tag3/>,<tag4/>,<tag5/>,<tag6/>,<tag7/>,<tag8/>,<tag9/>,<tag10/>,\"
+* **SP_MODEL_PREFIX**: spmodel
+* **MODEL_TYPE**: one of unigram, bpe, char, word
+* **VOCAB_SIZE**: 64000
+* **CHARACTER_COVERAGE**: 1.0
+* **CHARACTER_COVERAGE_SL**: 1.0
+* **CHARACTER_COVERAGE_TL**: 1.0
+* **INPUT_SENTENCE_SIZE**: 5000000
+
+* #SUBWORD NMT: Estas opciones son específicas para subword-nmt y coinciden en nombre con las opciones originales que se pueden consultar en la web de [subword-nmt ](https://github.com/rsennrich/subword-nmt)
+* **LEARN_BPE**: True
+* **JOINER**: "@@" (#use one of ￭ or @@)
+
+* **NUM_OPERATIONS**: 85000
+* **APPLY_BPE**: True
+* **BPE_DROPOUT**: True
+* **BPE_DROPOUT_P**: 0.1
+
+Las últimas opciones, no obstante, son comunes para todo el programa:
+
+* **VERBOSE**: **True** si se desea que por pantalla aparezca información sobre el proceso; **False** en caso contrario.
+* **LOG_FILE**: Ruta y nombre del archivo de log del proceso (por ejemplo: process.log).
+* **DELETE_TEMP**: **True** si se desean borrar los archivos temporales; **False** en caso contrario. Los archivos temporales pueden llegar a ser muy grandes y es aconsejable poner esta opción en **True** para ahorrar espacio de disco.
+
+## 2.4. Guided alignment
+
+Un aspecto muy importante en la práctica de los sistemas de traducción automática es que sea capaz  de tratar correctamente las etiquetas XML/HTML. Es decir, que si en la oración de partida aparecen etiquetas, en la traducción aparezcan las mismas etiquetas en las posiciones correctas.
+
+Por regla general, cuando entrenamos sistemas de traducción automática (tanto estadísticos como neuronales) eliminamos las etiquetas de los corpus de entrenamiento. Cuando traducimos con el sistema entrenado, eliminamos también las etiquetas de la oración original. El sistema de TA resultante, por si solo, no será capaz de restaurar las etiquetas en la traducción. Para ello, utilizaremos un algoritmo que a partir de la oración original, la oración traducida automáticamente y la información de alineación a nivel de palabra entre la oración de partida y la traducción automática. Esta información nos indica que la palabra (¡o subpalabra!) 1 de la oración de partida es la 1 de la traducción, la 2 es la 3, la 3 es la 2, etc.
+
+Los sistemas estadísticos y los sistemas neuronales s2s son capaces de devolverte tanto la traducción como esta información de alineación con buena precisión. Los sistemas neuronales transformer NO son capaces (bien, te devuelven una alineación a nivel de palabra pero con muchísios errores). Para que un sistema neuronal de tipo transformer sea capaz de devolverte la alineación correcta, es necesario proporcionarle la información de alineación a nivel de palabra del corpus de entrenamiento. Con esta información el sistema es capaz de aprender a dar las alineaciones correctas. Recordad que hablamos de palabras, pero si aplicamos subwords, la alineación en realidad será a nivel de subpalabra.
+
+Una vez realizado el preprocesamiento podemos hacer el cálculo de las alineaciones a nivel de palabra del corpus de entrenamiento preprocesado utilizando eflomal ([https://github.com/robertostling/eflomal](https://github.com/robertostling/eflomal)). Para facilitar el uso de eflomal el proyecto MTUOC distribuye el script MTUOC_guided_alignment_eflomal [https://github.com/mtuoc/MTUOC_eflomal_aligner](https://github.com/mtuoc/MTUOC_eflomal_aligner). En el readme [https://github.com/mtuoc/MTUOC_eflomal_aligner/blob/main/README.md](https://github.com/mtuoc/MTUOC_eflomal_aligner/blob/main/README.md) se explica cómo instalar las dependencias y cómo ejecutar el script.
+
+El entrenamiento con guided alignment es optativo, pero si entrenamos un motor neuronal de tipo tranformer y queremos que nuestro motor sea capaz de recuperar etiquetas oi bien hacemos guided alignment o bien calculamos un modelo especifico para el cálculo de alineaciones de palabra que se utilizará después de traducir con el modelo de traducción. Para más detalles sobre cómo entrenar estos motores puedes consultar el [Tutorial: entrenamiento de modelos de alineación con fast_align para utilizarlos con MTUOC‐server
+mtuoc edited this page Jan 8, 2025 · [Tutorial: entrenamiento de modelos de alineación con fast_align para utilizarlos con MTUOC‐server](https://github.com/mtuoc/tutorials/wiki/Tutorial:-entrenamiento-de-modelos-de-alineaci%C3%B3n-con-fast_align-para-utilizarlos-con-MTUOC%E2%80%90server)
