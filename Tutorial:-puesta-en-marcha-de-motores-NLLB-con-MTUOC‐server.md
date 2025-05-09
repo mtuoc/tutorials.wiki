@@ -42,4 +42,19 @@ NLLB:
   num_hypotheses: 5
 ```
 
-En model tendremos que escoger alguno de los diferentes modelos NLLB disponibles en HuggingFace
+En model tendremos que escoger alguno de los diferentes modelos NLLB disponibles en HuggingFace:
+
+* facebook/nllb-200-distilled-600M
+* facebook/nllb-200-distilled-1.3B
+* facebook/nllb-200-3.3B
+
+Estos modelos se diferencian en el número de parametros (600M, 1.3B y 3.3B) y cuanto más grandes más ocuparán también en disco.
+
+Después tendremos que poner las lenguas de partida y de llegada (recuerda que es un sistema multilingüe que puede traducir desde y hacia unas 200 lenguas). 
+
+Después al poner en marcha MTUOC-server, si el modelo no se ha descargado todavía, se descargará automáticamente y se pondrá en marcha para las lenguas seleccionas.
+
+La lista de lenguas y códigos de NLLB es la siguiente:
+
+
+
