@@ -4,7 +4,7 @@ En este tutorial vamos a aprender a alinear documentos con [Hunalign](https://gi
 
 # 2. Lectura recomendada
 
-[D. Varga, L. Németh, P. Halácsy, A. Kornai, V. Trón, V. Nagy (2005). Parallel corpora for medium density languages In Proceedings of the RANLP 2005, pages 590-596.](https://github.com/danielvarga/hunalign/blob/master/www.kornai.com/Papers/ranlp05parallel.pdf)
+[[D. Varga, L. Németh, P. Halácsy, A. Kornai, V. Trón, V. Nagy (2005). Parallel corpora for medium density languages In Proceedings of the RANLP 2005, pages 590-596.](https://kornai.com/Papers/ranlp05parallel.pdf)]
 
 # 3. Pasos genéricos de alineación de documentos
 
