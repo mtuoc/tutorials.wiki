@@ -48,4 +48,4 @@ SPA: [Tutorial: conversión de TMX a texto tabulado](https://github.com/mtuoc/tu
 
 ENG: [Tutorial: conversion from TMX to tabulated text](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Conversion-from-TMX-to-tabulated-text)
 
-DEU: [Tutorial: ]
+DEU: [Tutorial: Konvertierung von TMX in tabellarischen Text](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Konvertierung-von-TMX-in-tabellarischen-Text)
