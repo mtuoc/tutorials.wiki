@@ -54,8 +54,8 @@ DEU: [Tutorial: Konvertierung von TMX in tabellarischen Text](https://github.com
 
 CAT: [Tutorial: Cerca de segments traduïts en corpus comparables](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Cerca-de-segments-tradu%C3%AFts-en-corpus-comparables)
 
-SPA: 
+SPA: [Tutorial: Búsqueda de segmentos traducidos en corpus comparables]
 
-ENG:
+ENG: [Tutorial:]
 
-DEU:
+DEU: [Tutorial:]
