@@ -16,6 +16,6 @@ CAT: [Tutorial: Alineació automàtica de dos documents amb LF‐Aligner](https:
 
 SPA: [Tutorial: Alineación automática de dos documentos con LF‐Aligner](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Alineaci%C3%B3n-autom%C3%A1tica-de-dos-documentos-con-LF%E2%80%90Aligner)
 
-ENG: [Tutorial: Automatic alignment of two documents with LF‐Aligner]
+ENG: [Tutorial: Automatic alignment of two documents with LF‐Aligner](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Automatic-alignment-of-two-documents-with-LF%E2%80%90Aligner)
 
 DEU: [Tutorial: Automatische Ausrichtung von zwei Dokumenten mit LF‐Aligner](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Automatische-Ausrichtung-von-zwei-Dokumenten-mit-LF%E2%80%90Aligner)
