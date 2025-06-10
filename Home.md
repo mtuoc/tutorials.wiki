@@ -36,6 +36,6 @@ CAT: [Tutorial: creació de corpus comparables a partir de la Wikipedia](https:/
 
 SPA: [Tutorial: creación de corpus comparables a partir de la Wikipedia](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Creaci%C3%B3n-de-corpus-comparables-a-partir-de-la-Wikipedia)
 
-ENG:
+ENG: [Tutorial: creation of comparable corpora from Wikipedia](https://github.com/mtuoc/tutorials/wiki/Tutorial:-creation-of-comparable-corpora-from-Wikipedia)
 
-DEU: 
+DEU: [Tutorial: Erstellung von vergleichbare Korpora aus Wikipedia]
