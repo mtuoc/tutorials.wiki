@@ -8,6 +8,6 @@ CAT: [Tutorial: corpus paral·lels disponibles](https://github.com/mtuoc/tutoria
 
 ENG: [Tutorial: parallel corpus available](https://github.com/mtuoc/tutorials/wiki/Tutorial:-parallel-corpus-available)
 
-DEU
+DEU: [Tutorial: Parallelkorpus verfügbar](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Parallelkorpus-verf%C3%BCgbar)
 
 SPA: [Tutorial: Alineación automática de dos documentos con LF‐Aligner](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Alineaci%C3%B3n-autom%C3%A1tica-de-dos-documentos-con-LF%E2%80%90Aligner)
