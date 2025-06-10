@@ -10,6 +10,6 @@ ENG: [Tutorial: parallel corpus available](https://github.com/mtuoc/tutorials/wi
 
 DEU: [Tutorial: Parallelkorpus verfügbar](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Parallelkorpus-verf%C3%BCgbar)
 
-## Alineación automática de dos documentos con LF-Aligner / Alineació automàtica de dos documents amb LF-Aligner / Paral·lel and comparable corpora
+## Alineación automática de dos documentos con LF-Aligner / Alineació automàtica de dos documents amb LF-Aligner / Automatische Ausrichtung von zwei Dokumenten mit LF‐Aligner
 
 SPA: [Tutorial: Alineación automática de dos documentos con LF‐Aligner](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Alineaci%C3%B3n-autom%C3%A1tica-de-dos-documentos-con-LF%E2%80%90Aligner)
