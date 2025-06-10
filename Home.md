@@ -50,7 +50,7 @@ ENG: [Tutorial: conversion from TMX to tabulated text](https://github.com/mtuoc/
 
 DEU: [Tutorial: Konvertierung von TMX in tabellarischen Text](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Konvertierung-von-TMX-in-tabellarischen-Text)
 
-## Cerca de segments traduïts en corpus comparables / Búsqueda de segmentos traducidos en corpus comparables / 
+## Cerca de segments traduïts en corpus comparables / Búsqueda de segmentos traducidos en corpus comparables / Search for translated segments in comparable corpora / Suche nach übersetzen Segmenten in vergleichbaren Korpora
 
 CAT: [Tutorial: Cerca de segments traduïts en corpus comparables](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Cerca-de-segments-tradu%C3%AFts-en-corpus-comparables)
 
