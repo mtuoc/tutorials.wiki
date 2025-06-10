@@ -44,7 +44,7 @@ DEU: [Tutorial: Erstellung von vergleichbaren Korpora aus Wikipedia](https://git
 
 CAT: [Tutorial: conversió de TMX a text tabulat](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Conversi%C3%B3-de-TMX-a-text-tabulat)
 
-SPA: [Tutorial: conversión de TMX a texto tabulado]( )
+SPA: [Tutorial: conversión de TMX a texto tabulado](https://github.com/mtuoc/tutorials/wiki/Tutorial:-conversi%C3%B3n-de-TMX-a-texto-tabulado)
 
 ENG: [Tutorial:
 
