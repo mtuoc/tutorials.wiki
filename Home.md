@@ -26,6 +26,6 @@ CAT: [Tutorial: alineació automàtica de documents amb Hunalign](https://github
 
 SPA: [Tutorial: Alineación automática de documentos con Hunalign](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Alineaci%C3%B3n-autom%C3%A1tica-de-documentos-con-hunalign)
 
-ENG: [Tutorial: Automatic alignment of documents with Hunalign]
+ENG: [Tutorial: Automatic alignment of documents with Hunalign](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Automatic-alignment-of-documents-with-Hunalign)
 
-DEU: [Tutorial: Automatische Ausrichtung von Dokumenten mit Hunalign] (https://github.com/mtuoc/tutorials/wiki/Tutorial:-Automatische-Ausrichtung-von-Dokumenten-mit-Hunalign)
+DEU: [Tutorial: Automatische Ausrichtung von Dokumenten mit Hunalign](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Automatische-Ausrichtung-von-Dokumenten-mit-Hunalign)
