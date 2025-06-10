@@ -38,4 +38,4 @@ SPA: [Tutorial: creación de corpus comparables a partir de la Wikipedia](https:
 
 ENG: [Tutorial: creation of comparable corpora from Wikipedia](https://github.com/mtuoc/tutorials/wiki/Tutorial:-creation-of-comparable-corpora-from-Wikipedia)
 
-DEU: [Tutorial: Erstellung von vergleichbaren Korpora aus Wikipedia]
+DEU: [Tutorial: Erstellung von vergleichbaren Korpora aus Wikipedia](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Erstellung-von-vergleichbaren-Korpora-aus-Wikipedia)
