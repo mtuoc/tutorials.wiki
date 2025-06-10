@@ -30,7 +30,7 @@ ENG: [Tutorial: Automatic alignment of documents with Hunalign](https://github.c
 
 DEU: [Tutorial: Automatische Ausrichtung von Dokumenten mit Hunalign](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Automatische-Ausrichtung-von-Dokumenten-mit-Hunalign)
 
-## Creació de corpus comparables a partir de la Wikipedia / Creación de corpus comparables a partir de la Wikipedia
+## Creació de corpus comparables a partir de la Wikipedia / Creación de corpus comparables a partir de la Wikipedia / Creation of comparable corpora from Wikipedia / Erstellung von vergleichbaren Korpora aus Wikipedia
 
 CAT: [Tutorial: creació de corpus comparables a partir de la Wikipedia](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Creaci%C3%B3-de-corpus-comparables-a-partir-de-la-Wikipedia)
 
@@ -40,7 +40,7 @@ ENG: [Tutorial: creation of comparable corpora from Wikipedia](https://github.co
 
 DEU: [Tutorial: Erstellung von vergleichbaren Korpora aus Wikipedia](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Erstellung-von-vergleichbaren-Korpora-aus-Wikipedia)
 
-## Conversió de TMX a text tabulat / Conversión de TMX a texto tabulado / /
+## Conversió de TMX a text tabulat / Conversión de TMX a texto tabulado / Conversion from TMX to tabulated text / Konvertierung von TMX in tabellarischen Text
 
 CAT: [Tutorial: conversió de TMX a text tabulat](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Conversi%C3%B3-de-TMX-a-text-tabulat)
 
