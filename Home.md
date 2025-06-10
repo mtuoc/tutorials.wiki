@@ -49,3 +49,13 @@ SPA: [Tutorial: conversión de TMX a texto tabulado](https://github.com/mtuoc/tu
 ENG: [Tutorial: conversion from TMX to tabulated text](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Conversion-from-TMX-to-tabulated-text)
 
 DEU: [Tutorial: Konvertierung von TMX in tabellarischen Text](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Konvertierung-von-TMX-in-tabellarischen-Text)
+
+## Cerca de segments traduïts en corpus comparables / Búsqueda de segmentos traducidos en corpus comparables / 
+
+CAT: [Tutorial: Cerca de segments traduïts en corpus comparables](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Cerca-de-segments-tradu%C3%AFts-en-corpus-comparables)
+
+SPA: 
+
+ENG:
+
+DEU:
