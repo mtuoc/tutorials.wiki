@@ -39,3 +39,13 @@ SPA: [Tutorial: creación de corpus comparables a partir de la Wikipedia](https:
 ENG: [Tutorial: creation of comparable corpora from Wikipedia](https://github.com/mtuoc/tutorials/wiki/Tutorial:-creation-of-comparable-corpora-from-Wikipedia)
 
 DEU: [Tutorial: Erstellung von vergleichbaren Korpora aus Wikipedia](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Erstellung-von-vergleichbaren-Korpora-aus-Wikipedia)
+
+## Conversió de TMX a text tabulat / Conversión de TMX a texto tabulado / /
+
+CAT: [Tutorial: conversió de TMX a text tabulat](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Conversi%C3%B3-de-TMX-a-text-tabulat)
+
+SPA: [Tutorial: conversión de TMX a texto tabulado]( )
+
+ENG: [Tutorial:
+
+DEU: [Tutorial:
