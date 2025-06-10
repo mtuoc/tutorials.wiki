@@ -56,6 +56,6 @@ CAT: [Tutorial: Cerca de segments traduïts en corpus comparables](https://githu
 
 SPA: [Tutorial: Búsqueda de segmentos traducidos en corpus comparables](https://github.com/mtuoc/tutorials/wiki/Tutorial:-B%C3%BAsqueda-de-segmentos-traducidos-en-corpus-comparables)
 
-ENG: [Tutorial:]
+ENG: [Tutorial: Search for translated segments in comparable corpora](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Search-for-translated-segments-in-comparable-corpora)
 
 DEU: [Tutorial:]
