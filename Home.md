@@ -29,3 +29,7 @@ SPA: [Tutorial: Alineación automática de documentos con Hunalign](https://gith
 ENG: [Tutorial: Automatic alignment of documents with Hunalign](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Automatic-alignment-of-documents-with-Hunalign)
 
 DEU: [Tutorial: Automatische Ausrichtung von Dokumenten mit Hunalign](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Automatische-Ausrichtung-von-Dokumenten-mit-Hunalign)
+
+## Creació de corpus comparables a partir de la Wikipedia / Creación de corpus comparables a partir de la Wikipedia
+
+CAT: [Tutorial: creació de corpus comparables a partir de la Wikipedia](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Creaci%C3%B3-de-corpus-comparables-a-partir-de-la-Wikipedia)
