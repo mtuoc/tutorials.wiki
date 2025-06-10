@@ -46,6 +46,6 @@ CAT: [Tutorial: conversió de TMX a text tabulat](https://github.com/mtuoc/tutor
 
 SPA: [Tutorial: conversión de TMX a texto tabulado](https://github.com/mtuoc/tutorials/wiki/Tutorial:-conversi%C3%B3n-de-TMX-a-texto-tabulado)
 
-ENG: [Tutorial:
+ENG: [Tutorial: conversion from TMX to tabulated text](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Conversion-from-TMX-to-tabulated-text)
 
-DEU: [Tutorial:
+DEU: [Tutorial: ]
