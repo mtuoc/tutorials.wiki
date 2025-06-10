@@ -19,3 +19,7 @@ SPA: [Tutorial: Alineación automática de dos documentos con LF‐Aligner](http
 ENG: [Tutorial: Automatic alignment of two documents with LF‐Aligner](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Automatic-alignment-of-two-documents-with-LF%E2%80%90Aligner)
 
 DEU: [Tutorial: Automatische Ausrichtung von zwei Dokumenten mit LF‐Aligner](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Automatische-Ausrichtung-von-zwei-Dokumenten-mit-LF%E2%80%90Aligner)
+
+## Alineació automàtica de documents amb Hunalign / Alineación automática de documentos con Hunalign / Automatic alignment of documents with Hunalign / Automatische ausrichtung von Dokumenten mit Hunalign
+
+CAT: [Tutorial: alineació automàtica de documents amb Hunalign](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Alineaci%C3%B3-autom%C3%A0tica-de-documents-amb-Hunalign)
