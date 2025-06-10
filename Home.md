@@ -1,15 +1,15 @@
 This is the Wiki for short tutorials by Antoni Oliver (aoliverg@uoc.edu).
 
-## Corpus paralelos y comparables / Corpus paral·lels i comparables / Paral·lel and comparable corpora / Parallelkorpus verfügbar
-
-SPA: [Tutorial: corpus paralelos disponibles](https://github.com/mtuoc/tutorials/wiki/Tutorial:-corpus-paralelos-disponibles)
+## Corpus paral·lels i comparables / Corpus paralelos y comparables /  Paral·lel and comparable corpora / Parallelkorpus verfügbar
 
 CAT: [Tutorial: corpus paral·lels disponibles](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Corpus-paral%C2%B7lels-disponibles)
+
+SPA: [Tutorial: corpus paralelos disponibles](https://github.com/mtuoc/tutorials/wiki/Tutorial:-corpus-paralelos-disponibles)
 
 ENG: [Tutorial: parallel corpus available](https://github.com/mtuoc/tutorials/wiki/Tutorial:-parallel-corpus-available)
 
 DEU: [Tutorial: Parallelkorpus verfügbar](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Parallelkorpus-verf%C3%BCgbar)
 
-## Alineación automática de dos documentos con LF-Aligner / Alineació automàtica de dos documents amb LF-Aligner / Automatische Ausrichtung von zwei Dokumenten mit LF‐Aligner
+## Alineació automàtica de dos documents amb LF-Aligner / Alineación automática de dos documentos con LF-Aligner /  Automatic alignment of two documents with LF‐Aligner / Automatische Ausrichtung von zwei Dokumenten mit LF‐Aligner
 
 SPA: [Tutorial: Alineación automática de dos documentos con LF‐Aligner](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Alineaci%C3%B3n-autom%C3%A1tica-de-dos-documentos-con-LF%E2%80%90Aligner)
