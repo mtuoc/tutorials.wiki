@@ -12,4 +12,10 @@ DEU: [Tutorial: Parallelkorpus verfügbar](https://github.com/mtuoc/tutorials/wi
 
 ## Alineació automàtica de dos documents amb LF-Aligner / Alineación automática de dos documentos con LF-Aligner /  Automatic alignment of two documents with LF‐Aligner / Automatische Ausrichtung von zwei Dokumenten mit LF‐Aligner
 
+CAT: [Tutorial: Alineació automàtica de dos documents amb LF‐Aligner](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Alineaci%C3%B3-autom%C3%A0tica-de-dos-documents-amb-LF%E2%80%90Aligner)
+
 SPA: [Tutorial: Alineación automática de dos documentos con LF‐Aligner](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Alineaci%C3%B3n-autom%C3%A1tica-de-dos-documentos-con-LF%E2%80%90Aligner)
+
+ENG: [Tutorial: Automatic alignment of two documents with LF‐Aligner]
+
+DEU: [Tutorial: Automatische Ausrichtung von zwei Dokumenten mit LF‐Aligner]
