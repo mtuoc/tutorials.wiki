@@ -28,4 +28,4 @@ SPA: [Tutorial: Alineación automática de documentos con Hunalign](https://gith
 
 ENG: [Tutorial: Automatic alignment of documents with Hunalign]
 
-DEU: [Tutorial: Automatische Ausrichtung von Dokumenten mit Hunalign]
+DEU: [Tutorial: Automatische Ausrichtung von Dokumenten mit Hunalign] (https://github.com/mtuoc/tutorials/wiki/Tutorial:-Automatische-Ausrichtung-von-Dokumenten-mit-Hunalign)
