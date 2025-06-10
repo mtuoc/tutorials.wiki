@@ -23,3 +23,9 @@ DEU: [Tutorial: Automatische Ausrichtung von zwei Dokumenten mit LF‐Aligner](h
 ## Alineació automàtica de documents amb Hunalign / Alineación automática de documentos con Hunalign / Automatic alignment of documents with Hunalign / Automatische ausrichtung von Dokumenten mit Hunalign
 
 CAT: [Tutorial: alineació automàtica de documents amb Hunalign](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Alineaci%C3%B3-autom%C3%A0tica-de-documents-amb-Hunalign)
+
+SPA: [Tutorial: Alineación automática de documentos con Hunalign](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Alineaci%C3%B3n-autom%C3%A1tica-de-documentos-con-hunalign)
+
+ENG: [Tutorial: Automatic alignment of documents with Hunalign]
+
+DEU: [Tutorial: Automatische Ausrichtung von Dokumenten mit Hunalign]
