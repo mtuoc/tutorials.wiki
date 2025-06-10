@@ -18,4 +18,4 @@ SPA: [Tutorial: Alineación automática de dos documentos con LF‐Aligner](http
 
 ENG: [Tutorial: Automatic alignment of two documents with LF‐Aligner]
 
-DEU: [Tutorial: Automatische Ausrichtung von zwei Dokumenten mit LF‐Aligner]
+DEU: [Tutorial: Automatische Ausrichtung von zwei Dokumenten mit LF‐Aligner](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Automatische-Ausrichtung-von-zwei-Dokumenten-mit-LF%E2%80%90Aligner)
