@@ -33,3 +33,9 @@ DEU: [Tutorial: Automatische Ausrichtung von Dokumenten mit Hunalign](https://gi
 ## Creació de corpus comparables a partir de la Wikipedia / Creación de corpus comparables a partir de la Wikipedia
 
 CAT: [Tutorial: creació de corpus comparables a partir de la Wikipedia](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Creaci%C3%B3-de-corpus-comparables-a-partir-de-la-Wikipedia)
+
+SPA: [Tutorial: creación de corpus comparables a partir de la Wikipedia](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Creaci%C3%B3n-de-corpus-comparables-a-partir-de-la-Wikipedia)
+
+ENG:
+
+DEU: 
