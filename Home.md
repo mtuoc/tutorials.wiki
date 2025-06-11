@@ -66,6 +66,6 @@ CAT: [Tutorial: Utilitzar Linux al teu ordinador](https://github.com/mtuoc/tutor
 
 SPA: [Tutorial: Utilizar Linux en tu ordenador](https://github.com/mtuoc/tutorials/wiki/Tutorial.-Utilizar-Linux-en-tu-ordenador)
 
-ENG:
+ENG: [Tutorial: Use of Linux in your computer](https://github.com/mtuoc/tutorials/wiki/Tutorial.-Use-of-Linux-in-your-computer)
 
 DEU:
