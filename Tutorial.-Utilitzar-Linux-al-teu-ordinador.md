@@ -34,4 +34,4 @@ Una vegada instal·lat el sistema, tindrem un sistema Linux amb un sistema de di
 
 `cd /mnt/c`
 
-Si utilitzem una unitat de Windows mentre treballem amb el subsistema Linux, podrem fer les operacions habituals d'arxius tant des de Linux, com des de Windows. Per exemple, volem crear un directori i no recordem del comando Linux, podem obrir l'Explorador d'arxius de Windows i crear el subdirectori amb aquesta aplicació. També podrem editar els arxius amb el nostre editor preferit de Windows.
+Si utilitzem una unitat de Windows mentre treballem amb el subsistema Linux, podrem fer les operacions habituals d'arxius tant des de Linux, com des de Windows. Per exemple, volem crear un directori i no recordem el comando Linux, podem obrir l'Explorador d'arxius de Windows i crear el subdirectori amb aquesta aplicació. També podrem editar els arxius amb el nostre editor preferit de Windows.
