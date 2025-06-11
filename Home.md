@@ -60,7 +60,7 @@ ENG: [Tutorial: Search for translated segments in comparable corpora](https://gi
 
 DEU: [Tutorial: Suche nach übersetzen Segmenten in vergleichbaren Korpora](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Suche-nach-%C3%BCbersetzten-Segmenten-in-vergleichbaren-Korpora)
 
-## Utilitzar Linux al teu ordinador / Utilizar Linux en tu ordenador / /
+## Utilitzar Linux al teu ordinador / Utilizar Linux en tu ordenador / Use of Linux in your computer / Linux auf ihrem Computer verwenden
 
 CAT: [Tutorial: Utilitzar Linux al teu ordinador](https://github.com/mtuoc/tutorials/wiki/Tutorial.-Utilitzar-Linux-al-teu-ordinador)
 
@@ -68,4 +68,4 @@ SPA: [Tutorial: Utilizar Linux en tu ordenador](https://github.com/mtuoc/tutoria
 
 ENG: [Tutorial: Use of Linux in your computer](https://github.com/mtuoc/tutorials/wiki/Tutorial.-Use-of-Linux-in-your-computer)
 
-DEU:
+DEU: [Tutorial: Linux auf ihrem Computer verwenden](https://github.com/mtuoc/tutorials/wiki/Tutorial.-Linux-auf-Ihrem-Computer-verwenden)
