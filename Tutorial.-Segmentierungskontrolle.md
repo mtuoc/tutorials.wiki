@@ -11,4 +11,5 @@ Es ist wichtig, über eine Reihe von Regeln zu verfügen, die eine bestmögliche
 [Video](https://youtu.be/AHgrKjTZ4Ac)
 
  Autor des Textes: Ricardo Cabello Sánchez
+
  Autor des Videos: Ricardo Cabello Sanchez
