@@ -74,7 +74,7 @@ DEU: [Tutorial: Linux auf ihrem Computer verwenden](https://github.com/mtuoc/tut
 
 CAT: [Tutorial: Control de la segmentació](https://github.com/mtuoc/tutorials/wiki/Tutorial.-Control-de-la-segmentaci%C3%B3)
 
-SPA: [Tutorial: Control de la segmentación]
+SPA: [Tutorial: Control de la segmentación](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Control-de-la-segmentaci%C3%B3n)
 
 ENG: [Tutorial: Segmentetion control](https://github.com/mtuoc/tutorials/wiki/Tutorial.-Segmentation-control)
 
