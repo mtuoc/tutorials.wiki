@@ -59,3 +59,9 @@ SPA: [Tutorial: Búsqueda de segmentos traducidos en corpus comparables](https:/
 ENG: [Tutorial: Search for translated segments in comparable corpora](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Search-for-translated-segments-in-comparable-corpora)
 
 DEU: [Tutorial: Suche nach übersetzen Segmenten in vergleichbaren Korpora](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Suche-nach-%C3%BCbersetzten-Segmenten-in-vergleichbaren-Korpora)
+
+## Utilitzar Linux al teu ordinador / Utilizar Linux en tu ordenador / /
+
+CAT: [Tutorial: Utilitzar Linux al teu ordinador]()
+
+SPA: [Tutorial: Utilizar Linux en tu ordenador]()
