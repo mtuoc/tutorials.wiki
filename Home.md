@@ -69,3 +69,13 @@ SPA: [Tutorial: Utilizar Linux en tu ordenador](https://github.com/mtuoc/tutoria
 ENG: [Tutorial: Use of Linux in your computer](https://github.com/mtuoc/tutorials/wiki/Tutorial.-Use-of-Linux-in-your-computer)
 
 DEU: [Tutorial: Linux auf ihrem Computer verwenden](https://github.com/mtuoc/tutorials/wiki/Tutorial.-Linux-auf-Ihrem-Computer-verwenden)
+
+## Control de la segmentació / Control de la segmentación / Segmentation control / Segmentierungskontrolle
+
+CAT: [Tutorial: Control de la segmentació]
+
+SPA: [Tutorial: Control de la segmentación]
+
+ENG: [Tutorial: Segmentetion control]
+
+DEU: [Tutorial: Segmentierungskontrolle]
