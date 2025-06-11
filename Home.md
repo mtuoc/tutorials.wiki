@@ -62,6 +62,6 @@ DEU: [Tutorial: Suche nach übersetzen Segmenten in vergleichbaren Korpora](http
 
 ## Utilitzar Linux al teu ordinador / Utilizar Linux en tu ordenador / /
 
-CAT: [Tutorial: Utilitzar Linux al teu ordinador]()
+CAT: [Tutorial: Utilitzar Linux al teu ordinador](https://github.com/mtuoc/tutorials/wiki/Tutorial.-Utilitzar-Linux-al-teu-ordinador)
 
 SPA: [Tutorial: Utilizar Linux en tu ordenador]()
