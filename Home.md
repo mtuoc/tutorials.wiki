@@ -76,6 +76,6 @@ CAT: [Tutorial: Control de la segmentació](https://github.com/mtuoc/tutorials/w
 
 SPA: [Tutorial: Control de la segmentación]
 
-ENG: [Tutorial: Segmentetion control]
+ENG: [Tutorial: Segmentetion control](https://github.com/mtuoc/tutorials/wiki/Tutorial.-Segmentation-control)
 
 DEU: [Tutorial: Segmentierungskontrolle]
