@@ -10,7 +10,7 @@ Es interesante leer el artículo relacionado con el modelo NLLB:
 
 [Scaling neural machine translation to 200 languages. Nature, 2024, 630.8018: 841-846.](https://www.nature.com/articles/s41586-024-07335-x)
 
-#3. Puesta en marcha del motor NLLB en MTUOC-server
+# 3. Puesta en marcha del motor NLLB en MTUOC-server
 
 Una vez hemos obtenido el MTUOC-server tendremos que editar dos archivos yaml (recuerda que son archivos de texto y que se puede editar en cualquier editor de textos):
 
