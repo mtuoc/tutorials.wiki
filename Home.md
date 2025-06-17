@@ -88,5 +88,5 @@ SPA: [Tutorial: Tratamiento de formatos con Omegat y Rainbow](https://github.com
 
 ENG: [Tutorial: Format handling with OmegaT and Rainbow](https://github.com/mtuoc/tutorials/wiki/Format-handling-with-OmegaT-and-Rainbow)
 
-DEU: [Tutorial: Formatbearbeitung mit OmegaT und Rainbow]()
+DEU: [Tutorial: Formatbearbeitung mit OmegaT und Rainbow](https://github.com/mtuoc/tutorials/wiki/Formatbearbeitung-mit-OmegaT-und-Rainbow)
 
