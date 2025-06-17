@@ -80,11 +80,13 @@ ENG: [Tutorial: Segmentetion control](https://github.com/mtuoc/tutorials/wiki/Tu
 
 DEU: [Tutorial: Segmentierungskontrolle](https://github.com/mtuoc/tutorials/wiki/Tutorial.-Segmentierungskontrolle)
 
-## Tractament de formats amb OmegaT i Rainbow / Tratamiento de formatos con Omegat y Rainbow / Format handling with OmegaT and Rainbow /
+## Tractament de formats amb OmegaT i Rainbow / Tratamiento de formatos con Omegat y Rainbow / Format handling with OmegaT and Rainbow / Formatbearbeitung mit OmegaT und Rainbow
 
 CAT: [Tutorial: Tractament de formats amb OmegaT i Rainbow](https://github.com/mtuoc/tutorials/wiki/Tractament-de-formats-amb-Omega-T-i-Rainbow)
 
 SPA: [Tutorial: Tratamiento de formatos con Omegat y Rainbow](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Tratamiento-de-formatos-con-OmegaT-y-Rainbow)
 
 ENG: [Tutorial: Format handling with OmegaT and Rainbow](https://github.com/mtuoc/tutorials/wiki/Format-handling-with-OmegaT-and-Rainbow)
+
+DEU: [Tutorial: Formatbearbeitung mit OmegaT und Rainbow]()
 
