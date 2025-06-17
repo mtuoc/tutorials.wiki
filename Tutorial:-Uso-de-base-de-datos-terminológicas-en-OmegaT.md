@@ -7,4 +7,5 @@ Que admita estos dos formatos es una gran ventaja, ya que podemos utilizar el TB
 [Vídeo](https://youtu.be/jxn3KadKZxU)
 
 Autoría del vídeo: Ricardo Cabello Sánchez
+
 Autoría del texto: Ricardo Cabello Sánchez
