@@ -82,3 +82,7 @@ DEU: [Tutorial: Segmentierungskontrolle](https://github.com/mtuoc/tutorials/wiki
 
 ## Tractament de formats amb OmegaT i Rainbow / Tratamiento de formatos con Omegat y Rainbow / /
 
+CAT: [Tutorial: Tractament de formats amb OmegaT i Rainbow](https://github.com/mtuoc/tutorials/wiki/Tractament-de-formats-amb-Omega-T-i-Rainbow)
+
+SPA: [Tutorial: Tratamiento de formatos con Omegat y Rainbow]()
+
