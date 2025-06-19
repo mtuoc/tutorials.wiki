@@ -90,3 +90,9 @@ ENG: [Tutorial: Format handling with OmegaT and Rainbow](https://github.com/mtuo
 
 DEU: [Tutorial: Formatbearbeitung mit OmegaT und Rainbow](https://github.com/mtuoc/tutorials/wiki/Formatbearbeitung-mit-OmegaT-und-Rainbow)
 
+## Ús de base de dades terminològiques amb OmegaT / Uso de base de datos terminológicas en OmegaT / /
+
+CAT: [Tutorial: Ús de base de dades terminològiques amb OmegaT](https://github.com/mtuoc/tutorials/wiki/%C3%9As-de-base-de-dades-terminol%C3%B2giques-amb-OmegaT)
+
+SPA: [Tutorial: Uso de base de datos terminológicas en OmegaT]()
+
