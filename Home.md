@@ -94,5 +94,9 @@ DEU: [Tutorial: Formatbearbeitung mit OmegaT und Rainbow](https://github.com/mtu
 
 CAT: [Tutorial: Ús de base de dades terminològiques amb OmegaT](https://github.com/mtuoc/tutorials/wiki/%C3%9As-de-base-de-dades-terminol%C3%B2giques-amb-OmegaT)
 
-SPA: [Tutorial: Uso de base de datos terminológicas en OmegaT]()
+SPA: [Tutorial: Uso de base de datos terminológicas en OmegaT](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Uso-de-base-de-datos-terminol%C3%B3gicas-en-OmegaT)
+
+ENG: [Tutorial:]()
+
+DEU: [Tutorial:]()
 
