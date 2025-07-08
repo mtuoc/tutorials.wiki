@@ -104,7 +104,7 @@ DEU: [Tutorial: Verwendung von Terminologiedatenbanken mit OmegaT](https://githu
 
 CAT: [Tutorial: Posada en marxa d'un servidor MTUOC a partir d'un entrenament amb Marian](https://github.com/mtuoc/tutorials/wiki/Tutorial.-Posada-en-marxa-d'un-servidor-MTUOC-a-partir-d'un-entrenament-amb-Marian)
 
-SPA: [Tutorial: Puesta en marcha de un servidor MTUOC a partir de un entrenamiento con Marian]()
+SPA: [Tutorial: Puesta en marcha de un servidor MTUOC a partir de un entrenamiento con Marian](https://github.com/mtuoc/tutorials/wiki/Tutorial:-puesta-en-marcha-de-un-servidor-MTUOC-a-partir-de-un-entrenamiento-con-Marian)
 
 ENG: [Tutorial: Launch of an MTUOC server based on training with Marian]()
 
