@@ -100,3 +100,12 @@ ENG: [Tutorial: Use of terminology databases with OmegaT](https://github.com/mtu
 
 DEU: [Tutorial: Verwendung von Terminologiedatenbanken mit OmegaT](https://github.com/mtuoc/tutorials/wiki/Verwendung-von-Terminologiedatenbanken-mit-OmegaT)
 
+##  Posada en marxa d'un servidor MTUOC a partir d'un entrenament amb Marian / Puesta en marcha de un servidor MTUOC a partir de un entrenamiento con Marian / Launch of an MTUOC server based on training with Marian / Inbetriebnahme eines MTUOC-Servers nach einer Schulung mit Marian
+
+CAT: [Tutorial: Posada en marxa d'un servidor MTUOC a partir d'un entrenament amb Marian]()
+
+SPA: [Tutorial: Puesta en marcha de un servidor MTUOC a partir de un entrenamiento con Marian]()
+
+ENG: [Tutorial: Launch of an MTUOC server based on training with Marian]()
+
+DEU: [Tutorial: Inbetriebnahme eines MTUOC-Servers nach einer Schulung mit Marian]()
