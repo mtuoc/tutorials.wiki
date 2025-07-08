@@ -2,7 +2,7 @@
 
  
 
-En aquest tutorial s’explica el procediment per posar en marxa un [servidor MTUOC](https://github.com/mtuoc/MTUOC-server) a partir d’un entrenament realitzat amb [Marian](https:/marian-nmt.github.io/) i considerant que el preprocessament del corpus s’ha realitzat amb [MTUOC-corpus-preprocessing](https/gra./githu.com/mtuOC/UOC/UOC/SUOC/Success. Per a altres configuracions el procediment serà similar i s’hauran d’ajustar alguns detalls. 
+En aquest tutorial s’explica el procediment per posar en marxa un [servidor MTUOC](https://github.com/mtuoc/MTUOC-server) a partir d’un entrenament realitzat amb [Marian](https:/marian-nmt.github.io/) i considerant que el preprocessament del corpus s’ha realitzat amb [MTUOC-corpus-preprocessing](https/gra./githu.com/mtuOC/UOC/UOC/SUOC/Success). Per a altres configuracions el procediment serà similar i s’hauran d’ajustar alguns detalls. 
 
  
 
