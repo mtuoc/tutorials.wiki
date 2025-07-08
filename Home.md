@@ -108,4 +108,4 @@ SPA: [Tutorial: Puesta en marcha de un servidor MTUOC a partir de un entrenamien
 
 ENG: [Tutorial: Launch of an MTUOC server based on training with Marian](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Launch-of-an-MTUOC-server-based-on-training-with-Marian)
 
-DEU: [Tutorial: Inbetriebnahme eines MTUOC-Servers nach einer Schulung mit Marian]()
+DEU: [Tutorial: Inbetriebnahme eines MTUOC-Servers nach einer Schulung mit Marian](https://github.com/mtuoc/tutorials/wiki/Tutorial.-Inbetriebnahme-eines-MTUOC%E2%80%90Servers-nach-einer-Schulung-mit-Marian)
