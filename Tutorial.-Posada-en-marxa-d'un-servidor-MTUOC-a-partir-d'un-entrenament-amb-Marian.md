@@ -14,15 +14,9 @@ intermedis per si algú desitja replicar tots els passos d&#39;entrenament. Conc
 hem utilitzat els següents dos corpus:
 
 * [Compilation of English-Spanish; Castilian parallel corpora resources used for training
-of NTEU Machine Translation engines. Tier 3.](https://elrc-
-share.eu/repository/browse/compilation-of-english-spanish-castilian-parallel-corpora-
-resources-used-for-training-of-nteu-machine-translation-engines-tier-
-3/5b8439a61ad811ec9c1a00155d02670620c7c38191204af6a9e39cf58f04919f/)
-* [Compilation of English-Spanish parallel corpora resources used for training of NTEU
-Machine Translation engines.](https://elrc-share.eu/repository/browse/compilation-of-
-english-spanish-parallel-corpora-resources-used-for-training-of-nteu-machine-
-translation-
-engines/8301cd7cef1d11eb9c1a00155d026706af0199628020459f8c8a8fdbc12d25d7/)
+of NTEU Machine Translation engines.Tier 3.](https://elrc-share.eu/repository/browse/compilation-of-english-spanish-castilian-parallel-corpora-resources-used-for-training-of-nteu-machine-translation-engines-tier-3/5b8439a61ad811ec9c1a00155d02670620c7c38191204af6a9e39cf58f04919f/)
+* [Compilation of English-Spanish parallel corpora resources used for training of NTEU Machine Translation engines.](https://elrc-share.eu/repository/browse/compilation-of-english-spanish-parallel-corpora-resources-used-for-training-of-nteu-machine-
+translation-engines/8301cd7cef1d11eb9c1a00155d026706af0199628020459f8c8a8fdbc12d25d7/)
 
 Aquests corpus s’han convertit de TMX a text tabulat, s’han concatenat i s’han eliminat
 les repeticions, obtenint el corpus [NTEU-uniq-eng-spa.txt](lpg.uoc.edu/tutorials/NTEU-
