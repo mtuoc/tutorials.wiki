@@ -2,8 +2,7 @@
 
 This tutorial explains the procedure for launching a [MTUOC server](https://github.com/mtuoc/MTUOC-server) from a previous training with [Marian]
 (https://marian-nmt.github.io/) and considering that the preprocessing of the corpus has
-been performed with [MTUOC-corpus-preprocessing]
-(https://github.com/mtuoc/MTUOC-corpus-preprocessing) using [SentencePiece]. For
+been performed with [MTUOC-corpus-preprocessing](https://github.com/mtuoc/MTUOC-corpus-preprocessing) using [SentencePiece]. For
 other configurations the procedure will be similar and some details will have to be
 adjusted.
 
@@ -15,15 +14,10 @@ someone wants to replicate all the training steps. We have used the following tw
 corpus in particular:
 
 * [Compilation of English-Spanish; Castilian parallel corpora resources used for training
-of NTEU Machine Translation engines. Tier 3.](https://elrc-
-share.eu/repository/browse/compilation-of-english-spanish-castilian-parallel-corpora-
-resources-used-for-training-of-nteu-machine-translation-engines-tier-
-3/5b8439a61ad811ec9c1a00155d02670620c7c38191204af6a9e39cf58f04919f/)
+of NTEU Machine Translation engines. Tier 3.](https://elrc-share.eu/repository/browse/compilation-of-english-spanish-castilian-parallel-corpora-resources-used-for-training-of-nteu-machine-translation-engines-tier-3/5b8439a61ad811ec9c1a00155d02670620c7c38191204af6a9e39cf58f04919f/)
 * [Compilation of English-Spanish parallel corpora resources used for training of NTEU
 Machine Translation engines.](https://elrc-share.eu/repository/browse/compilation-of-
-english-spanish-parallel-corpora-resources-used-for-training-of-nteu-machine-
-translation-
-engines/8301cd7cef1d11eb9c1a00155d026706af0199628020459f8c8a8fdbc12d25d7/)
+english-spanish-parallel-corpora-resources-used-for-training-of-nteu-machine-translation-engines/8301cd7cef1d11eb9c1a00155d026706af0199628020459f8c8a8fdbc12d25d7/)
 
 These corpus have been converted from TMX to tabulated text, have been
 concatenated and the repetitions have been eliminated, obtaining the corpus [NTEU-
