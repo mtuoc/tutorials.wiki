@@ -1,6 +1,6 @@
 # 1. Einführung
 
-In diesem Tutorial wird das Verfahren zum Starten eines [MTUOC-Servers](https://github.com/mtuoc/MTUOC-server) anhand eines mit [Marian](https://marian-nmt.github.io/) durchgeführten Trainings erläutert, wobei davon ausgegangen wird, dass die Vorverarbeitung des Korpus mit [MTUOC-corpus-preprocessing] (https://github.com/mtuoc/MTUOC-corpus-preprocessing) unter Verwendung von [SentencePiece] durchgeführt wurde. Für andere Konfigurationen ist das Verfahren ähnlich, wobei einige Details angepasst werden müssen.
+In diesem Tutorial wird das Verfahren zum Starten eines [MTUOC-Servers](https://github.com/mtuoc/MTUOC-server) anhand eines mit [Marian](https://mariannmt.github.io/) durchgeführten Trainings erläutert, wobei davon ausgegangen wird, dass die Vorverarbeitung des Korpus mit [MTUOC-corpus-preprocessing](https://github.com/mtuoc/MTUOC-corpus-preprocessing) unter Verwendung von [SentencePiece] durchgeführt wurde. Für andere Konfigurationen ist das Verfahren ähnlich, wobei einige Details angepasst werden müssen.
 
 # 2. Erforderliche Dateien
 
