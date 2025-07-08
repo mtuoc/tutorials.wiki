@@ -2,7 +2,7 @@
 
  
 
-This tutorial explains the procedure for launching a [MTUOC server] (https://github.com/mtuoc/MTUOC-server) from a previous training with [Marian] (https://marian-nmt.github.io/) and considering that the preprocessing of the corpus has been performed with [MTUOC-corpus-preprocessing] (https://github.com/mtuoc/MTUOC-corpus-preprocessing) using [SentencePiece]. For other configurations the procedure will be similar and some details will have to be adjusted. 
+This tutorial explains the procedure for launching a [MTUOC server](https://github.com/mtuoc/MTUOC-server) from a previous training with [Marian](https://marian-nmt.github.io/) and considering that the preprocessing of the corpus has been performed with [MTUOC-corpus-preprocessing](https://github.com/mtuoc/MTUOC-corpus-preprocessing) using [SentencePiece]. For other configurations the procedure will be similar and some details will have to be adjusted. 
 
  
 
