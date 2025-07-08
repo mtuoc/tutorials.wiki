@@ -19,8 +19,7 @@ of NTEU Machine Translation engines.Tier 3.](https://elrc-share.eu/repository/br
 translation-engines/8301cd7cef1d11eb9c1a00155d026706af0199628020459f8c8a8fdbc12d25d7/)
 
 Aquests corpus s’han convertit de TMX a text tabulat, s’han concatenat i s’han eliminat
-les repeticions, obtenint el corpus [NTEU-uniq-eng-spa.txt](lpg.uoc.edu/tutorials/NTEU-
-Marian/NTEU-uniq-eng-spa.txt.gz), de 18.759.269 segments. Aquest corpus s&#39;ha
+les repeticions, obtenint el corpus [NTEU-uniq-eng-spa.txt](lpg.uoc.edu/tutorials/NTEU-Marian/NTEU-uniq-eng-spa.txt.gz), de 18.759.269 segments. Aquest corpus s&#39;ha
 passat per un procés de rescoring utilitzant [MTUOC-PCorpus-rescorer-txt.py y
 MTUOC-PCorpus-selector-txt.py](https://github.com/mtuoc/MTUOC-PCorpus-rescorer)
 i utilitzant un índex de 0.75 per a tots els paràmetres. Hem obtingut el corpus [NTEU-
