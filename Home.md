@@ -1,6 +1,6 @@
 This is the Wiki for short tutorials by Antoni Oliver (aoliverg@uoc.edu).
 
-## Corpus paral·lels i comparables / Corpus paralelos y comparables /  Parallel and comparable corpora / Parallelkorpus verfügbar
+## Corpus paral·lels i comparables disponibles / Corpus paralelos y comparables disponibles /  Parallel and comparable corpora available / Parallelkorpus verfügbar
 
 CAT: [Tutorial: corpus paral·lels disponibles](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Corpus-paral%C2%B7lels-disponibles)
 
