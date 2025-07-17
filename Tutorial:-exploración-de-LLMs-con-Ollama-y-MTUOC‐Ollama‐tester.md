@@ -14,23 +14,18 @@ En el tutorial veremos ejemplos de uso de los LLMs para la traducción, aunque e
 
 ## Anexo 1. Técnicas de reducción de los tamaños de los modelos LLM 
 
-
-
+Nota importante: Este anexo lo ha escrito ChatGPT en fecha 17/07/2025 como resultado del siguiente prompt: ¿Me puedes explicar cómo se reduce el tamaño de un LLM?
 
 Reducir el tamaño de un modelo de lenguaje grande (LLM, por sus siglas en inglés) implica aplicar distintas técnicas que permiten disminuir el número de parámetros o su demanda computacional, sin perder en exceso la calidad o precisión del modelo. A continuación te explico las principales estrategias:
 
-🔧 1. Pruning (Poda)
+### 1. Pruning (Poda)
 Qué es: Elimina pesos o neuronas poco relevantes tras el entrenamiento.
-
 Tipos:
-
-Unstructured pruning: se eliminan conexiones individuales de forma dispersa.
-
-Structured pruning: se eliminan neuronas, capas o canales completos.
-
+* Unstructured pruning: se eliminan conexiones individuales de forma dispersa.
+* Structured pruning: se eliminan neuronas, capas o canales completos.
 Ventaja: Reduce el tamaño del modelo y mejora la velocidad de inferencia.
 
-🧠 2. Knowledge Distillation
+### 2. Knowledge Distillation
 Qué es: Entrenar un modelo más pequeño ("student") para imitar el comportamiento de uno más grande ("teacher").
 
 Cómo funciona:
