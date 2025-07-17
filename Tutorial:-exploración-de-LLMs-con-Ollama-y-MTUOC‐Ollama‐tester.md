@@ -19,69 +19,72 @@ Nota importante: Este anexo lo ha escrito ChatGPT en fecha 17/07/2025 como resul
 Reducir el tamaño de un modelo de lenguaje grande (LLM, por sus siglas en inglés) implica aplicar distintas técnicas que permiten disminuir el número de parámetros o su demanda computacional, sin perder en exceso la calidad o precisión del modelo. A continuación te explico las principales estrategias:
 
 ### 1. Pruning (Poda)
+
 **Qué es**: Elimina pesos o neuronas poco relevantes tras el entrenamiento.
-Tipos:
+
+**Tipos**:
+
 * Unstructured pruning: se eliminan conexiones individuales de forma dispersa.
 * Structured pruning: se eliminan neuronas, capas o canales completos.
+
 **Ventaja**: Reduce el tamaño del modelo y mejora la velocidad de inferencia.
 
 ### 2. Knowledge Distillation
-Qué es: Entrenar un modelo más pequeño ("student") para imitar el comportamiento de uno más grande ("teacher").
 
-Cómo funciona:
+**Qué es**: Entrenar un modelo más pequeño ("student") para imitar el comportamiento de uno más grande ("teacher").
 
-Se entrena el modelo pequeño con los outputs del grande (probabilidades, logits).
+**Cómo funciona**: Se entrena el modelo pequeño con los outputs del grande (probabilidades, logits). El modelo pequeño aprende no solo la respuesta final, sino también las distribuciones intermedias de probabilidad.
 
-El modelo pequeño aprende no solo la respuesta final, sino también las distribuciones intermedias de probabilidad.
+**Resultado**: Un modelo más pequeño pero con rendimiento competitivo.
 
-Resultado: Un modelo más pequeño pero con rendimiento competitivo.
+### 3. Quantization (Cuantización)
 
-📦 3. Quantization (Cuantización)
-Qué es: Reducir la precisión numérica de los pesos del modelo, por ejemplo, de 32 bits (float32) a 8 bits (int8).
+**Qué es**: Reducir la precisión numérica de los pesos del modelo, por ejemplo, de 32 bits (float32) a 8 bits (int8).
 
-Tipos:
+**Tipos**:
 
-Post-training quantization: se aplica tras el entrenamiento.
+* Post-training quantization: se aplica tras el entrenamiento.
+* Quantization-aware training: el modelo se entrena con conciencia de que será cuantizado.
 
-Quantization-aware training: el modelo se entrena con conciencia de que será cuantizado.
+**Ventajas**:
 
-Ventajas:
+* Ahorra espacio.
+* Mejora eficiencia en hardware especializado (TPUs, GPUs).
 
-Ahorra espacio.
+### 4. Weight Sharing (Compartición de Pesos)
 
-Mejora eficiencia en hardware especializado (TPUs, GPUs).
+**Qué es**: Reutilizar un conjunto pequeño de pesos en diferentes partes del modelo.
 
-🧮 4. Weight Sharing (Compartición de Pesos)
-Qué es: Reutilizar un conjunto pequeño de pesos en diferentes partes del modelo.
+**Ejemplo**: Usar los mismos pesos en todas las capas de atención o feed-forward.
 
-Ejemplo: Usar los mismos pesos en todas las capas de atención o feed-forward.
+**Resultado**: Disminuye significativamente el número de parámetros únicos.
 
-Resultado: Disminuye significativamente el número de parámetros únicos.
+### 5. Low-Rank Factorization (Factorización de Baja Rango)
 
-📉 5. Low-Rank Factorization (Factorización de Baja Rango)
-Qué es: Aproximar matrices grandes del modelo (como pesos de transformadores) mediante descomposición en productos de matrices de menor rango.
+**Qué es**: Aproximar matrices grandes del modelo (como pesos de transformadores) mediante descomposición en productos de matrices de menor rango.
 
-Ejemplo: Matriz W ≈ A × B, donde A y B son matrices más pequeñas.
+**Ejemplo**: Matriz W ≈ A × B, donde A y B son matrices más pequeñas.
 
-Ventaja: Menos parámetros y menos operaciones en inferencia.
+**Ventaja**: Menos parámetros y menos operaciones en inferencia.
 
-🔀 6. Tensor Decomposition y Sparsity
-Tensor Decomposition: similar a la factorización de matrices, pero para tensores (estructuras multidimensionales).
+## 6. Tensor Decomposition y Sparsity
 
-Sparsity (Dispersión): aprovechar que muchos pesos pueden ser cero o cercanos a cero.
+**Tensor Decomposition**: similar a la factorización de matrices, pero para tensores (estructuras multidimensionales).
+
+**Sparsity (Dispersión)**: aprovechar que muchos pesos pueden ser cero o cercanos a cero.
 
 Esto reduce tanto memoria como cálculo en tiempo de ejecución.
 
-⚙️ 7. Adapter Layers / LoRA (Low-Rank Adaptation)
+### 7. Adapter Layers / LoRA (Low-Rank Adaptation)
+
 En lugar de modificar todo el modelo, se añaden capas ligeras (adapters) o se insertan actualizaciones de bajo rango (LoRA), entrenadas para tareas específicas. Así:
 
-Se conserva el modelo original congelado.
+* Se conserva el modelo original congelado.
+* Solo se almacenan y ejecutan los componentes ligeros adaptativos.
+* Esto es especialmente útil para reducir el tamaño de modelos personalizados o multiidioma.
 
-Solo se almacenan y ejecutan los componentes ligeros adaptativos.
+### Combinación de Técnicas
 
-Esto es especialmente útil para reducir el tamaño de modelos personalizados o multiidioma.
-
-✂️ Combinación de Técnicas
 Muchas implementaciones prácticas combinan varias técnicas:
 
 Ej.: distillation + quantization + pruning.
