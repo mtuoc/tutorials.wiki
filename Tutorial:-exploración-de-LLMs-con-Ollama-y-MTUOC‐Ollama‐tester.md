@@ -16,7 +16,23 @@ Os recomiendo esta lectura para haceros una idea del uso de un LLM para la tradu
 
 [Bawden, R., & Yvon, F. (2023, June). Investigating the Translation Performance of a Large Multilingual Language Model: the Case of BLOOM. In EAMT 2023-24th Annual Conference of the European Association for Machine Translation.](https://aclanthology.org/2023.eamt-1.16/)
 
-## 3. Prompts para la traducción con LLMs
+## 3. LLMs _instruct_ y modelos específicos para la traducción
+
+Una primera distinción importante entre LLMs para el uso en traducción es entre los modelos _instruct_ y los específicos para la traducción.
+
+* Los LLM generales _instruct_ son capaces de llevar a cabo muchas tareas que dependerá de la instrucción que le pongas (o _prompt_): contestar preguntas, hacer diálogos, resúmenes, etc. Entre estas tareas también está la de traducción de textos, para lo que daremos un prompt específico. Ejemplos de modelos generales son ChatGPT, Gemini, Llama....
+* Los LLM para la traducción son modelos que sólo saben traducir y no les puedes pedir otras tareas (bueno, pedirlas sí que puedes, pero no la responderán satisfactoriamente). Muchos de estos modelos vienen de LLMs generales a los que se les ha hecho un _finetuning_ para la traducción exponiendo a estos modelos a textos paralelos. En general estos modelos tienen predefinidos unos prompt específicos para traducir, que se derivan de cómo se le ha presentado el corpus paralelo para hacer el finetuning para la traducción. Además de traducir, estos modelos específicos pueden llevar a cabo otras tareas relacionadas con la traducción, como la corrección de errores o la postedición automática. Ejemplos de modelos específicos para la traducción son TowerInstruct y SalamandraTA.
+
+Otro aspecto muy importante a tener en cuenta para el uso de LLMs para la traducción es si el LLM "sabe" esta lengua, es decir, si en el corpus de entrenamiento había una cantidad suficiente de textos para nuestro par de lenguas. Si no es así, es posible que el sistema también pueda llevar a cabo traducciones pero serán del tipo _zero shot_. una traducción zero-shot es aquella en la que el modelo traduce entre dos idiomas sin haber sido explícitamente entrenado en ese par de lenguas durante su fase de entrenamiento supervisado.
+
+Por este motivo es muy importante consultar las fichas detalladas de los modelos que pretendamos utilizar para saber más detalles sobre las lenguas disponibles y recomendaciones de prompts.
+
+## 4. Prompts para la traducción con LLMs
+
+En este apartado vamos a analizar algunos prompts relacionados con la traducción. Puedes probar estos prompts con [ChatGPT](https://chat.openai.com/) o cualquier otro sistema comercial. También puedes probar los prompts con diferentes modelos en [lmarena.ai](https://lmarena.ai/). Más adelante en este mismo tutorial aprenderemos a probar estos modelos con MTUOC-Ollama-tester, e incluso aprenderemos a utilizarlos con MTUOC-server, lo que nos permitirá utilizar los modelos en Trados, OmegaT y con las herramientas de Okapi.
+
+
+Recordemos lo que hemos explicado en el apartado anterior. Si el modelo que vamos a utilizar es específico para la traducción, la propia ficha del modelo nos dirá qué prompt conviene utilizar. Vamos a ver los ejemplos de TowerInstruct y SalamandraTA
 
 
 
