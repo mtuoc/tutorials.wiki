@@ -6,7 +6,17 @@ En este tutorial vamos a aprender a utilizar LLMs que funcionarán localmente en
 
 Afortunadamente existen diversas técnicas que permiten reducir significativamente el tamaño de los modelos LLMs si que se vea demasiado afectada la calidad de los resultados. En el Anexo 1 pongo un resumen (realizado por ChatGPT, de las principales técnicas para la reducción del tamaño de los modelos). Así, antes de descargar e instalar un modelo, mira el tamaño y si es demasiado elevado, mira si hay alguna versión del mismo modelo que ocupe menos.
 
-En el tutorial veremos ejemplos de uso de los LLMs para la traducción, aunque estos LLMs puedan ser generales y puedan responder 
+En el tutorial veremos ejemplos de uso de los LLMs para la traducción, aunque estos LLMs puedan ser generales y puedan responder preguntas y desarrollar diálogos.
+
+El número de LLMs disponibles es creciente y es muy difícil mantener una lista actualizada de todos ellos. Una buena referencia puede ser la página de la Wikipedia [List of large language models](https://en.wikipedia.org/wiki/List_of_large_language_models).
+
+## 2. Lectura recomendada
+
+Os recomiendo esta lectura para haceros una idea del uso de un LLM para la traducción y el modo de evaluarlo.
+
+[Bawden, R., & Yvon, F. (2023, June). Investigating the Translation Performance of a Large Multilingual Language Model: the Case of BLOOM. In EAMT 2023-24th Annual Conference of the European Association for Machine Translation.](https://aclanthology.org/2023.eamt-1.16/)
+
+## 3. Prompts para la traducción con LLMs
 
 
 
