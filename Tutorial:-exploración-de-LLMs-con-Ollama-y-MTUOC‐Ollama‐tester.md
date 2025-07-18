@@ -32,7 +32,44 @@ Por este motivo es muy importante consultar las fichas detalladas de los modelos
 En este apartado vamos a analizar algunos prompts relacionados con la traducción. Puedes probar estos prompts con [ChatGPT](https://chat.openai.com/) o cualquier otro sistema comercial. También puedes probar los prompts con diferentes modelos en [lmarena.ai](https://lmarena.ai/). Más adelante en este mismo tutorial aprenderemos a probar estos modelos con MTUOC-Ollama-tester, e incluso aprenderemos a utilizarlos con MTUOC-server, lo que nos permitirá utilizar los modelos en Trados, OmegaT y con las herramientas de Okapi.
 
 
-Recordemos lo que hemos explicado en el apartado anterior. Si el modelo que vamos a utilizar es específico para la traducción, la propia ficha del modelo nos dirá qué prompt conviene utilizar. Vamos a ver los ejemplos de TowerInstruct y SalamandraTA
+Recordemos lo que hemos explicado en el apartado anterior. Si el modelo que vamos a utilizar es específico para la traducción, la propia ficha del modelo nos dirá qué prompt conviene utilizar. Vamos a ver los ejemplos de TowerInstruct y SalamandraTA.
+
+### 4.1. Prompts específicos para LLMs específicos para traducción
+
+**4.1.a. TowerInstruct**
+
+En la ficha de [TowerInstruct](https://huggingface.co/Unbabel/TowerInstruct-7B-v0.1) se especifica que el prompt tiene que tener la estructura:
+
+```
+Translate the following text from [Source_language] into [Target_language].
+[Source_language]: [The source language text to translate].
+[Target_language]:
+```
+
+Por ejemplo, si escribimos:
+
+```
+Translate the following text from English into Spanish.
+English: This is a sample sentence to be translated.
+Spanish:
+```
+
+Y el modelo TowerInstruct devolverá:
+
+```Este es un ejemplo de oración que se debe traducir.```
+
+Hay que tener en cuenta que el sistema también responderá satisfactoriamente a prompts similares, por ehjemplo:
+
+```
+English: This is a sample sentence to be translated.
+Spanish:
+```
+
+**4.1.b. SalamandraTA**
+
+En la ficha del modelo [SalamandraTA](https://huggingface.co/BSC-LT/salamandraTA-2b-instruct) se propone el mismo prompt que para TowerInstruct.
+
+### 4.2. Prompts para traducir con LLMs generales
 
 
 En la lectura recomendada se estudian 7 prompts que reproducimos a continuación:
@@ -50,6 +87,8 @@ En la lectura recomendada se estudian 7 prompts que reproducimos a continuación
 > 🔹 **L1**: idioma de origen; **L2**: idioma de destino.  
 > 🔹 Las variantes *-target* solo indican el idioma de destino.  
 > 🔹 Las variantes *-source+target* indican explícitamente tanto el idioma de origen como el de destino. En el artículo original, el idioma origen aparece entre paréntesis y en rojo.
+
+Puedes probar alguno de estos prompts i observar el resultado.
 
 
 
