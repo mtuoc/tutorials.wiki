@@ -35,7 +35,22 @@ En este apartado vamos a analizar algunos prompts relacionados con la traducció
 Recordemos lo que hemos explicado en el apartado anterior. Si el modelo que vamos a utilizar es específico para la traducción, la propia ficha del modelo nos dirá qué prompt conviene utilizar. Vamos a ver los ejemplos de TowerInstruct y SalamandraTA
 
 
+A la lectura recomanada s'estudien 7 prompts, que reproduïm a la següent taula:
 
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+# | Nom del prompt | Estructura del prompt | Variants disponibles
+-- | -- | -- | --
+1–2 | a good translation | Given the following source text (in L1): [source sentence], a good L2 translation is: [target sentence] | -target / -source+target
+3 | version | If the original version says [source sentence] then the L2 version should say: [target sentence] | -target
+4 | gpt3 | What is the L2 translation of the sentence: [source sentence]? [target sentence] | -target
+5–6 | xglm | (L1:) [source sentence] = L2: [target sentence] | -target / -source+target
+7 | translate as | [source sentence] translates into L2 as: [target sentence] | -target
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 
 ## Anexo 1. Técnicas de reducción de los tamaños de los modelos LLM 
