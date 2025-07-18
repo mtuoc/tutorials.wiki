@@ -88,7 +88,52 @@ En la lectura recomendada se estudian 7 prompts que reproducimos a continuación
 > 🔹 Las variantes *-target* solo indican el idioma de destino.  
 > 🔹 Las variantes *-source+target* indican explícitamente tanto el idioma de origen como el de destino. En el artículo original, el idioma origen aparece entre paréntesis y en rojo.
 
-Puedes probar alguno de estos prompts i observar el resultado.
+Puedes probar alguno de estos prompts i observar el resultado. Dependiendo del modelo y del prompt es posible que el sistema, además de la traducción devuelva explicaciones adicionales. Por ejemplo, si en ChatGPT probáis el prompt:
+
+```
+Given the following source text (in English): "This is a sample sentence to be translated", a good Spanish translation is: 
+```
+
+Devolverá (prueba hecha el día 18/07/2025)
+
+```
+A good Spanish translation of:
+
+"This is a sample sentence to be translated"
+
+is:
+
+"Esta es una frase de muestra para traducir."
+
+Alternative natural variant:
+"Esta es una oración de ejemplo para traducir."
+
+Explanation:
+"Esta es" = "This is" (feminine form because frase or oración is feminine)
+
+"una frase de muestra" / "una oración de ejemplo" = "a sample sentence"
+
+"para traducir" = "to be translated" (expressing purpose using the infinitive)
+
+Both versions are grammatically correct. The choice between frase and oración may depend on the regional or stylistic preference:
+
+Frase is more common in informal usage and refers to a phrase or sentence.
+
+Oración is often preferred in grammatical or formal contexts when referring strictly to a full sentence.
+
+Let me know if you need a variant tailored to a specific dialect or register.
+```
+
+Esto puede resultar interesante si el que lee la respuesta es una persona. Pero si queremos hacer consultas automáticas al LLM desde una API, por ejemplo en una herramienta de traducción asistida, lo que desearemos es que el LLM devuelva la traducción y nada más. Esto se puede conseguir modificando ligeramente el prompt. Por ejemplo el prompt:
+
+```
+Provide only the translation and nothing else. Given the following source text (in English): "This is a sample sentence to be translated", a good Spanish translation is: 
+```
+Devuelve únicamente:
+
+```
+Esta es una frase de muestra para traducir.
+```
 
 
 
