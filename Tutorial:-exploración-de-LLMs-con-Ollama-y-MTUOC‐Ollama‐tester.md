@@ -35,10 +35,9 @@ En este apartado vamos a analizar algunos prompts relacionados con la traducció
 Recordemos lo que hemos explicado en el apartado anterior. Si el modelo que vamos a utilizar es específico para la traducción, la propia ficha del modelo nos dirá qué prompt conviene utilizar. Vamos a ver los ejemplos de TowerInstruct y SalamandraTA
 
 
-A la lectura recomanada s'estudien 7 prompts, que reproduïm a la següent taula:
+En la lectura recomendada se estudian 7 prompts que reproducimos a continuación:
 
-
-## 🧾 Tabla 1 – Prompts para traducción (WMT’14)
+**Tabla 1 – Prompts para traducción (WMT’14)**
 
 | **#** | **Nombre del prompt**        | **Estructura del prompt**                                                                                   | **Variantes disponibles**                                                                                         |
 |-------|------------------------------|-------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
