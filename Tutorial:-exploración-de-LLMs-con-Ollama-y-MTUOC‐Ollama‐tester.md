@@ -38,13 +38,20 @@ Recordemos lo que hemos explicado en el apartado anterior. Si el modelo que vamo
 A la lectura recomanada s'estudien 7 prompts, que reproduïm a la següent taula:
 
 
-# | Nom del prompt | Estructura del prompt | Variants disponibles
--- | -- | -- | --
-1–2 | a good translation | Given the following source text (in L1): [source sentence], a good L2 translation is: [target sentence] | -target / -source+target
-3 | version | If the original version says [source sentence] then the L2 version should say: [target sentence] | -target
-4 | gpt3 | What is the L2 translation of the sentence: [source sentence]? [target sentence] | -target
-5–6 | xglm | (L1:) [source sentence] = L2: [target sentence] | -target / -source+target
-7 | translate as | [source sentence] translates into L2 as: [target sentence] | -target
+## 🧾 Tabla 1 – Prompts para traducción (WMT’14)
+
+| **#** | **Nombre del prompt**        | **Estructura del prompt**                                                                                   | **Variantes disponibles**                                                                                         |
+|-------|------------------------------|-------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
+| 1–2   | a good translation           | Given the following source text (in L1): `[source sentence]`, a good L2 translation is: `[target sentence]` | -target / -source+target                                                                                          |
+| 3     | version                      | If the original version says `[source sentence]` then the L2 version should say: `[target sentence]`         | -target                                                                                                           |
+| 4     | gpt3                         | What is the L2 translation of the sentence: `[source sentence]`? `[target sentence]`                         | -target                                                                                                           |
+| 5–6   | xglm                         | (L1:) `[source sentence]` = L2: `[target sentence]`                                                          | -target / -source+target                                                                                          |
+| 7     | translate as                 | `[source sentence]` translates into L2 as: `[target sentence]`                                               | -target                                                                                                           |
+
+> 🔹 **L1**: idioma de origen; **L2**: idioma de destino.  
+> 🔹 Las variantes *-target* solo indican el idioma de destino.  
+> 🔹 Las variantes *-source+target* indican explícitamente tanto el idioma de origen como el de destino. En el artículo original, el idioma origen aparece entre paréntesis y en rojo.
+
 
 
 
