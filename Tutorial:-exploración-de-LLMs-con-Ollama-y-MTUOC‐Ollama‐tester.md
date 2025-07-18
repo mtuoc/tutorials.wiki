@@ -135,8 +135,23 @@ Devuelve únicamente:
 Esta es una frase de muestra para traducir.
 ```
 
+Sobre el diseño de prompts eficientes para la traducción se pueden encontrar varios enlaces en Internet. Incluso es posible preguntar a un LLM sobre cómo confeccionar estos prompts. Otra vez, lo interesante será ir probando diversas variaciones hasta que encontremos un prompt que nos funcione satisfactoriamente.
 
+Esquemáticamente podemos dividir el prompt en diversas secciones, que no necesariamente tendrán que aparecer en el orden en el que las presentamos, ni tendrán que aparecer todas ellas. Además, los ejemplos los pongo en inglés, pero pueden estar en otras lenguas.:
 
+* Explicar el papel del asistente, es decir, del LLM, con frases del estilo: "You are an experienced professional translator", "You are a experienced professional technical|medical|literary|... translator from English into Spanish"
+* Especificar cómo queremos obtener el resultado: "Provide the translation and nothing else.", "Provide the result in json format "source:", "translation:"".
+
+Veamos ahora algunos ejemplos de resultados obtenidos con ChatGPT el día 18/07/2025:
+
+**Prompt:"**
+You're a professional English to Spanish translator. Provide the result in json format "source:", "translation:". The source sentence is "This is a sample sentence to be translated."
+
+**Resultado:"**
+{
+  "source": "This is a sample sentence to be translated.",
+  "translation": "Esta es una frase de ejemplo para traducir."
+}
 
 ## Anexo 1. Técnicas de reducción de los tamaños de los modelos LLM 
 
