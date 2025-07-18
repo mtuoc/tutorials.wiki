@@ -161,7 +161,6 @@ You're a professional English to Spanish translator. Provide the result in json 
   "source": "This is a sample sentence to be translated.",
   "translation": "Esta es una frase de ejemplo para traducir."
 }
-***
 
 ***
 ***
