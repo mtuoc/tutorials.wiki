@@ -149,7 +149,8 @@ Esquemáticamente podemos dividir el prompt en diversas secciones, que no necesa
 Veamos ahora algunos ejemplos de resultados obtenidos con ChatGPT el día 18/07/2025:
 
 ***
-**CONTROL SOBRE EL FORMATO DE SALIDA:"
+**CONTROL SOBRE EL FORMATO DE SALIDA:"**
+
 **Prompt:"**
 
 You're a professional English to Spanish translator. Provide the result in json format "source:", "translation:". The source sentence is "This is a sample sentence to be translated."
@@ -164,7 +165,8 @@ You're a professional English to Spanish translator. Provide the result in json 
 
 ***
 ***
-**AÑADIR GLOSARIOS, EJEMPLOS Y PALABRAS A EVITAR:"
+**AÑADIR GLOSARIOS, EJEMPLOS Y PALABRAS A EVITAR:"**
+
 ***
 **Prompt:"**
 
