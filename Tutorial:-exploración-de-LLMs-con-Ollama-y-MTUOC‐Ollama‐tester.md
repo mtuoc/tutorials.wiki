@@ -144,14 +144,18 @@ Esquemáticamente podemos dividir el prompt en diversas secciones, que no necesa
 
 Veamos ahora algunos ejemplos de resultados obtenidos con ChatGPT el día 18/07/2025:
 
+***
 **Prompt:"**
+
 You're a professional English to Spanish translator. Provide the result in json format "source:", "translation:". The source sentence is "This is a sample sentence to be translated."
 
 **Resultado:"**
+
 {
   "source": "This is a sample sentence to be translated.",
   "translation": "Esta es una frase de ejemplo para traducir."
 }
+***
 
 ## Anexo 1. Técnicas de reducción de los tamaños de los modelos LLM 
 
