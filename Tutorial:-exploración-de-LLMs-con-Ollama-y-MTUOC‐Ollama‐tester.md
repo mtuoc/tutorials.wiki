@@ -253,6 +253,53 @@ Sentence: {sentence}
 Corrected:
 ```
 
+## 6. Ollama
+
+### 6.1. Introducción
+
+Ollama es una plataforma que permite ejecutar grandes modelos de lenguaje (LLM) de forma local en cualquier ordenador. Ofrece una interfaz sencilla para descargar, ejecutar e interactuar con modelos como LLaMA, Mistral, Gemma, entre otros, sin necesidad de depender de servicios en la nube. Ollama facilita el uso de estos modelos en tareas como generación de texto, resumen, preguntas y respuestas, y más, todo desde una línea de comandos o mediante su API local.
+
+Está diseñado para ser ligero, fácil de usar y multiplataforma, compatible con Windows, Linux y macOS.
+
+Toda la información sobre Ollama está en [https://ollama.com/](https://ollama.com/).
+
+### 6.2. Instalación de Ollama
+
+**Windows:**
+
+Descarga el instalador para Windows de [https://ollama.com/download/windows](https://ollama.com/download/windows) y ejecuta el instalador.
+
+**Linux:**
+
+Desde un terminal de Linux escribe:
+
+`sudo curl -fsSL https://ollama.com/install.sh | sh`
+
+
+**Mac:**
+
+Se puede instalar de dos manera, siempre desde un terminal. Puedes escribir:
+
+`curl -fsSL https://ollama.com/install.sh | sh`
+
+O bien:
+
+`brew install ollama`
+
+También es posible descargar el instalador (.dmg) de [https://ollama.com/download/mac](https://ollama.com/download/mac).
+
+### 6.3. Instalación de un modelo
+
+Una vez instalado Ollama, podremos instalar todos los modelos que deseemos. Sobre esto hay que tener en cuenta varios aspectos:
+
+* Desde la página principal de Ollama ([https://ollama.com/](https://ollama.com/)) hay un buscador de modelos. Se introduce el nombre y aparecen las coincidencias.
+* Muchos modelos se distribuyen en diferentes tamaños. Hay que tener en cuenta el espacio de disco disponible y la potencia de nuestro ordenador, para ser realistas y descargar modelos con tamaños adecuados a nuestro hardware.
+* Puedes instalar los modelos desde Ollama o bien desde el programa que os proponemos en la siguiente sección.
+
+Para instalar un modelo desde Ollama, por ejemplo el modelo deepseek-r1:8b podemos escribir en un Teminal o pantalla de Símbolo de Sistema:
+
+`ollama run deepseek-r1:8b`
+
 ## Anexo 1. Técnicas de reducción de los tamaños de los modelos LLM 
 
 Nota importante: Este anexo lo ha escrito ChatGPT en fecha 17/07/2025 como resultado del siguiente prompt: ¿Me puedes explicar cómo se reduce el tamaño de un LLM?
