@@ -205,6 +205,54 @@ Un tipo de interés se define como un porcentaje que representa el coste o el re
 ***
 ***
 
+## 5. Prompts para otras tareas relacionadas con la traducción
+
+A los LLMs, ya sean específicos para la traducción como generales, se les pueden pedir tareas diferentes a la traducción, pero también relacionadas con la traducció. En este apartado mostramos algunos ejemplos de prompt extraídos de las fichas de algunos modelos, aunque se pueden probar también con otros modelos.
+
+### 5.1. SalamadraTA
+
+El modelo [SalamandraTA](https://huggingface.co/BSC-LT/salamandraTA-2b-instruct) en su ficha de modelo propone los siguientes prompts.
+
+**Posedición automática:**
+
+```
+Please fix any mistakes in the following {source}-{target} machine translation or keep it unedited if it's correct.
+Source: {source_sentence}
+MT: {machine_translation}
+Corrected:"
+```
+
+**Traducción a nivel de párrafo:**
+
+```
+Please translate this text from {source} into {target}.
+{source}: {paragraph}
+{target}:
+```
+
+**Reconocimiento de entidades nombradas:***
+
+```
+Analyse the following tokenized text and mark the tokens containing named entities.
+Use the following annotation guidelines with these tags for named entities:
+- ORG (Refers to named groups or organizations)
+- PER (Refers to individual people or named groups of people)
+- LOC (Refers to physical places or natural landmarks)
+- MISC (Refers to entities that don't fit into standard categories).
+Prepend B- to the first token of a given entity and I- to the remaining ones if they exist.
+If a token is not a named entity, label it as O.
+Input: {list of words in a sentence}
+Marked: 
+```
+
+**Corrección gramatical:**
+
+```
+Please fix any mistakes in the following {source} sentence or keep it unedited if it's correct.
+Sentence: {sentence}
+Corrected:
+```
+
 ## Anexo 1. Técnicas de reducción de los tamaños de los modelos LLM 
 
 Nota importante: Este anexo lo ha escrito ChatGPT en fecha 17/07/2025 como resultado del siguiente prompt: ¿Me puedes explicar cómo se reduce el tamaño de un LLM?
