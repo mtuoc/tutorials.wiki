@@ -300,6 +300,26 @@ Para instalar un modelo desde Ollama, por ejemplo el modelo deepseek-r1:8b podem
 
 `ollama run deepseek-r1:8b`
 
+## 7. MTUOC Ollama Tester
+
+### 7.1. Introducción
+
+Este programa permite descargar y probar modelos de Ollama de una manera muy sencilla. Se puede descargar de [https://github.com/mtuoc/MTUOC-Ollama-tester](https://github.com/mtuoc/MTUOC-Ollama-tester). En las Releases hay versiones ejecutables para Windows. Para poder ejecutar el programa, es necesario instalar Ollama previamente. 
+
+La interfaz gráfica del programa está organizada en tres secciones diferenciadas:
+
+* Modelos y parámetros: en esta sección se puede seleccionar alguno de los modelos descargados, descargar nuevos modelos y ajustar los parámetros de los modelos.
+* Mensajes de chat (_Chat messages_): en esta sección podremos especificar los prompts que queremos enviar al LLM. Esta sección tiene tres cuadros de texto de entrada: role\_system, role\_user y role\_assistant y uno de salida, Response, donde el LLM mostrará la respuesta.
+* Expresión regular (_Regular expression_): en esta sección podemos poner y probar una expresión regular que permita extraer la respuesta del sistema sin información adicional. Es interesante para poder automatizar la consulta a LLMs con, por ejemplo, [MTUOC-server](https://github.com/mtuoc/MTUOC-server).
+
+### 7.2. Sección modelos y parámetros
+
+### 7.3. Sección mensajes de chat
+
+### 7.4. Sección expresión regular
+
+
+
 ## Anexo 1. Técnicas de reducción de los tamaños de los modelos LLM 
 
 Nota importante: Este anexo lo ha escrito ChatGPT en fecha 17/07/2025 como resultado del siguiente prompt: ¿Me puedes explicar cómo se reduce el tamaño de un LLM?
