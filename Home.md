@@ -110,8 +110,8 @@ ENG: [Tutorial: Launch of an MTUOC server based on training with Marian](https:/
 
 DEU: [Tutorial: Inbetriebnahme eines MTUOC-Servers nach einer Schulung mit Marian](https://github.com/mtuoc/tutorials/wiki/Tutorial.-Inbetriebnahme-eines-MTUOC%E2%80%90Servers-nach-einer-Schulung-mit-Marian)
 
-##
+##  Entrenament de models d'alineació amb fast_align per a utilitzar amb MTUOC-server / Entrenamiento de modelos de alineación con fast_align para utilizar con MTUOC-server
 
-CAT:
+CAT: [Tutorial: Entrenament de models d'alineació amb fast_align per a utilitzar amb MTUOC-server](https://github.com/mtuoc/tutorials/wiki/Tutorial.-Entrenament-de-models-d'alineaci%C3%B3-amb-fast_align-per-a-utilitzar%E2%80%90los-amb-MTUOC%E2%80%90server)
 
-SPA:
+SPA: [Tutorial: Entrenamiento de modelos de alineación con fast_align para utilizar con MTUOC-server]()
