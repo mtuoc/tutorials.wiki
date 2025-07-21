@@ -362,6 +362,11 @@ Ejemplo:
 
 ### 7.4. Sección expresión regular
 
+Esta sección sirve para experimentar con expresiones regulares que nos permitan detectar la respuesta sin información adicional y es útil para configurar un MTUOC-server que automatice las peticiones a un LLM. No explicaremos esta sección en este tutorial, ya que hay un tutorial dedicado íntegramente a la integración de Ollama con MTUOC-server.
+
+Esta sección tiene el siguiente aspecto:
+
+![](https://github.com/mtuoc/tutorials/blob/main/images/ollama-seccion-expresionregular.jpeg)
 
 
 ## Anexo 1. Técnicas de reducción de los tamaños de los modelos LLM 
