@@ -314,6 +314,14 @@ La interfaz gráfica del programa está organizada en tres secciones diferenciad
 
 ### 7.2. Sección modelos y parámetros
 
+Esta sección tiene el siguiente aspecto:
+
+[](https://github.com/mtuoc/tutorials/blob/main/images/ollama-seccion-modelos.jpeg)
+
+En esta sección podemos seleccionar el modelo de la lista desplegable o bien instalar un nuevo modelo. Recuerda también que se pueden instalar, listar y borrar modelos desde Terminal (mira el anexo 2 de este tutorial). Cuando instalemos un nuevo modelo tendremos que hacer click en el botón Refresh.
+
+Además podemos especificar una serie de parámetros avanzados. En un primer momento ¡NO LOS TOQUES! ya que los valores por defecto que aparecen pueden adecuados en la mayoría de los casos. Cuando acabes este tutorial, puedes experimentar con estos parámetros consultando el anexo 3.
+
 ### 7.3. Sección mensajes de chat
 
 ### 7.4. Sección expresión regular
@@ -396,3 +404,115 @@ En lugar de modificar todo el modelo, se añaden capas ligeras (adapters) o se i
 Muchas implementaciones prácticas combinan varias técnicas:
 
 Ej.: distillation + quantization + pruning.
+
+## Anexo 2. Uso de Ollama desde terminal
+
+Este anexo describe cómo interactuar con Ollama desde la terminal para gestionar modelos y realizar peticiones (prompts) directamente.
+
+### 1. Listar modelos instalados
+Para ver qué modelos están ya descargados e instalados localmente:
+
+`ollama list`
+
+Este comando mostrará una lista con nombre, tamaño, fecha de instalación y etiquetas de los modelos disponibles.
+
+### 2. Instalar nuevos modelos
+
+Para descargar un modelo desde el repositorio oficial de Ollama, usa:
+
+`ollama run <modelo>`
+
+Por ejemplo, para instalar y usar el modelo llama3:
+
+`ollama run llama3`
+
+El modelo se descarga la primera vez. Las siguientes veces, se carga directamente desde tu equipo.
+
+También puedes instalarlo sin ejecutarlo con:
+
+`ollama pull llama3`
+
+### 3. Hacer prompts desde terminal
+
+Una vez tengas el modelo instalado, puedes iniciar una conversación directamente:
+
+`ollama run llama3`
+
+Luego escribe tu prompt. Por ejemplo:
+
+`> ¿Qué es el humanismo renacentista?`
+
+El modelo generará una respuesta que se mostrará en la terminal. Puedes seguir escribiendo nuevos mensajes mientras la sesión esté abierta.
+
+### 4. Salir del modo interactivo
+
+Para salir del modo de conversación interactiva de Ollama, pulsa:
+
+`Ctrl + C`
+
+Esto finalizará la sesión y volverás a tu línea de comandos habitual.
+
+### 5. Ejecutar prompts en una sola línea (modo script)
+
+Si deseas automatizar una pregunta/respuesta en un solo comando:
+
+`echo "Resume el argumento de 'El Quijote'" | ollama run llama3`
+
+O usando curl contra la API local de Ollama (puerto 11434):
+
+```
+curl http://localhost:11434/api/generate -d '{
+  "model": "llama3",
+  "prompt": "Resume el argumento de El Quijote"
+}'
+```
+
+
+## Anexo 3. Parámetros avanzados de Ollama
+
+**temperature**
+
+* Qué hace: Controla la aleatoriedad de las respuestas.
+* Valor bajo (ej. 0.1): resultados más predecibles y repetitivos.
+* Valor alto (ej. 0.9): resultados más creativos y variados.
+* Consejo: 0.7–1.0 es un rango típico para generar texto con variedad.
+
+**top_p** 
+
+* Qué hace: Usa nucleus sampling, limitando la elección a las palabras más probables cuyo conjunto suma el porcentaje indicado.
+* Valor 1.0: el modelo puede elegir entre todas las palabras posibles.
+* Valor 0.9: limita la elección a las palabras que juntas sumen el 90% de probabilidad.
+* Consejo: ayuda a hacer el texto más coherente pero flexible.
+
+**top_k**
+
+* Qué hace: Limita las opciones a las k palabras más probables en cada paso.
+* Valor bajo: más controlado, menos creativo.
+* Valor alto: más posibilidades, más creatividad.
+* Consejo: suele usarse en combinación con top_p, o uno u otro.
+
+**repeat_penalty**
+
+* Qué hace: Penaliza palabras o frases repetidas en el texto generado.
+* Valor > 1: evita que se repitan las mismas palabras constantemente.
+* Valor < 1: permite más repetición.
+* Consejo: 1.1 es razonable si notas repeticiones molestas.
+
+**seed**
+
+* Qué hace: Establece una semilla para hacer el resultado reproducible.
+* Sin valor (vacío): resultados diferentes cada vez.
+* Con valor numérico: puedes obtener el mismo resultado si repites la generación.
+
+**num_predict**
+
+* Qué hace: Define el número máximo de tokens (palabras/piezas) que el modelo puede generar.
+* Valor -1: sin límite, hasta que el modelo decida parar.
+* Valor positivo: fuerza una longitud máxima.
+* Consejo: útil para limitar la respuesta si el modelo genera demasiado texto.
+
+**as_json**
+
+* Qué hace: Indica si el resultado debe devolverse en formato JSON.
+* False: salida normal, solo el texto.
+* True: devuelve un JSON estructurado (por ejemplo: { "response": "...texto..." }).
