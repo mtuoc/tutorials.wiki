@@ -316,13 +316,49 @@ La interfaz gráfica del programa está organizada en tres secciones diferenciad
 
 Esta sección tiene el siguiente aspecto:
 
-[](https://github.com/mtuoc/tutorials/blob/main/images/ollama-seccion-modelos.jpeg)
+![](https://github.com/mtuoc/tutorials/blob/main/images/ollama-seccion-modelos.jpeg)
 
 En esta sección podemos seleccionar el modelo de la lista desplegable o bien instalar un nuevo modelo. Recuerda también que se pueden instalar, listar y borrar modelos desde Terminal (mira el anexo 2 de este tutorial). Cuando instalemos un nuevo modelo tendremos que hacer click en el botón Refresh.
 
 Además podemos especificar una serie de parámetros avanzados. En un primer momento ¡NO LOS TOQUES! ya que los valores por defecto que aparecen pueden adecuados en la mayoría de los casos. Cuando acabes este tutorial, puedes experimentar con estos parámetros consultando el anexo 3.
 
 ### 7.3. Sección mensajes de chat
+
+En esta sección tenemos los siguientes cuadros de texto:
+
+![](https://github.com/mtuoc/tutorials/blob/main/images/ollama-seccion-chat.jpeg)
+
+En la sección role:user pondremos el prompt, es decir, la petición que hacemos al sistema y al hacer clic en Send se enviará al modelo y se obtendrá la respuesta en el cuadro Response.
+
+Pero vemos que hay tres cuadros de texto donde podemos poner la petición: role:system, role:user y role:assistant. Aunque podemos utilizar sólo el role:user, los otros son útiles para hacer prompts más precisos en algunos modelos.  Los roles system, user y assistant indican quién está hablando y con qué propósito:
+
+**role: system**
+* Quién es: La voz "invisible" que configura el comportamiento del asistente.
+* Función: Define el contexto inicial, las instrucciones o el estilo del asistente.
+
+Ejemplo:
+
+`{ "role": "system", "content": "Eres un experto en lingüística que responde en catalán." }`
+
+* Importancia: Solo se establece una vez (generalmente al inicio) y no cambia durante la conversación, salvo que se reinicie o modifique a propósito.
+
+**role: user**
+
+* Quién es: La persona que interactúa con el modelo (el usuario final).
+* Función: Representa los mensajes o preguntas reales que se le hacen al asistente.
+
+Ejemplo:
+
+`"role": "user", "content": "Què és una gramàtica generativa?" }`
+
+**role: assistant**
+
+* Quién es: El modelo que responde (por ejemplo, ChatGPT).
+* Función: Contiene las respuestas generadas por el sistema basadas en los mensajes previos.
+
+Ejemplo:
+
+`{ "role": "assistant", "content": "La gramàtica generativa és una teoria lingüís..."}`
 
 ### 7.4. Sección expresión regular
 
