@@ -26,7 +26,7 @@ I l'alineació:
 
 Amb aquesta informació d'alineació un algoritme pot deduir que les etiquetes \<b\> i \</b\> estan entre el _token_ 4 de l'original, però que hauran d'estar entre el 5 de la traducció.
 
-Els sistemes neuronals basats en la tipologia Transformers no són capaces de retornar una alineació correcta juntament amb la traducció. Una solució a això és entrenar el sistema amb _guided aligment_, és a dir, dedicar una de les capes de la xarxa neuronal a entrenar un sistema que sigui capaç de retornar les alineacions.
+Els sistemes neuronals basats en la tipologia Transformers no són capaços de retornar una alineació correcta juntament amb la traducció. Una solució a això és entrenar el sistema amb _guided aligment_, és a dir, dedicar una de les capes de la xarxa neuronal a entrenar un sistema que sigui capaç de retornar les alineacions.
 
 Però és possible que ja disposem d'un model entrenat sense _guided alignment_ que vulguem aprofitar. En aquest cas podem entrenar un model de [fast_align](https://github.com/clab/fast_align), que sigui capaç de calcular l'alineació a partir de l'oració original sense etiquetes i l'oració traduïda automàticament sense etiquetes. MTUOC-server pot trucar a un algoritme que obtingui aquesta informació de fast_align i recuperar les etiquetes.
 
