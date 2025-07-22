@@ -24,7 +24,7 @@ Aquests corpus s鈥檋an convertit de TMX a text tabulat, s鈥檋an concatenat i s鈥
 
  
 
-Per al corpus de validaci贸 s'ha utilitzat [Flores+](https://github.com/openlanguagedata/flores). Hem fet un `paste` de [dev.eng_Latn](https://raw.githubusercontent.com/mtuoc/tutorials/refs/heads/main/mtuOC-server-Marian/dev.eng_Latn) i [dev.spa_Latn](https://raw.githubusercontent.com/mtuoc/tutorials/refs/heads/main/mtuoc-server-marian/dev.spa_latn) per a obtenir el conjunt de valiaci贸 [val-eng-spa.txt](https://raw.githubusercontent.com/mtuoc/tutorials/refs/heads/main/mtuoc-server-marian/val-eng-spa.txt). 
+Per al corpus de validaci贸 s'ha utilitzat [Flores+](https://github.com/openlanguagedata/flores). Hem fet un `paste` de [dev.eng_Latn](https://raw.githubusercontent.com/mtuoc/tutorials/refs/heads/main/mtuOC-server-Marian/dev.eng_Latn) i [dev.spa_Latn](https://raw.githubusercontent.com/mtuoc/tutorials/refs/heads/main/mtuoc-server-marian/dev.spa_latn) per a obtenir el conjunt de validaci贸 [val-eng-spa.txt](https://raw.githubusercontent.com/mtuoc/tutorials/refs/heads/main/mtuoc-server-marian/val-eng-spa.txt). 
 
  
 
