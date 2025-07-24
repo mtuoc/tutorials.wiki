@@ -116,6 +116,6 @@ CAT: [Tutorial: Entrenament de models d'alineació amb fast_align per a utilitza
 
 SPA: [Tutorial: Entrenamiento de modelos de alineación con fast_align para utilizar con MTUOC-server](https://github.com/mtuoc/tutorials/wiki/Tutorial:-entrenamiento-de-modelos-de-alineaci%C3%B3n-con-fast_align-para-utilizarlos-con-MTUOC%E2%80%90server)
 
-ENG:
+ENG: [Tutorial: Training alignment models with fast_align for use with MTUOC-server](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Training-alignment-models-with-fast_align-for-use-with-MTUOC%E2%80%90server)
 
 DEU:
