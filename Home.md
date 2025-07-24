@@ -118,4 +118,4 @@ SPA: [Tutorial: Entrenamiento de modelos de alineación con fast_align para util
 
 ENG: [Tutorial: Training alignment models with fast_align for use with MTUOC-server](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Training-alignment-models-with-fast_align-for-use-with-MTUOC%E2%80%90server)
 
-DEU:
+DEU: [Tutorial: Training von Alignment Modellen mit fast_align zur Verwendung mit MTUOC-server](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Training-von-Alignment%E2%80%90Modellen-mit-fast_align-zur-Verwendung-mit-MTUOC%E2%80%90Server)
