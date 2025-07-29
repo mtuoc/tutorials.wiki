@@ -19,7 +19,8 @@ Per a realitzar aquesta conversió necessitem els següents components:
 
 ###1.  Completació dels glosaris
 
-Els glossaris han de tenir la mateixa mida i ajustar-se al nombre exacte previst en l’entrenament. Aleshores s’ha d’executar l’script [completeVocab.py](https:/github.com/mtuoc/MTUOC-Marian-training/blob/main/completeVocab.py)
+Els glossaris han de tenir la mateixa mida i ajustar-se al nombre exacte previst en l’entrenament. Aleshores s’ha d’executar l’script 
+[completeVocab.py](https:/github.com/mtuoc/MTUOC-Marian-training/blob/main/completeVocab.py)
 
 '''
 python3 completeVocab.py vocab-es.yml 32000
