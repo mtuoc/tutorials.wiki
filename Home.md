@@ -120,9 +120,9 @@ ENG: [Tutorial: Training alignment models with fast_align for use with MTUOC-ser
 
 DEU: [Tutorial: Training von Alignment Modellen mit fast_align zur Verwendung mit MTUOC-server](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Training-von-Alignment%E2%80%90Modellen-mit-fast_align-zur-Verwendung-mit-MTUOC%E2%80%90Server)
 
-## Conversió d'un model de traducció Marian a c2translate / Conversión de un modelo Marian a c2translate
+## Conversió d'un model de traducció Marian a ctranslate2 / Conversión de un modelo Marian a ctranslate2 / 
 
-CAT: [Tutorial: Conversió d'un model de traducció Marian a c2translate](https://github.com/mtuoc/tutorials/wiki/Tutorial.-Conversi%C3%B3-d'un-model-de-traducci%C3%B3-Marian-a-ctranslate2)
+CAT: [Tutorial: Conversió d'un model de traducció Marian a ctranslate2](https://github.com/mtuoc/tutorials/wiki/Tutorial.-Conversi%C3%B3-d'un-model-de-traducci%C3%B3-Marian-a-ctranslate2)
 
 SPA:
 
