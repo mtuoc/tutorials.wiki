@@ -19,7 +19,7 @@ It is important that you always work with copies of the files, as they are modif
 
 ###1. Completing glossaries
 
-The glossaries have to be the same size and conform to the exact number provided for in the training.  Then you have to run the script [completeVocab.py] (https://github.com/mtuoc/MTUOC-Marian-training/blob/main/completeVocab.py)
+The glossaries have to be the same size and conform to the exact number provided for in the training.  Then you have to run the script [completeVocab.py](https://github.com/mtuoc/MTUOC-Marian-training/blob/main/completeVocab.py)
 
 '''
 python3 completeVocab.py vocab-es.yml 32000
