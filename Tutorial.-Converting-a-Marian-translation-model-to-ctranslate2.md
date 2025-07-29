@@ -1,6 +1,6 @@
 ## Introduction
 
-[ctranslate2] (https://github.com/OpenNMT/CTranslate2) is an optimized library for inference with neuronal machine translation models, such as those trained with OpenNMT or Marian, quickly and efficiently in CPU and GPU. It is designed to facilitate the implementation of translation engines in production, significantly reducing memory usage and response time.
+[ctranslate2](https://github.com/OpenNMT/CTranslate2) is an optimized library for inference with neuronal machine translation models, such as those trained with OpenNMT or Marian, quickly and efficiently in CPU and GPU. It is designed to facilitate the implementation of translation engines in production, significantly reducing memory usage and response time.
 
 In this tutorial we will explain how to convert a model of transformed translation trained with Marian to ctranslate.  This conversion will allow Marian engines to be used without the need to launch a Marian server and with greater compatibility with various operating systems. 
 
