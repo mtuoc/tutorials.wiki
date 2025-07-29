@@ -10,8 +10,8 @@ To perform this conversion we need the following components:
 
 * The Marian model (it has to be type transformer in npz format): model.npz 
 * Vocab-SL.yml and vocab-TL.yml vocab, for example: vocab-es.yml and vocab-en.yml.  It is also necessary to know the dimension of vocabulary, for example, 32,90, 64,000 etc. If it is not known you can count on wc -l (they will give inaccurate figures, for example, if in theory the voabulars are 800, maybe give 10 and 11. 320 00 24.389 30.094
-* ctranslate2 installed in the system. Follow the instructions of [https://github.com/OpenNMT/CTranslate2](https://github.com/OpenNMT/CTranslate2]. It can be easily installed
-* The script [completeVocab.py] (https://github.com/mtuoc/MTUOC-Marian-training/blob/main/completeVocab.py)
+* ctranslate2 installed in the system. Follow the instructions of [https://github.com/OpenNMT/CTranslate2](https://github.com/OpenNMT/CTranslate2). It can be easily installed
+* The script [completeVocab.py](https://github.com/mtuoc/MTUOC-Marian-training/blob/main/completeVocab.py)
 
 ## Model conversion
 
