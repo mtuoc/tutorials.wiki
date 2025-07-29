@@ -128,4 +128,4 @@ SPA: [Tutorial: Conversión de un modelo de traducción Marian a ctranslate2](ht
 
 ENG: [Tutorial: Converting a Marian translation model to ctranslate2](https://github.com/mtuoc/tutorials/wiki/Tutorial.-Converting-a-Marian-translation-model-to-ctranslate2)
 
-DEU: [Tutorial: Konvertierung eines Marian-Übersetzungsmodells in ctranslate2]
+DEU: [Tutorial: Konvertierung eines Marian-Übersetzungsmodells in ctranslate2](https://github.com/mtuoc/tutorials/wiki/Tutorial.-Konvertierung-eines-Marian%E2%80%90%C3%9Cbersetzungsmodells-in-ctranslate2)
