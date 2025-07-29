@@ -10,7 +10,7 @@ Per a realitzar aquesta conversió necessitem els següents components:
 
 * El model marian (ha de ser tipus transformer en format npz): model.npz
 * Els vocabularis vocab-#SL.yml i vocab-TL.yml, per exemple: vocab-és.yml i vocab-en.yml.+ També és necessari conèixer la dimensió del vocabulari, per exemple, 32.000, 64.000 etc. Si no se sap es pot comptar amb wc -l (donaran xifres no exactes, per exemple, si en teoria els voabularios són de 32000, potser dona 24.389 i 30.094.
-* ctranslate2 instal·lat en el sistema. Seguiu les instruccions de [https://github.com/OpenNMT/CTranslate2](https://github.com/OpenNMT/CTranslate2]. Es pot instal·lar fàcilment
+* ctranslate2 instal·lat en el sistema. Seguiu les instruccions de [https://github.com/OpenNMT/CTranslate2](https://github.com/OpenNMT/CTranslate2). Es pot instal·lar fàcilment
 * L'script [completeVocab.py](https:///github.com/mtuoc/MTUOC-Marian-training/blob/main/completeVocab.py)
 
 ## Conversió del model
