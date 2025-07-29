@@ -124,7 +124,7 @@ DEU: [Tutorial: Training von Alignment Modellen mit fast_align zur Verwendung mi
 
 CAT: [Tutorial: Conversió d'un model de traducció Marian a ctranslate2](https://github.com/mtuoc/tutorials/wiki/Tutorial.-Conversi%C3%B3-d'un-model-de-traducci%C3%B3-Marian-a-ctranslate2)
 
-SPA:
+SPA: [Tutorial: Conversión de un modelo de traducción Marian a ctranslate2](https://github.com/mtuoc/tutorials/wiki/Tutorial:-conversi%C3%B3n-de-un-modelo-de-traducci%C3%B3n-Marian-a-ctranslate2)
 
 ENG:
 
