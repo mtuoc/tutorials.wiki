@@ -19,7 +19,7 @@ Otro aspecto es que algunos de los corpus son realmente enormes y la descarga ne
 Ahora bajad algun corpus pequeño, por ejemplo el EMEA con poco más de 1M de segmentos (no bajéis ahora el ELRC-EMEA, que es mucho más grande. Veréis que lo podéis bajar en formato Moses y en formato TMX. Bajad los dos formatos, descomprimid los archivos si es necesario y observad (abriéndolo en un buen editor de textos (un poco más adelante pongo algunos consejos sobre qué editores de texto son adecuados). Un poco más adelante en este tutorial explicamos todos los detalles sobre estos formatos y cómo pasar de uno al otro.
 
 # 3. ELRC-SHARE
-
+**IMPORTANTE: ESTE REPOSITORIO HA CERRADO**
 [ELRC-SHARE](https://elrc-share.eu) es un repositorio de datos lingüísticos que contiene aproximadamente 6,000 conjuntos de datos de diferentes tamaños. Es importante tener en cuenta que estos recursos tienen diferentes licencias de acceso y que no todas ellas son libres. Explora los corpus NTEU, que son los que se han utilizado para entrenar los sistemas de traducción automática neuronal [eTranslation](https://commission.europa.eu/resources-partners/etranslation_es).
 
 # 4. Formatos habituales de los corpus paralelos
